@@ -1,0 +1,20 @@
+[
+  {
+    "business_order_id": "3898988743",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "审核失败: HTTPSConnectionPool(host='code.newcli.com', port=443): Max retries exceeded with url: /codex/v1/chat"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3874256851",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "审核失败: HTTPSConnectionPool(host='code.newcli.com', port=443): Max retries exceeded with url: /codex/v1/chat"
+    ],
+    "status": "不一致❌"
+  }
+]

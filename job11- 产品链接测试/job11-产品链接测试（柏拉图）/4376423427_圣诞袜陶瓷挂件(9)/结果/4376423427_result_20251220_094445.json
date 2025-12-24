@@ -1,0 +1,93 @@
+[
+  {
+    "business_order_id": "3895592203",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3898282341",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为圆形单面挂件设计，包含3个成员对应3只袜子",
+      "袜子款式匹配：JP为大红色袜子，Graham为爪子款，Millie为大红色袜子",
+      "底部定制文字包含“Family of Three”，年份为2025，姓名显示正确"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898988743",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为圆形单面挂件样式",
+      "4只袜子款式与要求一致：Daddy大红袜、Teddy爪子、Ezra小条纹袜、Mommy大红袜",
+      "姓名拼写正确且对应款式正确",
+      "底部含“Family of Four”，年份为2025"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3889407129",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为圆形单面挂件设计，包含4只袜子且款式匹配：Mom/Dad为大红袜，Alex/Niko为小条纹袜",
+      "底部文字满足要求：第一行“MERRY CHRISTMAS”（大写），第二行“Zurek Family”，年份为2025"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3874256851",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图包含6个成员姓名：Dan、Danni、Ruby、Ellis、bleu、milo",
+      "袜子款式匹配：Dan/Danni为大红色袜子，Ruby/Ellis为小条纹袜子，bleu/milo为爪子款式",
+      "底部两行文字内容匹配：第一行“Home is where the heart is at christmas”（大小写差异可接受），第二行“in our family”",
+      "稿件图未出现年份，符合“No year”要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3902252681",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为圆形单面挂件设计，包含3只袜子且款式匹配：Daddy/ Mummy为大红色袜子，Finn为小条纹袜子",
+      "定制姓名Daddy、Mummy、Finn正确，底部文字包含“Family of Three”，年份为2025"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904274749",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "设计要求底部文字为“Family of Four”，稿件图额外添加了“OUR FIRST CHRISTMAS AS A”文字"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3907273767",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3899391030",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "JSON解析失败: Unterminated string starting at: line 1 column 89 "
+    ],
+    "status": "不一致❌"
+  }
+]

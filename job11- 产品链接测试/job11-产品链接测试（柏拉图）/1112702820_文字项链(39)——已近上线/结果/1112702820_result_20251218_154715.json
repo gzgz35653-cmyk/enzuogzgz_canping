@@ -1,0 +1,391 @@
+[
+  {
+    "business_order_id": "3896191113",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图中的字形与原型图Font4（Milkshake）的粗圆连笔风格一致",
+      "笔画粗细、连笔方式和端点处理与款式图及产品效果图中的Font4项链字体相匹配"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896201893",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图所用字形与原型图中Font2（Mystified）字体风格一致，笔画粗细与连笔形态匹配",
+      "整句“Mir$kii”排版连贯统一，未出现混用其他字体样式的情况"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893691813",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图中“Meliyah”字样的书写风格与原型图中的Font3一致，符合字体3（Hugh is Life Personal Use）的要求",
+      "稿件图中完整呈现了定制内容“Meliyah”及心形符号，没有遗漏多余元素"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3885818956",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图所用字体与原型图中Font7（Bigunna Script）风格一致",
+      "已按要求使用字体7的连笔手写体，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892246678",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: 官方算力限制，请等待一段时间后再进行使用，如有问题可联系管理员\n"
+    ],
+    "status": "不一致❌"  
+  },
+  {
+    "business_order_id": "3871261808",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: 官方算力限制，请等待一段时间后再进行使用，如有问题可联系管理员\n"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3889092504",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: 官方算力限制，请等待一段时间后再进行使用，如有问题可联系管理员\n"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3896924485",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: 官方算力限制，请等待一段时间后再进行使用，如有问题可联系管理员\n"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3895897485",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图所用字体整体造型、笔画粗细及连笔形式与原型图中Font3字体一致，符合“字体3”选择要求",
+      "文字中的心形元素和连笔风格与Hugh is Life Personal Use字体特征相符，满足设计要求中的字体说明"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894246478",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: {'error': {'message': 'Timeout while downloading https://partner-esa.vimidiy.com/partner.SopService/ShowImage?id=281ab272b6096642ff7aeee655c0d63c71296c5a.', 'type': 'invalid_request_error', 'param': 'url', 'code': 'invalid_value'}}"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3893453039",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图中名字整体为连笔手写体，首字母带心形的设计与原型图中Font3字体特征一致",
+      "未发现稿件图字体样式与下单要求“字体3 / Hugh is Life Personal Use”不符的情况"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901262377",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "设计稿“Ada Rose”字形与原型图中的字体7（Bigunna Script）不一致，笔画更粗、字母形态更接近Font4",
+      "请更换为原型图中展示的字体7（Bigunna Script）后再生产"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3894070050",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图所用字体与原型图中Font1（The Kediri Art）风格一致，选择正确",
+      "字母粗细、连笔方式和端点圆环等细节与款式图展示的Font1保持统一，可正常生产"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901211457",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图所用英文字体为加粗连笔体风格，与原型图中的Font4（Milkshake）一致，符合字体4的设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897728559",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "已提供切割稿件，满足工厂生产需求",
+      "稿件文字使用的为字体7风格，与原型图Bigunna Script一致，定制内容“Darcie”拼写正确"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893392180",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图文字的连笔形态和整体字形与原型图中的Font1（The Kediri Art）一致，字体选择正确",
+      "字母起笔和收笔的弧度以及两端的圈形挂环结构与Font1款式效果图相符，未见明显字体风格差异"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893392180",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: 官方算力限制，请等待一段时间后再进行使用，如有问题可联系管理员\n"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3893542410",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: 官方算力限制，请等待一段时间后再进行使用，如有问题可联系管理员\n"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3893592370",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: 官方算力限制，请等待一段时间后再进行使用，如有问题可联系管理员\n"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3894089946",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: 官方算力限制，请等待一段时间后再进行使用，如有问题可联系管理员\n"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3892264058",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: 官方算力限制，请等待一段时间后再进行使用，如有问题可联系管理员\n"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3890147612",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: 官方算力限制，请等待一段时间后再进行使用，如有问题可联系管理员\n"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3890623317",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: 官方算力限制，请等待一段时间后再进行使用，如有问题可联系管理员\n"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3899085713",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: 官方算力限制，请等待一段时间后再进行使用，如有问题可联系管理员\n"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3892182288",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: 官方算力限制，请等待一段时间后再进行使用，如有问题可联系管理员\n"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3907572171",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: 官方算力限制，请等待一段时间后再进行使用，如有问题可联系管理员\n"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3900607259",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: 官方算力限制，请等待一段时间后再进行使用，如有问题可联系管理员\n"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3900450863",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: 官方算力限制，请等待一段时间后再进行使用，如有问题可联系管理员\n"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3902062945",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: 官方算力限制，请等待一段时间后再进行使用，如有问题可联系管理员\n"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3899484380",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: 官方算力限制，请等待一段时间后再进行使用，如有问题可联系管理员\n"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3904809457",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: 官方算力限制，请等待一段时间后再进行使用，如有问题可联系管理员\n"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3899160518",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: 官方算力限制，请等待一段时间后再进行使用，如有问题可联系管理员\n"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3898970298",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: 官方算力限制，请等待一段时间后再进行使用，如有问题可联系管理员\n"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3906691927",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: 官方算力限制，请等待一段时间后再进行使用，如有问题可联系管理员\n"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3907795375",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: 官方算力限制，请等待一段时间后再进行使用，如有问题可联系管理员\n"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3906699401",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: 官方算力限制，请等待一段时间后再进行使用，如有问题可联系管理员\n"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3907906875",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: 官方算力限制，请等待一段时间后再进行使用，如有问题可联系管理员\n"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3898600406",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: 官方算力限制，请等待一段时间后再进行使用，如有问题可联系管理员\n"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3905594927",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: 官方算力限制，请等待一段时间后再进行使用，如有问题可联系管理员\n"
+    ],
+    "status": "不一致❌"
+  }
+]

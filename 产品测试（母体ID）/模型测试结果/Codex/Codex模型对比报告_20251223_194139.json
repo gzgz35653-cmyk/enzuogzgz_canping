@@ -1,0 +1,239 @@
+{
+  "test_time": "2025-12-23 19:41:39",
+  "model_type": "Codex",
+  "summary": {
+    "total_tests": 7,
+    "successful_tests": 7,
+    "failed_tests": 0
+  },
+  "results_by_test_case": {
+    "类别101": [
+      {
+        "model": "Codex-GPT-5.2",
+        "test_case": "类别101",
+        "status": "success",
+        "output_file": "C:\\enzuoproject\\vime-try-产品拍照审核\\产品测试（母体ID）\\模型测试结果\\Codex\\类别101_Codex_GPT_5.2_20251223_175724_results.json",
+        "stats": {
+          "total": 50,
+          "pass_count": 20,
+          "fail_count": 30,
+          "pass_rate": 40.0,
+          "accuracy": 40.0,
+          "consistent_count": 20,
+          "elapsed_time": 997.02,
+          "avg_time_per_case": 19.94
+        }
+      },
+      {
+        "model": "Codex-GPT-5.1",
+        "test_case": "类别101",
+        "status": "success",
+        "output_file": "C:\\enzuoproject\\vime-try-产品拍照审核\\产品测试（母体ID）\\模型测试结果\\Codex\\类别101_Codex_GPT_5.1_20251223_181406_results.json",
+        "stats": {
+          "total": 50,
+          "pass_count": 34,
+          "fail_count": 16,
+          "pass_rate": 68.0,
+          "accuracy": 68.0,
+          "consistent_count": 34,
+          "elapsed_time": 1311.95,
+          "avg_time_per_case": 26.24
+        }
+      },
+      {
+        "model": "Codex-GPT-5.1-Codex",
+        "test_case": "类别101",
+        "status": "success",
+        "output_file": "C:\\enzuoproject\\vime-try-产品拍照审核\\产品测试（母体ID）\\模型测试结果\\Codex\\类别101_Codex_GPT_5.1_Codex_20251223_183603_results.json",
+        "stats": {
+          "total": 50,
+          "pass_count": 26,
+          "fail_count": 24,
+          "pass_rate": 52.0,
+          "accuracy": 52.0,
+          "consistent_count": 26,
+          "elapsed_time": 548.39,
+          "avg_time_per_case": 10.97
+        }
+      },
+      {
+        "model": "Codex-GPT-5.1-Codex-Mini",
+        "test_case": "类别101",
+        "status": "success",
+        "output_file": "C:\\enzuoproject\\vime-try-产品拍照审核\\产品测试（母体ID）\\模型测试结果\\Codex\\类别101_Codex_GPT_5.1_Codex_Mini_20251223_184517_results.json",
+        "stats": {
+          "total": 50,
+          "pass_count": 26,
+          "fail_count": 24,
+          "pass_rate": 52.0,
+          "accuracy": 52.0,
+          "consistent_count": 26,
+          "elapsed_time": 605.3,
+          "avg_time_per_case": 12.11
+        }
+      },
+      {
+        "model": "Codex-GPT-5.1-Codex-Max",
+        "test_case": "类别101",
+        "status": "success",
+        "output_file": "C:\\enzuoproject\\vime-try-产品拍照审核\\产品测试（母体ID）\\模型测试结果\\Codex\\类别101_Codex_GPT_5.1_Codex_Max_20251223_185527_results.json",
+        "stats": {
+          "total": 50,
+          "pass_count": 23,
+          "fail_count": 27,
+          "pass_rate": 46.0,
+          "accuracy": 46.0,
+          "consistent_count": 23,
+          "elapsed_time": 660.72,
+          "avg_time_per_case": 13.21
+        }
+      },
+      {
+        "model": "Codex-GPT-5",
+        "test_case": "类别101",
+        "status": "success",
+        "output_file": "C:\\enzuoproject\\vime-try-产品拍照审核\\产品测试（母体ID）\\模型测试结果\\Codex\\类别101_Codex_GPT_5_20251223_190633_results.json",
+        "stats": {
+          "total": 50,
+          "pass_count": 23,
+          "fail_count": 27,
+          "pass_rate": 46.0,
+          "accuracy": 46.0,
+          "consistent_count": 23,
+          "elapsed_time": 1469.66,
+          "avg_time_per_case": 29.39
+        }
+      },
+      {
+        "model": "Codex-GPT-5-Codex",
+        "test_case": "类别101",
+        "status": "success",
+        "output_file": "C:\\enzuoproject\\vime-try-产品拍照审核\\产品测试（母体ID）\\模型测试结果\\Codex\\类别101_Codex_GPT_5_Codex_20251223_193107_results.json",
+        "stats": {
+          "total": 50,
+          "pass_count": 26,
+          "fail_count": 24,
+          "pass_rate": 52.0,
+          "accuracy": 52.0,
+          "consistent_count": 26,
+          "elapsed_time": 631.79,
+          "avg_time_per_case": 12.64
+        }
+      }
+    ]
+  },
+  "all_results": [
+    {
+      "model": "Codex-GPT-5.2",
+      "test_case": "类别101",
+      "status": "success",
+      "output_file": "C:\\enzuoproject\\vime-try-产品拍照审核\\产品测试（母体ID）\\模型测试结果\\Codex\\类别101_Codex_GPT_5.2_20251223_175724_results.json",
+      "stats": {
+        "total": 50,
+        "pass_count": 20,
+        "fail_count": 30,
+        "pass_rate": 40.0,
+        "accuracy": 40.0,
+        "consistent_count": 20,
+        "elapsed_time": 997.02,
+        "avg_time_per_case": 19.94
+      }
+    },
+    {
+      "model": "Codex-GPT-5.1",
+      "test_case": "类别101",
+      "status": "success",
+      "output_file": "C:\\enzuoproject\\vime-try-产品拍照审核\\产品测试（母体ID）\\模型测试结果\\Codex\\类别101_Codex_GPT_5.1_20251223_181406_results.json",
+      "stats": {
+        "total": 50,
+        "pass_count": 34,
+        "fail_count": 16,
+        "pass_rate": 68.0,
+        "accuracy": 68.0,
+        "consistent_count": 34,
+        "elapsed_time": 1311.95,
+        "avg_time_per_case": 26.24
+      }
+    },
+    {
+      "model": "Codex-GPT-5.1-Codex",
+      "test_case": "类别101",
+      "status": "success",
+      "output_file": "C:\\enzuoproject\\vime-try-产品拍照审核\\产品测试（母体ID）\\模型测试结果\\Codex\\类别101_Codex_GPT_5.1_Codex_20251223_183603_results.json",
+      "stats": {
+        "total": 50,
+        "pass_count": 26,
+        "fail_count": 24,
+        "pass_rate": 52.0,
+        "accuracy": 52.0,
+        "consistent_count": 26,
+        "elapsed_time": 548.39,
+        "avg_time_per_case": 10.97
+      }
+    },
+    {
+      "model": "Codex-GPT-5.1-Codex-Mini",
+      "test_case": "类别101",
+      "status": "success",
+      "output_file": "C:\\enzuoproject\\vime-try-产品拍照审核\\产品测试（母体ID）\\模型测试结果\\Codex\\类别101_Codex_GPT_5.1_Codex_Mini_20251223_184517_results.json",
+      "stats": {
+        "total": 50,
+        "pass_count": 26,
+        "fail_count": 24,
+        "pass_rate": 52.0,
+        "accuracy": 52.0,
+        "consistent_count": 26,
+        "elapsed_time": 605.3,
+        "avg_time_per_case": 12.11
+      }
+    },
+    {
+      "model": "Codex-GPT-5.1-Codex-Max",
+      "test_case": "类别101",
+      "status": "success",
+      "output_file": "C:\\enzuoproject\\vime-try-产品拍照审核\\产品测试（母体ID）\\模型测试结果\\Codex\\类别101_Codex_GPT_5.1_Codex_Max_20251223_185527_results.json",
+      "stats": {
+        "total": 50,
+        "pass_count": 23,
+        "fail_count": 27,
+        "pass_rate": 46.0,
+        "accuracy": 46.0,
+        "consistent_count": 23,
+        "elapsed_time": 660.72,
+        "avg_time_per_case": 13.21
+      }
+    },
+    {
+      "model": "Codex-GPT-5",
+      "test_case": "类别101",
+      "status": "success",
+      "output_file": "C:\\enzuoproject\\vime-try-产品拍照审核\\产品测试（母体ID）\\模型测试结果\\Codex\\类别101_Codex_GPT_5_20251223_190633_results.json",
+      "stats": {
+        "total": 50,
+        "pass_count": 23,
+        "fail_count": 27,
+        "pass_rate": 46.0,
+        "accuracy": 46.0,
+        "consistent_count": 23,
+        "elapsed_time": 1469.66,
+        "avg_time_per_case": 29.39
+      }
+    },
+    {
+      "model": "Codex-GPT-5-Codex",
+      "test_case": "类别101",
+      "status": "success",
+      "output_file": "C:\\enzuoproject\\vime-try-产品拍照审核\\产品测试（母体ID）\\模型测试结果\\Codex\\类别101_Codex_GPT_5_Codex_20251223_193107_results.json",
+      "stats": {
+        "total": 50,
+        "pass_count": 26,
+        "fail_count": 24,
+        "pass_rate": 52.0,
+        "accuracy": 52.0,
+        "consistent_count": 26,
+        "elapsed_time": 631.79,
+        "avg_time_per_case": 12.64
+      }
+    }
+  ]
+}

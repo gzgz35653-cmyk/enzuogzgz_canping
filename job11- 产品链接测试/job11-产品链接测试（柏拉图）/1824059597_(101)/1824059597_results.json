@@ -1,0 +1,914 @@
+[
+  {
+    "business_order_id": "3904625595",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3906954313",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3906946969",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3905885827",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3898984058",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3898837008",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3899122832",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3906715841",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3896792716",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "设计要求中顶部文本要求不变（原型图为OUR FIRST CHRISTMAS AS），但稿件图中修改为了OUR FIRST CHRISTMAS MARRIED",
+      "定制内容中姓名连接词为'and'，稿件图中为'&'",
+      "定制内容中日期格式为'01/10/2025'，稿件图中为'01.10.2025'"
+    ],
+    "status": "不一致"
+  },
+  {
+    "business_order_id": "3898906382",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3898925028",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3906721693",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3902905223",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3906502219",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3907008125",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3898845144",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3899060606",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3902912131",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3907099157",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3899637254",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3899617752",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3899612192",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3907206033",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3907106429",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3908088813",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3907421013",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3907403093",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3907640407",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3899863538",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3907629431",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3899849256",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3899667004",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3899667004",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3899549668",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3907614585",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3907300795",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3907654487",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3906597249",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3906746175",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3899048808",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3907098149",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3907311859",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3907554039",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3907547615",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3899775212",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3907314529",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3906609443",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3899821894",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3899812034",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3899808104",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3908324965",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3906706365",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3906601151",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3906856651",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3899124986",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3906862977",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3899124986",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3906840029",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3899150690",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3906887415",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3907608753",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3907521031",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3907663045",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3899834968",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3907677713",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3899191878",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3899884974",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3907729475",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3907682029",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3907742839",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3907791995",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3907736071",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3898914040",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3906624759",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3900995408",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3907827555",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3900720412",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3908709279",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3908908827",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3900908884",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3898942324",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3907450597",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3900837404",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3908753157",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3900115372",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3896733322",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3900679572",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3900937874",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3900291164",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3900881430",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3900914416",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3900366696",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3900879292",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "稿件图未体现心形形状要求，未展示在心形挂件上的设计效果",
+      "定制内容文本错误，稿件中姓名之间存在空格（要求为“Jessy&André”，稿件中为“Jessy & André”）"
+    ],
+    "status": "不一致"
+  },
+  {
+    "business_order_id": "3900960994",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3908819595",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3900536802",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3908255799",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3901000718",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3900963830",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3908912563",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图形状，日期时间，定制内容满足设计要求"
+    ],
+    "status": "一致"
+  },
+  {
+    "business_order_id": "3900948092",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "定制内容文字错误，设计要求为'Mini & Can'，稿件图中为'Mini & Lan'"
+    ],
+    "status": "不一致"
+  }
+]

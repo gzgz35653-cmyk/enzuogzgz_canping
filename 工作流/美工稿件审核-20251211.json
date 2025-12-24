@@ -1,0 +1,2496 @@
+{
+  "name": "美工稿件审核-20251211",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "audit-image",
+        "authentication": "headerAuth",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [
+        -2784,
+        176
+      ],
+      "id": "c8417ee1-d47c-4f3c-a31e-eba7154d603d",
+      "name": "Webhook1",
+      "webhookId": "cc612ca4-b746-46ca-bf24-353c7283c1d9",
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "sOJtAWaMuZXVokVZ",
+          "name": "Vime系统调用凭证"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "// 节点2：构建请求体（对齐你期望的格式）\nconst node1Output = $input.first()?.json || {}; \n// 稿件审核的核心Prompt - 没有则为空\nconst basePrompt = typeof node1Output.Prompt === 'string' \n  ? node1Output.Prompt.trim() \n  : \"\";\n\nconst baseData = typeof node1Output.baseData === 'object' && node1Output.baseData !== null \n  ? node1Output.baseData \n  : {}; \n\n// 解析 allImageUrls（如果是JSON字符串）\nlet allImageUrls = [];\ntry {\n  if (typeof baseData.allImageUrls === 'string') {\n    allImageUrls = JSON.parse(baseData.allImageUrls);\n  } else if (Array.isArray(baseData.allImageUrls)) {\n    allImageUrls = baseData.allImageUrls;\n  }\n} catch (e) {\n  console.error(\"解析 allImageUrls 失败:\", e);\n}\n\n// 过滤有效图片URL\nconst filterValidImageUrls = (urls) => {\n  return Array.isArray(urls) \n    ? urls.filter(url => typeof url === 'string' && url.trim() !== '' && url.startsWith('http')) \n    : [];\n};\n\nconst validImageUrls = filterValidImageUrls(allImageUrls);\n\n// 构建 content 数组（完全按照你期望的格式）\nconst content = [\n  {\n    \"type\": \"text\",\n    \"text\": basePrompt  // 这里会是传入的Prompt或空字符串\n  }\n];\n\n// 添加所有图片URL到content中\nvalidImageUrls.forEach(url => {\n  content.push({\n    \"type\": \"image_url\",\n    \"image_url\": {\n      \"url\": url.trim()\n    }\n  });\n});\n\n// 构建 messages\nconst messages = [\n  { \n    \"role\": \"user\",\n    \"content\": content \n  }\n];\n\n// 模型名称\nconst modelName = $vars.model_name || 'gpt-5.1'; \n\n// 构建最终请求体\nconst requestBody = {\n  body: {\n    \"model\": modelName,\n    \"messages\": messages,\n    \"max_completion_tokens\": 4000\n  }\n};\n\n// 校验\nif (!modelName) throw new Error('模型名称不能为空');\nif (!Array.isArray(messages) || messages.length === 0) {\n  throw new Error('messages字段不能为空');\n}\nif (!Array.isArray(content) || content.length === 0) {\n  throw new Error('content必须包含文本项');\n}\n\n// 调试：输出请求体结构\nconsole.log(\"构建的请求体格式：\", JSON.stringify(requestBody.body, null, 2));\n\n// 输出请求体\nreturn { json: requestBody };"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -320,
+        272
+      ],
+      "id": "76268277-bffe-4fbf-bb3f-617665b338eb",
+      "name": "构建请求体"
+    },
+    {
+      "parameters": {
+        "jsCode": "// 节点：构建提示词（适配新输入结构）\n// 输入：业务数据 + 已生成的 finalPrompt\n// 输出：包含优化后提示词的JSON\n\n// 1. 读取输入数据\nconst inputData = $input.first().json;\n\n// 2. 提取必要字段\nconst requirement = inputData.requirement || '无明确设计要求';\n\n// 3. 处理 finalPrompt\nlet finalPrompt = '';\n\nif (inputData.finalPrompt) {\n  // 如果上游已经生成了 finalPrompt，需要替换 ${requirement} 占位符\n  finalPrompt = inputData.finalPrompt.replace('${requirement}', requirement);\n} else {\n  // 如果没有，则自己生成（兼容旧版本）\n  const watermarkInstruction = inputData.watermarkInstruction || '';\n  const baseAuditRulesTemplate = inputData.baseAuditRules || '';\n  const noAttachmentNote = inputData.noAttachmentNote || '';\n  const hasAttachment = inputData.hasAttachment || false;\n  \n  const baseAuditRules = baseAuditRulesTemplate.replace('${requirement}', requirement);\n  \n  if (hasAttachment) {\n    finalPrompt = `${watermarkInstruction}${baseAuditRules}`;\n  } else {\n    finalPrompt = `${watermarkInstruction}${noAttachmentNote}${baseAuditRules}`;\n  }\n}\n\n// 4. 输出结果\nreturn {\n  json: {\n    Prompt: finalPrompt,\n    baseData: {\n      originalCount: inputData.originalCount || 0,\n      attachmentCount: inputData.attachmentCount || 0,\n      designCount: inputData.designCount || 0,\n      allImageUrls: inputData.allImageUrls || [],\n      hasAttachment: inputData.hasAttachment || false\n    }\n  }\n};\n"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -544,
+        272
+      ],
+      "id": "c434ec4a-70f8-471a-aefe-efa51e6767a5",
+      "name": "整合"
+    },
+    {
+      "parameters": {
+        "jsCode": "// ========================================\n// 函数：解析图片输入，并限制最大数量\n// ========================================\nfunction parseImageInput(inputStr, maxCount = Infinity) {\n  if (!inputStr || inputStr.trim() === '') {\n    return [];\n  }\n  \n  inputStr = inputStr.trim();\n  let urls = [];\n  \n  if (inputStr.includes('\\n')) {\n    urls = inputStr.split('\\n')\n      .filter(url => url.trim())\n      .map(url => url.trim());\n  } else if (inputStr.includes(',')) {\n    urls = inputStr.split(',')\n      .filter(url => url.trim())\n      .map(url => url.trim());\n  } else {\n    urls = [inputStr];\n  }\n  \n  // 限制最大数量\n  if (maxCount < Infinity && urls.length > maxCount) {\n    console.log(`警告：图片数量超过限制 ${urls.length} > ${maxCount}，只取前 ${maxCount} 张`);\n    return urls.slice(0, maxCount);\n  }\n  \n  return urls;\n}\n\n// ========================================\n// 主逻辑\n// ========================================\n// 关键修复：先获取 body 数组的第一个元素（输入数据的结构是外层数组包裹对象，对象里有 body 数组）\nconst inputData = $input.first().json; // 外层数组的第一个对象\nconst bodyItem = inputData.body && inputData.body.length > 0 ? inputData.body[0] : {};\n\n// 从 body[0] 中读取实际的字段值\nconst originImages = bodyItem.origin_images || '';\nconst attachmentImages = bodyItem.attachment_images || '';\nconst designImages = bodyItem.design_images || '';\nconst requirement = bodyItem.requirement || '';\n\n// 解析图片URL，并应用数量限制\nconst originUrls = parseImageInput(originImages, 6);      // 最多5张\nconst attachmentUrls = parseImageInput(attachmentImages, 3); // 最多3张\nconst designUrls = parseImageInput(designImages, 3);       // 最多2张\n\nconst hasAttachment = attachmentUrls.length > 0;\nconst allImageUrls = [...originUrls, ...attachmentUrls, ...designUrls];\n\n// 计算位置\nlet attachmentStart = 0;\nlet attachmentEnd = 0;\nlet designStart = 0;\nlet designEnd = 0;\n\nif (hasAttachment) {\n  attachmentStart = originUrls.length + 1;\n  attachmentEnd = originUrls.length + attachmentUrls.length;\n  designStart = originUrls.length + attachmentUrls.length + 1;\n  designEnd = originUrls.length + attachmentUrls.length + designUrls.length;\n} else {\n  designStart = originUrls.length + 1;\n  designEnd = originUrls.length + designUrls.length;\n}\n\n// ========================================\n// 返回结果\n// ========================================\nreturn {\n  json: {\n    originUrls: originUrls,\n    attachmentUrls: attachmentUrls,\n    designUrls: designUrls,\n    allImageUrls: allImageUrls,\n    requirement: requirement,\n    originalCount: originUrls.length,\n    attachmentCount: attachmentUrls.length,\n    designCount: designUrls.length,\n    hasAttachment: hasAttachment,\n    attachmentStart: attachmentStart,\n    attachmentEnd: attachmentEnd,\n    designStart: designStart,\n    designEnd: designEnd,\n    // 添加统计信息\n    totalImages: allImageUrls.length,\n    maxLimits: {\n      origin: 6,\n      attachment: 3,\n      design: 3\n    },\n    isOriginLimited: parseImageInput(originImages).length > 6,\n    isAttachmentLimited: parseImageInput(attachmentImages).length > 3,\n    isDesignLimited: parseImageInput(designImages).length > 3\n  }\n};"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -2336,
+        -208
+      ],
+      "id": "47bb8994-7e38-4ca4-9070-6cfbc195a209",
+      "name": "全都要1"
+    },
+    {
+      "parameters": {
+        "jsCode": "const response = items[0].json;\nconst content = response.choices[0].message.content;\nconst parsed = JSON.parse(content);\n\nreturn [{\n  json: {\n    category: parsed.category,  // 这会得到 1\n    fullResponse: response\n  }\n}];"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -1216,
+        -208
+      ],
+      "id": "0dd700d0-6639-4a1d-a803-adb94a8b71b8",
+      "name": "获取分类"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.bltcy.ai/v1/chat/completions",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer sk-bFbE6BpDnJyx1SgYskJhppISbwRInnK3IyJKIkQICr7o8Bp5"
+            },
+            {
+              "name": "Content-Type",
+              "value": "=application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ $json.body }}",
+        "options": {
+          "timeout": 200000
+        }
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.3,
+      "position": [
+        -1440,
+        -208
+      ],
+      "id": "5ca9bd41-e349-4b7a-baec-c6836d45b07f",
+      "name": "开始分类",
+      "retryOnFail": false,
+      "maxTries": 5
+    },
+    {
+      "parameters": {
+        "jsCode": "// 节点2：构建请求体（对齐OpenAI Python客户端格式 + 稿件审核场景）\nconst node1Output = $input.first()?.json || {}; \n// 稿件审核的核心Prompt（优先用传入的，兜底用Python示例的审核指令）\nconst basePrompt = typeof node1Output.Prompt === 'string' \n  ? node1Output.Prompt.trim() \n  : \"现在是稿件审核：设计要求为 束口圣诞袋 31.5*20.5CM 棉麻，单面定制 设计1（名字全大写） 定制内容: F===Merry Christmas===Finley;原型图作为参考，判断一下稿件图是否按照设计要求定制\"; \n\nconst baseData = typeof node1Output.baseData === 'object' && node1Output.baseData !== null \n  ? node1Output.baseData \n  : {}; \n\n// 过滤有效图片URL（保持原有逻辑，对齐Python的image_urls）\nconst filterValidImageUrls = (urls) => {\n  return Array.isArray(urls) \n    ? urls.filter(url => typeof url === 'string' && url.trim() !== '' && url.startsWith('http')) \n    : [];\n};\nconst designUrls = filterValidImageUrls(baseData.designUrls);\nconst allImageUrls = filterValidImageUrls(baseData.allImageUrls);\nconst imageInput = designUrls.length > 0 ? designUrls : allImageUrls;\n\n// 模型名称（强制对齐Python示例的gpt-5，若实际需调整可改$vars.model_name）\nconst modelName = $vars.model_name || 'gpt-5'; \n\n// 【核心：完全对齐Python的content结构】\n// 1. 初始化content（文本+图片）\nconst content = [\n  {\n    \"type\": \"text\",\n    \"text\": basePrompt // 直接使用稿件审核的核心指令\n  }\n];\n// 2. 追加图片URL（和Python循环逻辑一致）\n// imageInput.forEach(url => {\n//   content.push({\n//     \"type\": \"image_url\",\n//     \"image_url\": {\n//       \"url\": url.trim() // 仅保留url，无多余参数（对齐Python示例）\n//     }\n//   });\n// });\n\n// 3. 构建messages（严格匹配Python的结构）\nconst messages = [\n  { \n    \"role\": \"user\",\n    \"content\": content \n  }\n];\n\n// 构建最终请求体（对齐Python客户端的参数命名）\nconst requestBody = {\n  body: {\n    \"model\": modelName,\n    \"messages\": messages,\n\n\n  },\n};\n\n// 增强校验（确保和Python示例的入参有效性一致）\nif (!modelName) throw new Error('模型名称不能为空');\nif (!Array.isArray(messages) || messages.length === 0) {\n  throw new Error('messages字段不能为空');\n}\nif (!Array.isArray(content) || content.length === 0) {\n  throw new Error('content必须包含文本项');\n}\nconst textItem = content.find(item => item.type === 'text');\nif (!textItem || !textItem.text) {\n  throw new Error('content的文本项不能为空');\n}\n\n// 调试用：打印请求体（和Python的请求结构对比）\nconsole.log(\"最终请求体（对齐Python）：\", JSON.stringify(requestBody.body, null, 2));\n\n// 输出请求体\nreturn { json: requestBody };"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -1664,
+        -208
+      ],
+      "id": "da5ca121-67c2-4cad-a725-737fdf093cbc",
+      "name": "请求体构建"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "330bae9e-bf98-4a59-b300-0f961f35f7fb",
+              "name": "finalPrompt",
+              "value": "# 图片审核任务 - 有附件、有文字、有款式\n\n## 审核场景\n\n有附件 + 有文字 + 有款式的情况\n\n---\n\n## 步骤1：识别图片类型\n\n### 识别款式图\n\n**款式图的典型特征**（满足以下任一条即可判定为款式图）：\n\n1. **多样本展示布局**\n   - 一张图里出现多个小样本、小缩略图\n   - 如：\"Style A / Style B / Style C\" 或 \"1-9号排版\"\n   - 通常采用九宫格、网格、多宫格等排版方式\n\n2. **明显的标注文字**\n   - 画面上标注有 \"Style 1, Style 2\", \"Layout A, Layout B\"\n   - 或 \"Font options / Color options / Background options\"\n   - 或 \"Choose your layout / Choose your style\"\n   - 英文字母A/B/C等标注在图片旁边\n\n3. **示意图/排版表特征**\n   - 不像真实产品照片，更像表格或排版示意图\n   - 白底、灰底为主，元素排列整齐规律\n   - 缺少场景感（无桌子、手、房间、模特等背景）\n\n4. **多个文字区域说明**\n   - 左侧有文字解释，右侧对应案例图\n   - 每个样本角落标注 \"Option 1 / Option 2\" 等说明\n\n\n### 识别附件图（Attachment Image）\n\n**附件图的典型特征**：\n\n- 用户提供的参考图\n- 包含人、动物照片等具体内容，一般是没有载体，纯照片\n- 需要在稿件图中被使用/呈现\n\n### 识别稿件图（Product Design Draft）\n\n**稿件图的典型特征**：\n\n- 根据用户设计要求进行定制的美工最终设计作品\n- 已应用特定的文字、图形元素\n- 通常只有图形设计，不是参考图\n\n---\n\n## 步骤2：理解设计要求\n\n设计要求内容：`${requirement}`\n\n**需要提取的信息**：\n\n1. **定制文字**\n   - 提取出设计要求中需要定制的英文\n\n2. **定制款式**\n   - 稿件图中应该包含设计要求中指定的图案\n   - 装饰性元素，图标等等\n\n3. **附件使用要求**\n   - 哪些附件需要在稿件图中使用\n   - 附件的使用位置和方式\n\n---\n\n## 步骤3：逐一对比审核（仅审核稿件图）\n\n### 关键原则\n\n- **仅以稿件图为审核对象**\n- **款式图用于验证稿件图的款式选择是否符合**\n- **附件图用于验证稿件图是否使用了提供的内容**\n\n### 审核流程\n\n#### 第一步：文字内容\n1. **提取稿件图中的所有文字内容**\n2. **与设计要求中的定制文字对比**\n3. **大小写处理**：按照设计要求判断，如果设计要求没有限制大小写，则不关注大小写差异\n4. **符号处理**：设计要求中的\"=\"作为分割符不参与判断；其他符号自行判断需不需要；\n5. **不清晰文字处理**：由于有的时候文字是花字，所以判断起来会比较困难，这时候只要稿件中呈现出来的大致满足设计要求中定制的即可\n\n\n\n#### 第二步：图形/图案检查\n\n- 稿件图中的图形/图案是否与附件图相符？\n- **操作步骤**：\n  1. 观察附件图中的图案内容\n  2. 查看稿件图是否使用了该图案\n  3. 验证图案呈现方式是否与附件图一致\n\n- **判断标准**：\n  - 图形类型是否正确\n  - 图形位置是否合理\n  - 图形是否清晰可见\n  - 附件内容是否被正确呈现\n\n#### 第三步：款式选择检查\n- **操作步骤**：\n  1. 在款式图中找到对应的样式参考\n  2. 将稿件图与款式图中的对应样式进行对比\n  3. 验证稿件图采用的款式是否与设计要求一致（严格）\n\n- **判断标准**：稿件图的款式特征是否与所选款式相符\n\n---\n\n## 步骤4：注意事项\n\n- 刺绣类产品只需要关注文本和字体，不需要关注颜色、刺绣的位置\n- 首饰类产品只需要关注文本和字体，不需要关注颜色、月石这一类款式，并且文本和字体大致符合即可\n- 不需要关注工厂反馈\n- 设计要求中的\"=\"作为分隔符\n- 稿件图有镜像的不需要关注镜像的内容\n- 图案款式一样即可，整体的比例允许不一样\n- 不需要关注背景色\n- 不需要关注工厂反馈\n- 附件是卡通圣诞门口场景（圣诞树、雪人、门等），不需要关注\n\n\n## 步骤5：返回审核结果\n\n### 输出格式\n\n{ \"pass\": true/false, \"reason\": [\"原因1\", \"原因2\"] }\n\n###  输出要求 - 严格遵守\n\n1. **只输出JSON**，不输出任何其他文字、解释、分析过程\n2. **禁止输出推理步骤**，不要包含\"步骤1\"、\"步骤2\"等说明文字\n3. **直接返回JSON对象**，不要用markdown代码块包裹\n4. **pass值**：仅能为 true 或 false（布尔类型，不加引号）\n5. **reason值**：数组格式，每个元素为字符串\n\n### 输出示例\n\n**通过示例**：\n{ \"pass\": true, \"reason\": [\"文字'Happy Birthday'准确无误，款式为A1（已在款式图中验证），图形元素正确，附件图使用正确\"] }\n\n**不通过示例**：\n{ \"pass\": false, \"reason\": [\"文字错误：设计要求为'Happy Birthday'，稿件图为'Happy Holiday'\", \"款式应为A1但为B2（已在款式图中对比验证），附件图未见\"] }\n",
+              "type": "string"
+            },
+            {
+              "id": "5793439c-0e35-4d5e-8b34-e9c8f19dac15",
+              "name": "=allImageUrls",
+              "value": "={{ $('全都要').item.json.allImageUrls }}",
+              "type": "string"
+            },
+            {
+              "id": "355e9ee5-b0f5-46ef-a242-00658740b770",
+              "name": "requirement",
+              "value": "={{ $('全都要').item.json.requirement }}",
+              "type": "string"
+            },
+            {
+              "id": "ac9a59b6-fbfc-42dd-b552-5d2d44480e0e",
+              "name": "=businessOrderId",
+              "value": "={{ $('附件为空').item.json.body[0].businessOrderId }}",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "include": "selected",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        -768,
+        272
+      ],
+      "id": "20f25cb2-a508-419c-ad28-6b477398f87e",
+      "name": "有附件 有文字 有款式",
+      "alwaysOutputData": false
+    },
+    {
+      "parameters": {
+        "jsCode": "// 节点2：构建请求体（对齐你期望的格式）\nconst node1Output = $input.first()?.json || {}; \n// 稿件审核的核心Prompt - 没有则为空\nconst basePrompt = typeof node1Output.Prompt === 'string' \n  ? node1Output.Prompt.trim() \n  : \"\";\n\nconst baseData = typeof node1Output.baseData === 'object' && node1Output.baseData !== null \n  ? node1Output.baseData \n  : {}; \n\n// 解析 allImageUrls（如果是JSON字符串）\nlet allImageUrls = [];\ntry {\n  if (typeof baseData.allImageUrls === 'string') {\n    allImageUrls = JSON.parse(baseData.allImageUrls);\n  } else if (Array.isArray(baseData.allImageUrls)) {\n    allImageUrls = baseData.allImageUrls;\n  }\n} catch (e) {\n  console.error(\"解析 allImageUrls 失败:\", e);\n}\n\n// 过滤有效图片URL\nconst filterValidImageUrls = (urls) => {\n  return Array.isArray(urls) \n    ? urls.filter(url => typeof url === 'string' && url.trim() !== '' && url.startsWith('http')) \n    : [];\n};\n\nconst validImageUrls = filterValidImageUrls(allImageUrls);\n\n// 构建 content 数组（完全按照你期望的格式）\nconst content = [\n  {\n    \"type\": \"text\",\n    \"text\": basePrompt  // 这里会是传入的Prompt或空字符串\n  }\n];\n\n// 添加所有图片URL到content中\nvalidImageUrls.forEach(url => {\n  content.push({\n    \"type\": \"image_url\",\n    \"image_url\": {\n      \"url\": url.trim()\n    }\n  });\n});\n\n// 构建 messages\nconst messages = [\n  { \n    \"role\": \"user\",\n    \"content\": content \n  }\n];\n\n// 模型名称\nconst modelName = $vars.model_name || 'gpt-5.1'; \n\n// 构建最终请求体\nconst requestBody = {\n  body: {\n    \"model\": modelName,\n    \"messages\": messages,\n    \"max_completion_tokens\": 4000\n  },\n};\n\n// 校验\nif (!modelName) throw new Error('模型名称不能为空');\nif (!Array.isArray(messages) || messages.length === 0) {\n  throw new Error('messages字段不能为空');\n}\nif (!Array.isArray(content) || content.length === 0) {\n  throw new Error('content必须包含文本项');\n}\n\n// 调试：输出请求体结构\nconsole.log(\"构建的请求体格式：\", JSON.stringify(requestBody.body, null, 2));\n\n// 输出请求体\nreturn { json: requestBody };"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -320,
+        464
+      ],
+      "id": "ceba307a-d8fe-4863-9e5d-2380804bcfb6",
+      "name": "构建请求体1"
+    },
+    {
+      "parameters": {
+        "jsCode": "// 节点：构建提示词（适配新输入结构）\n// 输入：业务数据 + 已生成的 finalPrompt\n// 输出：包含优化后提示词的JSON\n\n// 1. 读取输入数据\nconst inputData = $input.first().json;\n\n// 2. 提取必要字段\nconst requirement = inputData.requirement || '无明确设计要求';\n\n// 3. 处理 finalPrompt\nlet finalPrompt = '';\n\nif (inputData.finalPrompt) {\n  // 如果上游已经生成了 finalPrompt，需要替换 ${requirement} 占位符\n  finalPrompt = inputData.finalPrompt.replace('${requirement}', requirement);\n} else {\n  // 如果没有，则自己生成（兼容旧版本）\n  const watermarkInstruction = inputData.watermarkInstruction || '';\n  const baseAuditRulesTemplate = inputData.baseAuditRules || '';\n  const noAttachmentNote = inputData.noAttachmentNote || '';\n  const hasAttachment = inputData.hasAttachment || false;\n  \n  const baseAuditRules = baseAuditRulesTemplate.replace('${requirement}', requirement);\n  \n  if (hasAttachment) {\n    finalPrompt = `${watermarkInstruction}${baseAuditRules}`;\n  } else {\n    finalPrompt = `${watermarkInstruction}${noAttachmentNote}${baseAuditRules}`;\n  }\n}\n\n// 4. 合并所有图片URL\nlet allImageUrls = [];\n\n// 如果有 attachmentUrls，解析并添加\nif (inputData.attachmentUrls) {\n  if (Array.isArray(inputData.attachmentUrls)) {\n    allImageUrls = [...allImageUrls, ...inputData.attachmentUrls];\n  } else {\n    try {\n      const parsedAttachments = JSON.parse(inputData.attachmentUrls);\n      allImageUrls = [...allImageUrls, ...parsedAttachments];\n    } catch (e) {\n      allImageUrls = [...allImageUrls, inputData.attachmentUrls];\n    }\n  }\n}\n\n// 如果有 designUrls，解析并添加\nif (inputData.designUrls) {\n  if (Array.isArray(inputData.designUrls)) {\n    allImageUrls = [...allImageUrls, ...inputData.designUrls];\n  } else {\n    try {\n      const parsedDesigns = JSON.parse(inputData.designUrls);\n      allImageUrls = [...allImageUrls, ...parsedDesigns];\n    } catch (e) {\n      allImageUrls = [...allImageUrls, inputData.designUrls];\n    }\n  }\n}\n// 如果有 originUrls，解析并添加\nif (inputData.originUrls) {\n  if (Array.isArray(inputData.originUrls)) {\n    allImageUrls = [...allImageUrls, ...inputData.originUrls];\n  } else {\n    try {\n      const parsedDesigns = JSON.parse(inputData.originUrls);\n      allImageUrls = [...allImageUrls, ...parsedDesigns];\n    } catch (e) {\n      allImageUrls = [...allImageUrls, inputData.originUrls];\n    }\n  }\n}\n\n// 5. 计算各种图片的数量\nconst originalCount = inputData.originalCount || 0;\nconst attachmentCount = Array.isArray(inputData.attachmentUrls) \n  ? inputData.attachmentUrls.length \n  : (inputData.attachmentCount || allImageUrls.filter(url => \n      typeof inputData.attachmentUrls === 'string' && \n      inputData.attachmentUrls.includes(url)\n    ).length || 0);\nconst designCount = Array.isArray(inputData.designUrls) \n  ? inputData.designUrls.length \n  : (inputData.designCount || allImageUrls.filter(url => \n      typeof inputData.designUrls === 'string' && \n      inputData.designUrls.includes(url)\n    ).length || 0);\n\n// 6. 输出结果\nreturn {\n  json: {\n    Prompt: finalPrompt,\n    baseData: {\n      originalCount: originalCount,\n      attachmentCount: attachmentCount,\n      designCount: designCount,\n      allImageUrls: allImageUrls, // 合并后的所有图片URL\n      hasAttachment: inputData.hasAttachment || false\n    }\n  }\n};"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -544,
+        464
+      ],
+      "id": "99a994df-7469-45ff-81cc-6d06c73b42f8",
+      "name": "整合2"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.bltcy.ai/v1/chat/completions",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer sk-bFbE6BpDnJyx1SgYskJhppISbwRInnK3IyJKIkQICr7o8Bp5"
+            },
+            {
+              "name": "Content-Type",
+              "value": "=application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ $json.body }}",
+        "options": {
+          "timeout": 200000
+        }
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.3,
+      "position": [
+        -96,
+        464
+      ],
+      "id": "0d4a1bc8-a9a2-492a-8d81-f7ca17a8aa90",
+      "name": "GPT5!!",
+      "retryOnFail": false,
+      "maxTries": 5,
+      "waitBetweenTries": 5000
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "330bae9e-bf98-4a59-b300-0f961f35f7fb",
+              "name": "finalPrompt",
+              "value": "# 图片审核任务 - 有附件、有文字、无款式\n\n## 审核场景\n\n有附件 + 有文字 + 无款式的情况\n\n---\n\n## 步骤1：识别图片类型\n\n### 识别附件图（Attachment Image）\n\n**附件图的典型特征**：\n- \"左上角有水印附件图\"\n- 用户提供的参考图（纯照片）\n- 包含真实拍摄的人、动物、物品照片等具体内容\n- 需要在稿件图中被使用/呈现\n\n### 识别稿件图（Product Design Draft）\n\n**稿件图的典型特征**：\n- 左上角有水印\"稿件图\"\n- 根据用户设计要求进行定制的美工最终设计作品\n- 已应用特定的文字、图形元素\n- 通常只有图形设计，不是参考图\n\n### 识别产品效果图（product image）\n\n**产品效果图的典型特征**：\n\n- 通常是给客户看到的产品效果图\n- 通常是有华丽的背景和产品实体展现出来给客户看\n- 我们的稿件最终会应用到产品上面\n\n---\n\n## 步骤2：理解设计要求\n\n设计要求内容：`${requirement}`\n\n**需要提取的信息**：\n\n1. **定制文字**\n   - 提取出设计要求中需要定制的英文\n\n2. **图形/图案要求**\n   - 设计要求中指定的图案/图形元素\n   - 通常来自于附件图的内容\n\n3. **附件使用要求**\n   - 哪些附件需要在稿件图中使用\n   - 附件的使用位置和方式\n\n---\n\n## 步骤3：逐一对比审核（仅审核稿件图）\n\n### 关键原则\n\n- **仅以稿件图为审核对象**\n- **附件图用于验证稿件图是否使用了提供的内容**\n\n### 审核流程\n\n#### 第一步：文字内容\n\n1. **提取稿件图中的所有文字内容**\n2. **与设计要求中的定制文字对比**\n3. **大小写处理**：按照设计要求判断，如果设计要求没有限制大小写，则不关注大小写差异\n4. **符号处理**：设计要求中的\"=\"作为分割符不参与判断；”&“符号可以替换为“and”；其他符号自行判断需不需要；\n5. **不清晰文字处理**：由于有的时候文字是花字，所以判断起来会比较困难，这时候只要稿件中呈现出来的大致满足设计要求中定制的即可\n\n\n#### 第二步：附件检查\n\n**核心目标**：验证稿件图中的图形/图案与附件图是否完全一致。\n\n**操作流程**：\n1. **基准确认**：仔细观察附件图，明确其中包含的内容。\n2. **内容匹配**：检查稿件图是否准确使用了附件图。\n\n\n**判断标准**：附件中的图案内容是否在稿件图中呈现。\n\n---\n\n## 步骤4：注意事项\n- 设计要求中的\"=\"作为分割符\n- 刺绣类产品只需要关注文本和字体，不需要关注颜色，刺绣的位置\n- 如果是定制地图陶瓷纪念品挂件，附件一般都是地图+红点（标注位置用的），并且设计要求中的地址信息不需要以文本呈现\n- 如果是玻璃纪念品挂件，稿件做的文字颜色和图案的颜色需要与产品效果图保持相同\n- 如果是亚克力纪念品挂件，如果有颜色要求：参考提供的产品效果图中的颜色示例，看稿件图是否符合设计要求中的颜色需求\n- 不需要关注工厂反馈\n- 稿件图有镜像的不需要关注镜像的内容\n- 附件是卡通圣诞门口场景（圣诞树、雪人、门等），不需要关注\n- 不需要关注背景颜色\n\n---\n\n## 步骤5：返回审核结果\n\n### 输出格式\n\n{ \"pass\": true/false, \"reason\": [\"原因1\", \"原因2\"] }\n\n### 输出要求（严格遵守）\n\n1. **仅返回纯JSON字符串**，不添加任何解释、前缀、后缀或多余文字；\n\n2. **pass值**：仅能为 true 或 false（布尔类型，不加引号）；\n\n3. **reason值**：数组格式，每个元素为字符串，必须包含：\n\n **通过示例**\n\n {\"pass\": true, \"reason\": [\"文字'Happy Birthday'准确无误\", \"附件图（猫咪照片）已正确使用在中心位置\"]}\n\n **不通过示例**\n\n {\"pass\": false, \"reason\": [\"文字错误：设计要求为'Happy Birthday'，稿件图为'Happy Holiday'\"]}\n",
+              "type": "string"
+            },
+            {
+              "id": "355e9ee5-b0f5-46ef-a242-00658740b770",
+              "name": "=requirement",
+              "value": "={{ $('全都要').item.json.requirement }}",
+              "type": "string"
+            },
+            {
+              "id": "c7c86622-3fac-462a-a361-ee825e87bc1e",
+              "name": "designUrls",
+              "value": "={{ $('全都要').item.json.designUrls }}",
+              "type": "string"
+            },
+            {
+              "id": "49ddfc95-c631-4d8d-bf4a-eeae10310b3f",
+              "name": "attachmentUrls",
+              "value": "={{ $('全都要').item.json.attachmentUrls }}",
+              "type": "array"
+            },
+            {
+              "id": "531de658-14cb-4e7e-946a-a38924f18ccf",
+              "name": "=businessOrderId",
+              "value": "={{ $('附件为空').item.json.body[0].businessOrderId }}",
+              "type": "string"
+            },
+            {
+              "id": "bb24e008-6459-4ff1-af11-6481f3367d2c",
+              "name": "originUrls",
+              "value": "={{ $('全都要').item.json.originUrls }}",
+              "type": "array"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "include": "selected",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        -768,
+        464
+      ],
+      "id": "6cf2a2ef-ea94-461a-8a27-b4d98844a1a5",
+      "name": "有附件 有文字 无款式",
+      "alwaysOutputData": false
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.bltcy.ai/v1/chat/completions",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer sk-bFbE6BpDnJyx1SgYskJhppISbwRInnK3IyJKIkQICr7o8Bp5"
+            },
+            {
+              "name": "Content-Type",
+              "value": "=application/json"
+            },
+            {
+              "name": "Prefer",
+              "value": "wait"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ $json.body }}",
+        "options": {
+          "timeout": 200000
+        }
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.3,
+      "position": [
+        -96,
+        272
+      ],
+      "id": "3c01ef32-943e-4dff-b59a-a76fe5b57698",
+      "name": "GPT5好样的",
+      "retryOnFail": false,
+      "maxTries": 5
+    },
+    {
+      "parameters": {
+        "jsCode": "// 节点2：构建请求体（对齐你期望的格式）\nconst node1Output = $input.first()?.json || {}; \n// 稿件审核的核心Prompt - 没有则为空\nconst basePrompt = typeof node1Output.Prompt === 'string' \n  ? node1Output.Prompt.trim() \n  : \"\";\n\nconst baseData = typeof node1Output.baseData === 'object' && node1Output.baseData !== null \n  ? node1Output.baseData \n  : {}; \n\n// 解析 allImageUrls（如果是JSON字符串）\nlet allImageUrls = [];\ntry {\n  if (typeof baseData.allImageUrls === 'string') {\n    allImageUrls = JSON.parse(baseData.allImageUrls);\n  } else if (Array.isArray(baseData.allImageUrls)) {\n    allImageUrls = baseData.allImageUrls;\n  }\n} catch (e) {\n  console.error(\"解析 allImageUrls 失败:\", e);\n}\n\n// 过滤有效图片URL\nconst filterValidImageUrls = (urls) => {\n  return Array.isArray(urls) \n    ? urls.filter(url => typeof url === 'string' && url.trim() !== '' && url.startsWith('http')) \n    : [];\n};\n\nconst validImageUrls = filterValidImageUrls(allImageUrls);\n\n// 构建 content 数组（完全按照你期望的格式）\nconst content = [\n  {\n    \"type\": \"text\",\n    \"text\": basePrompt  // 这里会是传入的Prompt或空字符串\n  }\n];\n\n// 添加所有图片URL到content中\nvalidImageUrls.forEach(url => {\n  content.push({\n    \"type\": \"image_url\",\n    \"image_url\": {\n      \"url\": url.trim()\n    }\n  });\n});\n\n// 构建 messages\nconst messages = [\n  { \n    \"role\": \"user\",\n    \"content\": content \n  }\n];\n\n// 模型名称\nconst modelName = $vars.model_name || 'gpt-5.1'; \n\n// 构建最终请求体\nconst requestBody = {\n  body: {\n    \"model\": modelName,\n    \"messages\": messages,\n    \"max_completion_tokens\": 4000\n  }\n};\n\n// 校验\nif (!modelName) throw new Error('模型名称不能为空');\nif (!Array.isArray(messages) || messages.length === 0) {\n  throw new Error('messages字段不能为空');\n}\nif (!Array.isArray(content) || content.length === 0) {\n  throw new Error('content必须包含文本项');\n}\n\n// 调试：输出请求体结构\nconsole.log(\"构建的请求体格式：\", JSON.stringify(requestBody.body, null, 2));\n\n// 输出请求体\nreturn { json: requestBody };"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -320,
+        656
+      ],
+      "id": "f207f4a8-6791-4859-9c0e-bba715076f5a",
+      "name": "构建请求体2"
+    },
+    {
+      "parameters": {
+        "jsCode": "// 节点：构建提示词（适配新输入结构）\n// 输入：业务数据 + 已生成的 finalPrompt\n// 输出：包含优化后提示词的JSON\n\n// 1. 读取输入数据\nconst inputData = $input.first().json;\n\n// 2. 提取必要字段\nconst requirement = inputData.requirement || '无明确设计要求';\n\n// 3. 处理 finalPrompt\nlet finalPrompt = '';\n\nif (inputData.finalPrompt) {\n  // 如果上游已经生成了 finalPrompt，需要替换 ${requirement} 占位符\n  finalPrompt = inputData.finalPrompt.replace('${requirement}', requirement);\n} else {\n  // 如果没有，则自己生成（兼容旧版本）\n  const watermarkInstruction = inputData.watermarkInstruction || '';\n  const baseAuditRulesTemplate = inputData.baseAuditRules || '';\n  const noAttachmentNote = inputData.noAttachmentNote || '';\n  const hasAttachment = inputData.hasAttachment || false;\n  \n  const baseAuditRules = baseAuditRulesTemplate.replace('${requirement}', requirement);\n  \n  if (hasAttachment) {\n    finalPrompt = `${watermarkInstruction}${baseAuditRules}`;\n  } else {\n    finalPrompt = `${watermarkInstruction}${noAttachmentNote}${baseAuditRules}`;\n  }\n}\n\n// 4. 输出结果\nreturn {\n  json: {\n    Prompt: finalPrompt,\n    baseData: {\n      originalCount: inputData.originalCount || 0,\n      attachmentCount: inputData.attachmentCount || 0,\n      designCount: inputData.designCount || 0,\n      allImageUrls: inputData.allImageUrls || [],\n      hasAttachment: inputData.hasAttachment || false\n    }\n  }\n};\n"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -544,
+        656
+      ],
+      "id": "23056395-1460-43f1-95b8-14481135555e",
+      "name": "整合3"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.bltcy.ai/v1/chat/completions",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer sk-bFbE6BpDnJyx1SgYskJhppISbwRInnK3IyJKIkQICr7o8Bp5"
+            },
+            {
+              "name": "Content-Type",
+              "value": "=application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ $json.body }}",
+        "options": {
+          "timeout": 200000
+        }
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.3,
+      "position": [
+        -96,
+        656
+      ],
+      "id": "a9ec0c73-6dfe-4090-9b98-59927f5a40dd",
+      "name": "GPT5!!1",
+      "retryOnFail": false,
+      "maxTries": 5,
+      "waitBetweenTries": 5000
+    },
+    {
+      "parameters": {
+        "jsCode": "// 节点2：构建请求体（对齐你期望的格式）\nconst node1Output = $input.first()?.json || {}; \n// 稿件审核的核心Prompt - 没有则为空\nconst basePrompt = typeof node1Output.Prompt === 'string' \n  ? node1Output.Prompt.trim() \n  : \"\";\n\nconst baseData = typeof node1Output.baseData === 'object' && node1Output.baseData !== null \n  ? node1Output.baseData \n  : {}; \n\n// 解析 allImageUrls（如果是JSON字符串）\nlet allImageUrls = [];\ntry {\n  if (typeof baseData.allImageUrls === 'string') {\n    allImageUrls = JSON.parse(baseData.allImageUrls);\n  } else if (Array.isArray(baseData.allImageUrls)) {\n    allImageUrls = baseData.allImageUrls;\n  }\n} catch (e) {\n  console.error(\"解析 allImageUrls 失败:\", e);\n}\n\n// 过滤有效图片URL\nconst filterValidImageUrls = (urls) => {\n  return Array.isArray(urls) \n    ? urls.filter(url => typeof url === 'string' && url.trim() !== '' && url.startsWith('http')) \n    : [];\n};\n\nconst validImageUrls = filterValidImageUrls(allImageUrls);\n\n// 构建 content 数组（完全按照你期望的格式）\nconst content = [\n  {\n    \"type\": \"text\",\n    \"text\": basePrompt  // 这里会是传入的Prompt或空字符串\n  }\n];\n\n// 添加所有图片URL到content中\nvalidImageUrls.forEach(url => {\n  content.push({\n    \"type\": \"image_url\",\n    \"image_url\": {\n      \"url\": url.trim()\n    }\n  });\n});\n\n// 构建 messages\nconst messages = [\n  { \n    \"role\": \"user\",\n    \"content\": content \n  }\n];\n\n// 模型名称\nconst modelName = $vars.model_name || 'gpt-5.1'; \n\n// 构建最终请求体\nconst requestBody = {\n  body: {\n    \"model\": modelName,\n    \"messages\": messages,\n    \"max_completion_tokens\": 4000\n  },\n  \n};\n\n// 校验\nif (!modelName) throw new Error('模型名称不能为空');\nif (!Array.isArray(messages) || messages.length === 0) {\n  throw new Error('messages字段不能为空');\n}\nif (!Array.isArray(content) || content.length === 0) {\n  throw new Error('content必须包含文本项');\n}\n\n// 调试：输出请求体结构\nconsole.log(\"构建的请求体格式：\", JSON.stringify(requestBody.body, null, 2));\n\n// 输出请求体\nreturn { json: requestBody };"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -320,
+        848
+      ],
+      "id": "3b8346d2-d58c-4547-a702-2e4aeba8de5b",
+      "name": "构建请求体3"
+    },
+    {
+      "parameters": {
+        "jsCode": "// 节点：构建提示词（适配新输入结构）\n// 输入：业务数据 + 已生成的 finalPrompt\n// 输出：包含优化后提示词的JSON\n\n// 1. 读取输入数据\nconst inputData = $input.first().json;\n\n// 2. 提取必要字段\nconst requirement = inputData.requirement || '无明确设计要求';\n\n// 3. 处理 finalPrompt\nlet finalPrompt = '';\n\nif (inputData.finalPrompt) {\n  // 如果上游已经生成了 finalPrompt，需要替换 ${requirement} 占位符\n  finalPrompt = inputData.finalPrompt.replace('${requirement}', requirement);\n} else {\n  // 如果没有，则自己生成（兼容旧版本）\n  const watermarkInstruction = inputData.watermarkInstruction || '';\n  const baseAuditRulesTemplate = inputData.baseAuditRules || '';\n  const noAttachmentNote = inputData.noAttachmentNote || '';\n  const hasAttachment = inputData.hasAttachment || false;\n  \n  const baseAuditRules = baseAuditRulesTemplate.replace('${requirement}', requirement);\n  \n  if (hasAttachment) {\n    finalPrompt = `${watermarkInstruction}${baseAuditRules}`;\n  } else {\n    finalPrompt = `${watermarkInstruction}${noAttachmentNote}${baseAuditRules}`;\n  }\n}\n\n// 4. 合并所有图片URL\nlet allImageUrls = [];\n\n// 如果有 attachmentUrls，解析并添加\nif (inputData.attachmentUrls) {\n  if (Array.isArray(inputData.attachmentUrls)) {\n    allImageUrls = [...allImageUrls, ...inputData.attachmentUrls];\n  } else {\n    try {\n      const parsedAttachments = JSON.parse(inputData.attachmentUrls);\n      allImageUrls = [...allImageUrls, ...parsedAttachments];\n    } catch (e) {\n      allImageUrls = [...allImageUrls, inputData.attachmentUrls];\n    }\n  }\n}\n\n// 如果有 designUrls，解析并添加\nif (inputData.designUrls) {\n  if (Array.isArray(inputData.designUrls)) {\n    allImageUrls = [...allImageUrls, ...inputData.designUrls];\n  } else {\n    try {\n      const parsedDesigns = JSON.parse(inputData.designUrls);\n      allImageUrls = [...allImageUrls, ...parsedDesigns];\n    } catch (e) {\n      allImageUrls = [...allImageUrls, inputData.designUrls];\n    }\n  }\n}\n\n// 5. 计算各种图片的数量\nconst originalCount = inputData.originalCount || 0;\nconst attachmentCount = Array.isArray(inputData.attachmentUrls) \n  ? inputData.attachmentUrls.length \n  : (inputData.attachmentCount || allImageUrls.filter(url => \n      typeof inputData.attachmentUrls === 'string' && \n      inputData.attachmentUrls.includes(url)\n    ).length || 0);\nconst designCount = Array.isArray(inputData.designUrls) \n  ? inputData.designUrls.length \n  : (inputData.designCount || allImageUrls.filter(url => \n      typeof inputData.designUrls === 'string' && \n      inputData.designUrls.includes(url)\n    ).length || 0);\n\n// 6. 输出结果\nreturn {\n  json: {\n    Prompt: finalPrompt,\n    baseData: {\n      originalCount: originalCount,\n      attachmentCount: attachmentCount,\n      designCount: designCount,\n      allImageUrls: allImageUrls, // 合并后的所有图片URL\n      hasAttachment: inputData.hasAttachment || false\n    }\n  }\n};"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -544,
+        848
+      ],
+      "id": "1d5d4e53-e02a-413f-a8f8-abe8cb3f7c17",
+      "name": "整合4"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.bltcy.ai/v1/chat/completions",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer sk-bFbE6BpDnJyx1SgYskJhppISbwRInnK3IyJKIkQICr7o8Bp5"
+            },
+            {
+              "name": "Content-Type",
+              "value": "=application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ $json.body }}",
+        "options": {
+          "timeout": 200000
+        }
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.3,
+      "position": [
+        -96,
+        848
+      ],
+      "id": "def1c377-22bb-4c91-bcdf-f2f6ee98bc70",
+      "name": "GPT5!!2",
+      "retryOnFail": false,
+      "maxTries": 5,
+      "waitBetweenTries": 5000
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ $json }}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.4,
+      "position": [
+        352,
+        656
+      ],
+      "id": "fc98c580-d68b-4312-94c9-785f377b7497",
+      "name": "Respond to Webhook4"
+    },
+    {
+      "parameters": {
+        "jsCode": "// 节点2：构建请求体（对齐你期望的格式）\nconst node1Output = $input.first()?.json || {}; \n// 稿件审核的核心Prompt - 没有则为空\nconst basePrompt = typeof node1Output.Prompt === 'string' \n  ? node1Output.Prompt.trim() \n  : \"\";\n\nconst baseData = typeof node1Output.baseData === 'object' && node1Output.baseData !== null \n  ? node1Output.baseData \n  : {}; \n\n// 解析 allImageUrls（如果是JSON字符串）\nlet allImageUrls = [];\ntry {\n  if (typeof baseData.allImageUrls === 'string') {\n    allImageUrls = JSON.parse(baseData.allImageUrls);\n  } else if (Array.isArray(baseData.allImageUrls)) {\n    allImageUrls = baseData.allImageUrls;\n  }\n} catch (e) {\n  console.error(\"解析 allImageUrls 失败:\", e);\n}\n\n// 过滤有效图片URL\nconst filterValidImageUrls = (urls) => {\n  return Array.isArray(urls) \n    ? urls.filter(url => typeof url === 'string' && url.trim() !== '' && url.startsWith('http')) \n    : [];\n};\n\nconst validImageUrls = filterValidImageUrls(allImageUrls);\n\n// 构建 content 数组（完全按照你期望的格式）\nconst content = [\n  {\n    \"type\": \"text\",\n    \"text\": basePrompt  // 这里会是传入的Prompt或空字符串\n  }\n];\n\n// 添加所有图片URL到content中\nvalidImageUrls.forEach(url => {\n  content.push({\n    \"type\": \"image_url\",\n    \"image_url\": {\n      \"url\": url.trim()\n    }\n  });\n});\n\n// 构建 messages\nconst messages = [\n  { \n    \"role\": \"user\",\n    \"content\": content \n  }\n];\n\n// 模型名称\nconst modelName = $vars.model_name || 'gpt-5.1'; \n\n// 构建最终请求体\nconst requestBody = {\n  body: {\n    \"model\": modelName,\n    \"messages\": messages,\n    \"temperature\":0.2,\n    \"max_completion_tokens\": 4000\n  },\n  headers: {\n    'Authorization': $vars.api_key ? `Bearer ${$vars.api_key.trim()}` : '',\n    'Content-Type': 'application/json'\n\n  },\n  // 保留统计信息\n  originalCount: Number(baseData.originalCount) || 0,\n  attachmentCount: Number(baseData.attachmentCount) || 0,\n  designCount: Number(baseData.designCount) || 0\n};\n\n// 校验\nif (!modelName) throw new Error('模型名称不能为空');\nif (!Array.isArray(messages) || messages.length === 0) {\n  throw new Error('messages字段不能为空');\n}\nif (!Array.isArray(content) || content.length === 0) {\n  throw new Error('content必须包含文本项');\n}\n\n// 调试：输出请求体结构\nconsole.log(\"构建的请求体格式：\", JSON.stringify(requestBody.body, null, 2));\n\n// 输出请求体\nreturn { json: requestBody };"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -320,
+        -496
+      ],
+      "id": "ef4ba02a-9c71-4cbe-beec-e898b217361a",
+      "name": "构建请求体4"
+    },
+    {
+      "parameters": {
+        "jsCode": "// 节点：构建提示词（适配新输入结构）\n// 输入：业务数据 + 已生成的 finalPrompt\n// 输出：包含优化后提示词的JSON\n\n// 1. 读取输入数据\nconst inputData = $input.first().json;\n\n// 2. 提取必要字段\nconst requirement = inputData.requirement || '无明确设计要求';\n\n// 3. 处理 finalPrompt\nlet finalPrompt = '';\n\nif (inputData.finalPrompt) {\n  // 如果上游已经生成了 finalPrompt，需要替换 ${requirement} 占位符\n  finalPrompt = inputData.finalPrompt.replace('${requirement}', requirement);\n} else {\n  // 如果没有，则自己生成（兼容旧版本）\n  const watermarkInstruction = inputData.watermarkInstruction || '';\n  const baseAuditRulesTemplate = inputData.baseAuditRules || '';\n  const noAttachmentNote = inputData.noAttachmentNote || '';\n  const hasAttachment = inputData.hasAttachment || false;\n  \n  const baseAuditRules = baseAuditRulesTemplate.replace('${requirement}', requirement);\n  \n  if (hasAttachment) {\n    finalPrompt = `${watermarkInstruction}${baseAuditRules}`;\n  } else {\n    finalPrompt = `${watermarkInstruction}${noAttachmentNote}${baseAuditRules}`;\n  }\n}\n\n// 4. 合并所有图片URL\nconst originUrls = JSON.parse(inputData.originUrls || '[]');\nconst designUrls = inputData.designUrls || [];\nconst allImageUrls = [...originUrls, ...designUrls];\n\n// 5. 输出结果\nreturn {\n  json: {\n    Prompt: finalPrompt,\n    baseData: {\n      originalCount: inputData.originalCount || 0,\n      attachmentCount: inputData.attachmentCount || 0,\n      designCount: inputData.designCount || 0,\n      allImageUrls: allImageUrls, // 合并后的所有图片URL\n      hasAttachment: inputData.hasAttachment || false\n    }\n  }\n};"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -544,
+        -496
+      ],
+      "id": "81abf5a9-d45a-4543-a191-6ccd857261d5",
+      "name": "整合5"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.bltcy.ai/v1/chat/completions",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer sk-bFbE6BpDnJyx1SgYskJhppISbwRInnK3IyJKIkQICr7o8Bp5"
+            },
+            {
+              "name": "Content-Type",
+              "value": "=application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ $json.body }}",
+        "options": {
+          "timeout": 300000
+        }
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.3,
+      "position": [
+        -96,
+        -496
+      ],
+      "id": "c9058376-cb4f-4b76-8902-c3e28d772942",
+      "name": "GPT5!!3",
+      "retryOnFail": false,
+      "maxTries": 5,
+      "waitBetweenTries": 5000
+    },
+    {
+      "parameters": {
+        "jsCode": "// 节点2：构建请求体（对齐你期望的格式）\nconst node1Output = $input.first()?.json || {}; \n// 稿件审核的核心Prompt - 没有则为空\nconst basePrompt = typeof node1Output.Prompt === 'string' \n  ? node1Output.Prompt.trim() \n  : \"\";\n\nconst baseData = typeof node1Output.baseData === 'object' && node1Output.baseData !== null \n  ? node1Output.baseData \n  : {}; \n\n// 解析 allImageUrls（如果是JSON字符串）\nlet allImageUrls = [];\ntry {\n  if (typeof baseData.allImageUrls === 'string') {\n    allImageUrls = JSON.parse(baseData.allImageUrls);\n  } else if (Array.isArray(baseData.allImageUrls)) {\n    allImageUrls = baseData.allImageUrls;\n  }\n} catch (e) {\n  console.error(\"解析 allImageUrls 失败:\", e);\n}\n\n// 过滤有效图片URL\nconst filterValidImageUrls = (urls) => {\n  return Array.isArray(urls) \n    ? urls.filter(url => typeof url === 'string' && url.trim() !== '' && url.startsWith('http')) \n    : [];\n};\n\nconst validImageUrls = filterValidImageUrls(allImageUrls);\n\n// 构建 content 数组（完全按照你期望的格式）\nconst content = [\n  {\n    \"type\": \"text\",\n    \"text\": basePrompt  // 这里会是传入的Prompt或空字符串\n  }\n];\n\n// 添加所有图片URL到content中\nvalidImageUrls.forEach(url => {\n  content.push({\n    \"type\": \"image_url\",\n    \"image_url\": {\n      \"url\": url.trim()\n    }\n  });\n});\n\n// 构建 messages\nconst messages = [\n  { \n    \"role\": \"user\",\n    \"content\": content \n  }\n];\n\n// 模型名称\nconst modelName = $vars.model_name || 'gpt-5.1'; \n\n// 构建最终请求体\nconst requestBody = {\n  body: {\n    \"model\": modelName,\n    \"messages\": messages,\n    \"max_completion_tokens\": 4000\n  }\n};\n\n// 校验\nif (!modelName) throw new Error('模型名称不能为空');\nif (!Array.isArray(messages) || messages.length === 0) {\n  throw new Error('messages字段不能为空');\n}\nif (!Array.isArray(content) || content.length === 0) {\n  throw new Error('content必须包含文本项');\n}\n\n// 调试：输出请求体结构\nconsole.log(\"构建的请求体格式：\", JSON.stringify(requestBody.body, null, 2));\n\n// 输出请求体\nreturn { json: requestBody };"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -320,
+        -304
+      ],
+      "id": "8a217c3d-9f5c-48d2-b9c1-0c387f6a6ca3",
+      "name": "构建请求体5"
+    },
+    {
+      "parameters": {
+        "jsCode": "// 节点：构建提示词（适配新输入结构）\n// 输入：业务数据 + 已生成的 finalPrompt\n// 输出：包含优化后提示词的JSON\n\n// 1. 读取输入数据\nconst inputData = $input.first().json;\n\n// 2. 提取必要字段\nconst requirement = inputData.requirement || '无明确设计要求';\n\n// 3. 处理 finalPrompt\nlet finalPrompt = '';\n\nif (inputData.finalPrompt) {\n  // 如果上游已经生成了 finalPrompt，需要替换 ${requirement} 占位符\n  finalPrompt = inputData.finalPrompt.replace('${requirement}', requirement);\n} else {\n  // 如果没有，则自己生成（兼容旧版本）\n  const watermarkInstruction = inputData.watermarkInstruction || '';\n  const baseAuditRulesTemplate = inputData.baseAuditRules || '';\n  const noAttachmentNote = inputData.noAttachmentNote || '';\n  const hasAttachment = inputData.hasAttachment || false;\n  \n  const baseAuditRules = baseAuditRulesTemplate.replace('${requirement}', requirement);\n  \n  if (hasAttachment) {\n    finalPrompt = `${watermarkInstruction}${baseAuditRules}`;\n  } else {\n    finalPrompt = `${watermarkInstruction}${noAttachmentNote}${baseAuditRules}`;\n  }\n}\n\n// 4. 输出结果\nreturn {\n  json: {\n    Prompt: finalPrompt,\n    baseData: {\n      originalCount: inputData.originalCount || 0,\n      attachmentCount: inputData.attachmentCount || 0,\n      designCount: inputData.designCount || 0,\n      //只需要稿件即可\n      allImageUrls: inputData.allImageUrls || [],\n      hasAttachment: inputData.hasAttachment || false\n    }\n  }\n};\n"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -544,
+        -304
+      ],
+      "id": "f1122797-0795-4c70-83d1-ab214a01295a",
+      "name": "整合6"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.bltcy.ai/v1/chat/completions",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer sk-bFbE6BpDnJyx1SgYskJhppISbwRInnK3IyJKIkQICr7o8Bp5"
+            },
+            {
+              "name": "Content-Type",
+              "value": "=application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ $json.body }}",
+        "options": {
+          "timeout": 200000
+        }
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.3,
+      "position": [
+        -96,
+        -304
+      ],
+      "id": "6e5d501a-d700-46f9-b514-05b8b980ba23",
+      "name": "GPT5!!4",
+      "retryOnFail": false,
+      "maxTries": 5,
+      "waitBetweenTries": 5000
+    },
+    {
+      "parameters": {
+        "jsCode": "// 节点2：构建请求体（对齐你期望的格式）\nconst node1Output = $input.first()?.json || {}; \n// 稿件审核的核心Prompt - 没有则为空\nconst basePrompt = typeof node1Output.Prompt === 'string' \n  ? node1Output.Prompt.trim() \n  : \"\";\n\nconst baseData = typeof node1Output.baseData === 'object' && node1Output.baseData !== null \n  ? node1Output.baseData \n  : {}; \n\n// 解析 allImageUrls（如果是JSON字符串）\nlet allImageUrls = [];\ntry {\n  if (typeof baseData.allImageUrls === 'string') {\n    allImageUrls = JSON.parse(baseData.allImageUrls);\n  } else if (Array.isArray(baseData.allImageUrls)) {\n    allImageUrls = baseData.allImageUrls;\n  }\n} catch (e) {\n  console.error(\"解析 allImageUrls 失败:\", e);\n}\n\n// 过滤有效图片URL\nconst filterValidImageUrls = (urls) => {\n  return Array.isArray(urls) \n    ? urls.filter(url => typeof url === 'string' && url.trim() !== '' && url.startsWith('http')) \n    : [];\n};\n\nconst validImageUrls = filterValidImageUrls(allImageUrls);\n\n// 构建 content 数组（完全按照你期望的格式）\nconst content = [\n  {\n    \"type\": \"text\",\n    \"text\": basePrompt  // 这里会是传入的Prompt或空字符串\n  }\n];\n\n// 添加所有图片URL到content中\nvalidImageUrls.forEach(url => {\n  content.push({\n    \"type\": \"image_url\",\n    \"image_url\": {\n      \"url\": url.trim()\n    }\n  });\n});\n\n// 构建 messages\nconst messages = [\n  { \n    \"role\": \"user\",\n    \"content\": content \n  }\n];\n\n// 模型名称\nconst modelName = $vars.model_name || 'gpt-5.1'; \n\n// 构建最终请求体\nconst requestBody = {\n  body: {\n    \"model\": modelName,\n    \"messages\": messages,\n    \"max_completion_tokens\": 4000\n  }\n};\n\n// 校验\nif (!modelName) throw new Error('模型名称不能为空');\nif (!Array.isArray(messages) || messages.length === 0) {\n  throw new Error('messages字段不能为空');\n}\nif (!Array.isArray(content) || content.length === 0) {\n  throw new Error('content必须包含文本项');\n}\n\n// 调试：输出请求体结构\nconsole.log(\"构建的请求体格式：\", JSON.stringify(requestBody.body, null, 2));\n\n// 输出请求体\nreturn { json: requestBody };"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -320,
+        -112
+      ],
+      "id": "ee3719c0-659e-4d87-8263-0ada724b477e",
+      "name": "构建请求体6"
+    },
+    {
+      "parameters": {
+        "jsCode": "// 节点：构建提示词（适配新输入结构）\n// 输入：业务数据 + 已生成的 finalPrompt\n// 输出：包含优化后提示词的JSON\n\n// 1. 读取输入数据\nconst inputData = $input.first().json;\n\n// 2. 提取必要字段\nconst requirement = inputData.requirement || '无明确设计要求';\n\n// 3. 处理 finalPrompt\nlet finalPrompt = '';\n\nif (inputData.finalPrompt) {\n  // 如果上游已经生成了 finalPrompt，需要替换 ${requirement} 占位符\n  finalPrompt = inputData.finalPrompt.replace('${requirement}', requirement);\n} else {\n  // 如果没有，则自己生成（兼容旧版本）\n  const watermarkInstruction = inputData.watermarkInstruction || '';\n  const baseAuditRulesTemplate = inputData.baseAuditRules || '';\n  const noAttachmentNote = inputData.noAttachmentNote || '';\n  const hasAttachment = inputData.hasAttachment || false;\n  \n  const baseAuditRules = baseAuditRulesTemplate.replace('${requirement}', requirement);\n  \n  if (hasAttachment) {\n    finalPrompt = `${watermarkInstruction}${baseAuditRules}`;\n  } else {\n    finalPrompt = `${watermarkInstruction}${noAttachmentNote}${baseAuditRules}`;\n  }\n}\n\n// 4. 合并所有图片URL\nlet originUrls = [];\nlet designUrls = [];\n\n// 处理 originUrls - 可能已经是数组或需要解析\nif (inputData.originUrls) {\n  if (Array.isArray(inputData.originUrls)) {\n    // 已经是数组，直接使用\n    originUrls = inputData.originUrls;\n  } else {\n    // 尝试解析为JSON字符串\n    try {\n      originUrls = JSON.parse(inputData.originUrls);\n    } catch (e) {\n      // 如果不是JSON，当作单个URL处理\n      originUrls = [inputData.originUrls];\n    }\n  }\n}\n\n// 处理 designUrls - 可能已经是数组或需要解析\nif (inputData.designUrls) {\n  if (Array.isArray(inputData.designUrls)) {\n    // 已经是数组，直接使用\n    designUrls = inputData.designUrls;\n  } else {\n    // 尝试解析为JSON字符串\n    try {\n      designUrls = JSON.parse(inputData.designUrls);\n    } catch (e) {\n      // 如果不是JSON，当作单个URL处理\n      designUrls = [inputData.designUrls];\n    }\n  }\n}\n\n// 合并所有URL\nconst allImageUrls = [...originUrls, ...designUrls];\n\n// 5. 输出结果\nreturn {\n  json: {\n    Prompt: finalPrompt,\n    baseData: {\n      originalCount: originUrls.length,\n      attachmentCount: inputData.attachmentCount || 0,\n      designCount: designUrls.length,\n      allImageUrls: allImageUrls, // 合并后的所有图片URL\n      hasAttachment: inputData.hasAttachment || false\n    }\n  }\n};"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -544,
+        -112
+      ],
+      "id": "ad19eb88-a4eb-46d2-bc18-815cfb8cd646",
+      "name": "整合7"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.bltcy.ai/v1/chat/completions",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer sk-bFbE6BpDnJyx1SgYskJhppISbwRInnK3IyJKIkQICr7o8Bp5"
+            },
+            {
+              "name": "Content-Type",
+              "value": "=application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ $json.body }}",
+        "options": {
+          "timeout": 200000
+        }
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.3,
+      "position": [
+        -96,
+        -112
+      ],
+      "id": "7762e2f3-a41f-46f1-8c5d-1960d88fc60b",
+      "name": "GPT5!!5",
+      "retryOnFail": false,
+      "maxTries": 5,
+      "waitBetweenTries": 5000
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "330bae9e-bf98-4a59-b300-0f961f35f7fb",
+              "name": "finalPrompt",
+              "value": "# 图片审核任务 - 无附件、无文字、有款式\n\n## 步骤1：识别图片类型\n\n### 第一步：识别款式图（Style Reference Image）\n\n**款式图的典型特征**（满足以下任一条即可判定为款式图）：\n\n1. **多样本展示布局**\n   - 一张图里出现多个小样本、小缩略图\n   - 如：\"Style A / Style B / Style C\" 或 \"1-9号排版\"\n   - 通常采用九宫格、网格、多宫格等排版方式\n\n2. **明显的标注文字**\n   - 画面上标注有 \"Style 1, Style 2\", \"Layout A, Layout B\"\n   - 或 \"Font options / Color options / Background options\"\n   - 或 \"Choose your layout / Choose your style\"\n   - 英文字母A/B/C等标注在图片旁边\n\n3. **示意图/排版表特征**\n   - 不像真实产品照片，更像表格或排版示意图\n   - 白底、灰底为主，元素排列整齐规律\n   - 缺少场景感（无桌子、手、房间、模特等背景）\n\n4. **多个文字区域说明**\n   - 左侧有文字解释，右侧对应案例图\n   - 每个样本角落标注 \"Option 1 / Option 2\" 等说明\n\n### 第二步：识别稿件图（Product Design Draft）\n\n**稿件图的典型特征**：\n\n1. **设计定制特征**\n   - 根据用户设计要求进行定制\n   - 已应用特定的款式、图案\n   - 美工最终设计作品，通常只有图形设计\n\n---\n\n## 步骤2：理解设计要求\n\n设计要求内容：`${requirement}`\n\n**从设计要求中提取以下信息**：\n\n1. **定制款式**\n   - 设计要求中指定的款式选项（如款式A、款式B等）\n   - 通常出现在括号内或特殊标注中\n\n2. **图形要求**\n   - 设计要求中指定的图案/图形元素\n   - 装饰性元素、图标、符号等\n\n---\n\n## 步骤3：逐一对比审核（仅审核稿件图）\n\n### 关键原则\n\n- **仅以稿件图为审核对象**\n- **款式图用于验证稿件图的款式选择是否正确**\n- **其他参考图片不影响最终判断**\n\n### 审核流程\n\n#### 第一步：款式选择检查\n\n- **操作步骤**：\n  1. 在款式图中找到对应的样式参考\n  2. 将稿件图与款式图中的对应样式进行对比\n  3. 验证稿件图采用的款式是否与设计要求一致（严格）\n\n- **判断标准**：稿件图的款式特征是否与所选款式相符\n\n---\n\n## 步骤4：注意事项\n\n- 刺绣类产品只需要关注文本和字体，不需要关注颜色，刺绣的位置\n- 首饰类产品只需要关注文本和字体，不需要关注颜色，不需要关注月石这一类款式\n- 不需要关注工厂反馈\n- 稿件图有镜像的不需要关注镜像的内容\n\n## 步骤5：返回审核结果\n\n### 输出格式\n\n{ \"pass\": true/false, \"reason\": [\"原因1\", \"原因2\"] }\n\n### 输出要求\n\n1. **仅返回纯JSON字符串**，不添加任何解释、前缀、后缀或多余文字\n2. **pass值**：仅能为 true 或 false（布尔类型，不加引号）\n3. **reason值**：数组格式，每个元素为字符串，必须包含具体说明\n\n### 通过示例\n\n{\"pass\": true, \"reason\": [\"款式为A1（已在款式图中验证），图形元素正确\"]}\n\n### 不通过示例\n\n{\"pass\": false, \"reason\": [\"款式应为A1但为A2（已在款式图中对比验证）\"]}\n",
+              "type": "string"
+            },
+            {
+              "id": "355e9ee5-b0f5-46ef-a242-00658740b770",
+              "name": "=requirement",
+              "value": "={{ $('全都要1').item.json.requirement }}",
+              "type": "string"
+            },
+            {
+              "id": "0e201881-c3cb-4c8a-8445-2733d48dd31c",
+              "name": "originUrls",
+              "value": "={{ $('全都要1').item.json.originUrls }}",
+              "type": "array"
+            },
+            {
+              "id": "15219b16-2a67-454a-b8b0-03a2db4113c0",
+              "name": "designUrls",
+              "value": "={{ $('全都要1').item.json.designUrls }}",
+              "type": "array"
+            },
+            {
+              "id": "01ceaa26-7f17-41d0-b0f9-3ee6a0a12f5c",
+              "name": "=businessOrderId",
+              "value": "={{ $('附件为空').item.json.body[0].businessOrderId }}",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "include": "selected",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        -768,
+        -112
+      ],
+      "id": "7741e0da-1584-4efa-b310-ac0039ee09c7",
+      "name": "无附件 无文字 有款式",
+      "alwaysOutputData": false
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "330bae9e-bf98-4a59-b300-0f961f35f7fb",
+              "name": "finalPrompt",
+              "value": "# 图片审核任务 - 文字验证\n\n## 设计要求\n\n${requirement}\n\n## 审核任务\n\n你将接收到稿件图和原型图，可以参考原型图的文字设计，然后检查稿件图中的文字是否符合设计要求。\n\n###  审核范围 - 仅关注文字（设计需求中要定制的英文部分）\n\n**需要审核**：\n- 文字内容（相似度90%）\n\n**不需要审核（即使提到也忽略）**：\n-  产品形状、材质、配件、颜色、流程需求等\n\n\n1. **提取稿件图中的英文内容**\n2. **与设计要求中需要定制的英文对比**\n3. **大小写处理**：按照设计要求判断，如果设计要求没有限制大小写，则不关注大小写差异\n4. **符号处理**：设计要求中的\"=\"作为分割符不参与判断；其他符号参考原型图的产品展示来自行判断稿件里需不需要；\n5. **不清晰文字处理**：由于有的时候文字是花字，所以判断起来会比较困难，这时候只要稿件中呈现出来的大致满足设计要求中定制的即可\n---\n\n## 注意事项\n- 设计要求中的\"=\"作为分隔符\n- 不需要关注工厂反馈\n- 稿件图有镜像的不需要关注镜像的内容\n\n\n---\n\n## 返回结果\n\n### 输出格式\n\n{ \"pass\": true/false, \"reason\": [\"原因1\", \"原因2\"] }\n\n###  输出要求 - 严格遵守\n\n1. **只输出JSON**，不输出任何其他文字、解释、分析过程\n2. **禁止输出推理步骤**，不要包含\"步骤1\"、\"步骤2\"等说明文字\n3. **直接返回JSON对象**，不要用markdown代码块包裹\n4. **pass值**：仅能为 true 或 false（布尔类型，不加引号）\n5. **reason值**：数组格式，每个元素为字符串\n\n### 通过示例\n\n{\"pass\": true, \"reason\": [\"文字与设计要求完全一致\"]}\n\n### 不通过示例\n\n{\"pass\": false, \"reason\": [\"设计要求为'Hello World'，稿件图为'Hello'，文字缺失\"]}\n",
+              "type": "string"
+            },
+            {
+              "id": "355e9ee5-b0f5-46ef-a242-00658740b770",
+              "name": "=requirement",
+              "value": "={{ $('全都要1').item.json.requirement }}",
+              "type": "string"
+            },
+            {
+              "id": "0b196c9a-8b7d-45d1-b1f1-f37bc2992b4b",
+              "name": "designUrls",
+              "value": "={{ $('全都要1').item.json.designUrls }}",
+              "type": "string"
+            },
+            {
+              "id": "93f6a7be-1ee6-41a3-9707-b622c2284c1a",
+              "name": "allImageUrls",
+              "value": "={{ $('全都要1').item.json.allImageUrls }}",
+              "type": "string"
+            },
+            {
+              "id": "910cbc82-e5b3-4cd4-9063-67717d00a8e4",
+              "name": "businessOrderId",
+              "value": "={{ $('附件为空').item.json.body[0].businessOrderId }}",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "include": "selected",
+        "includeFields": "=",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        -768,
+        -304
+      ],
+      "id": "393f2b68-7a06-4544-bbe5-7cab73b98850",
+      "name": "无附件 有文字 无款式",
+      "alwaysOutputData": false
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "330bae9e-bf98-4a59-b300-0f961f35f7fb",
+              "name": "finalPrompt",
+              "value": "# 图片审核任务 - 无附件、有文字、有款式\n\n## 审核场景\n\n无附件 + 有文字 + 有款式的情况\n\n---\n\n## 步骤1：识别图片类型\n\n### 第一步：识别款式图（Style Reference Image）\n\n**款式图的典型特征**（满足以下任一条即可判定为款式图）：\n\n1. **多样本展示布局**\n   - 一张图里出现多个小样本、小缩略图\n   - 如：\"Style A / Style B / Style C\" 或 \"1-9号排版\"\n   - 通常采用九宫格、网格、多宫格等排版方式\n\n2. **明显的标注文字**\n   - 画面上标注有 \"Style 1, Style 2\", \"Layout A, Layout B\"\n   - 或 \"Font options / Color options / Background options\"\n   - 或 \"Choose your layout / Choose your style\"\n   - 英文字母A/B/C等标注在图片旁边\n\n3. **示意图/排版表特征**\n   - 不像真实产品照片，更像表格或排版示意图\n   - 白底、灰底为主，元素排列整齐规律\n   - 缺少场景感（无桌子、手、房间、模特等背景）\n\n4. **多个文字区域说明**\n   - 左侧有文字解释，右侧对应案例图\n   - 每个样本角落标注 \"Option 1 / Option 2\" 等说明\n\n### 第二步：识别稿件图（Product Design Draft）\n\n**稿件图的典型特征**：\n\n1. **设计定制特征**\n   - 左上角有水印 \"稿件图\"\n   - 根据用户设计要求进行定制\n   - 已应用特定的文字、款式、图形元素\n   - 美工最终设计作品，通常只有图形设计\n\n2. **具体内容**\n   - 已呈现最终的设计样式\n   - 包含定制的文字和相应款式\n\n---\n\n## 步骤2：理解设计要求\n\n设计要求内容：`${requirement}`\n\n**从设计要求中提取以下信息**：\n\n1. **定制文字(英文)**\n   - 需要在稿件图中呈现的具体文字内容\n\n2. **定制款式**\n   - 设计要求中指定的款式选项（如款式A、款式B、字体1等）\n\n\n---\n\n## 步骤3：逐一对比审核（仅审核稿件图）\n\n### 关键原则\n\n- **仅以稿件图为审核对象**\n- **款式图用于验证稿件图的款式选择是否正确**\n- **其他参考图片不影响最终判断**\n\n### 审核流程\n\n#### 第一步：文字内容\n\n1. **提取稿件图中的文字内容**\n2. **与设计要求中的定制文字对比**\n3. **大小写处理**：按照设计要求判断，如果设计要求没有限制大小写，则不关注大小写差异\n4. **符号处理**：设计要求中的\"=\"作为分割符不参与判断；其他符号自行判断需不需要；\n5. **不清晰文字处理**：由于有的时候文字是花字，所以判断起来会比较困难，这时候只要稿件中呈现出来的大致满足设计要求中定制的即可\n\n#### 第二步：款式选择检查\n\n- **操作逻辑**：通过“提取要求→锁定目标→对比验证”的流程，确保稿件款式与设计要求一致，避免无关款式干扰。\n\n- **操作步骤**：\n  1. **提取要求**：从设计要求中明确所需的款式细节（包括图案样式、字体等核心要素）。\n  2. **锁定目标**：依据提取的款式要求，在对应款式图中定位匹配款式，并屏蔽其他款式，聚焦目标款式以排除干扰。\n  3. **对比验证**：关注的是稿件中的图案和字体，将稿件图与锁定的目标款式进行逐项比对（判断稿件图的图案是否按照目标款式进行设计；字体相似度达到60%即可）。\n\n- **判断标准**：稿件图的款式特征是否与锁定的目标款式相符。\n---\n\n## 步骤4：注意事项\n\n- 刺绣类产品只需要关注文本和字体，不需要关注颜色、刺绣的位置\n- 首饰类产品只需要关注文本和字体，不需要关注颜色、月石这一类款式，并且文本和字体大致符合即可\n- 稿件图有镜像的不需要关注镜像的内容\n- 图案款式一样即可，整体的比例允许不一样\n- 不需要关注背景颜色\n- 不需要关注工厂反馈\n- 不需要关注工厂反馈\n\n\n## 步骤5：返回审核结果\n\n### 输出格式\n\n{ \"pass\": true/false, \"reason\": [\"原因1\", \"原因2\"] }\n\n### 输出要求（严格遵守）\n\n1. **仅返回纯JSON字符串**，不添加任何解释、前缀、后缀或多余文字\n\n2. **pass值**：仅能为 true 或 false（布尔类型，不加引号）\n\n3. **reason值**：数组格式，每个元素为字符串，必须包含：\n\n **通过示例**： \n{ \"pass\": true, \"reason\": [\"文字'Happy Birthday'准确无误，款式为A1（已在款式图中验证），图形元素正确\"] }\n\n **不通过示例**：\n{ \"pass\": false, \"reason\": [\"文字错误：设计要求为'Happy Birthday'，稿件图为'Happy Holiday'\", \"款式应为A1但为B2（已在款式图中对比验证）\"] }\n",
+              "type": "string"
+            },
+            {
+              "id": "355e9ee5-b0f5-46ef-a242-00658740b770",
+              "name": "=requirement",
+              "value": "={{ $('全都要1').item.json.requirement }}",
+              "type": "string"
+            },
+            {
+              "id": "ef48228d-29f8-4da0-9140-16a31a73f157",
+              "name": "originUrls",
+              "value": "={{ $('全都要1').item.json.originUrls }}",
+              "type": "string"
+            },
+            {
+              "id": "43d0df51-20ac-432f-af1d-a1a313e17e1c",
+              "name": "designUrls",
+              "value": "={{ $('全都要1').item.json.designUrls }}",
+              "type": "array"
+            },
+            {
+              "id": "09a4c77f-1787-45c9-a2ec-0b9146c31cb3",
+              "name": "body[0].businessOrderId",
+              "value": "={{ $('附件为空').item.json.body[0].businessOrderId }}",
+              "type": "string"
+            },
+            {
+              "id": "21ba73b6-5239-4240-9039-30f6c9ac13cd",
+              "name": "businessOrderId",
+              "value": "={{ $('附件为空').item.json.body[0].businessOrderId }}",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "include": "selected",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        -768,
+        -496
+      ],
+      "id": "c6bcdd81-6a31-4247-8024-d464b6a2b6d5",
+      "name": "无附件 有文字 有款式",
+      "alwaysOutputData": false
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "330bae9e-bf98-4a59-b300-0f961f35f7fb",
+              "name": "finalPrompt",
+              "value": "# 图片审核任务 - 有附件、无文字、无款式\n\n## 审核场景\n\n有附件 + 无文字 + 无款式的情况\n\n---\n\n## 步骤1：识别图片类型\n\n### 识别附件图（Attachment Image）\n\n**附件图的典型特征**：\n\n- 用户提供的参考图（纯照片）\n- 包含人、动物、物品照片等具体内容\n- 需要在稿件图中被使用/呈现\n\n### 识别稿件图（Product Design Draft）\n\n**稿件图的典型特征**：\n\n- 根据用户设计要求进行定制的美工最终设计作品\n- 已应用特定的图形元素\n- 通常只有图形设计，不是参考图\n\n---\n\n## 步骤2：理解设计要求\n\n设计要求内容：`${requirement}`\n\n**需要提取的信息**：\n\n1. **图形/图案要求**\n   - 设计要求中指定的图案/图形元素\n   - 通常来自于附件图的内容\n\n2. **附件使用要求**\n   - 哪些附件需要在稿件图中使用\n   - 附件的使用位置和方式\n\n---\n\n## 步骤3：逐一对比审核（仅审核稿件图）\n\n### 关键原则\n\n- **仅以稿件图为审核对象**\n- **附件图用于验证稿件图是否使用了提供的内容**\n\n### 审核流程\n\n#### 检查项：附件使用检查\n\n- 稿件图中是否**使用了提供的附件图**？\n- **操作步骤**：\n  1. 观察附件图中的内容\n  2. 查看稿件图是否使用了该内容\n  3. 验证附件在稿件图中的位置和呈现方式\n\n- **判断标准**：\n  - 附件是否被正确使用\n  - 附件位置是否符合设计要求\n  - 附件内容是否清晰可见\n  - 图形/图案是否与附件图相符\n\n---\n###   注意事项\n-  附件如果是色卡的话不需要在稿件图呈现\n\n\n\n## 步骤4：返回审核结果\n\n### 输出格式\n\n{ \"pass\": true/false, \"reason\": [\"原因1\", \"原因2\"] }\n\n### 输出要求\n\n1. **仅返回纯JSON字符串**，不添加任何解释、前缀、后缀或多余文字\n2. **pass值**：仅能为 true 或 false（布尔类型，不加引号）\n3. **reason值**：数组格式，每个元素为字符串\n\n### 通过示例\n\n{\"pass\": true, \"reason\": [\"附件图（照片）已正确使用在中心位置\", \"图形呈现清晰完整\"]}\n\n### 不通过示例\n\n{\"pass\": false, \"reason\": [\"附件图（用户照片）未被使用\"]}\n",
+              "type": "string"
+            },
+            {
+              "id": "355e9ee5-b0f5-46ef-a242-00658740b770",
+              "name": "requirement",
+              "value": "={{ $('全都要').item.json.requirement }}",
+              "type": "string"
+            },
+            {
+              "id": "245e7e2d-9e13-4af2-8dd6-d2371e83a0c8",
+              "name": "attachmentUrls",
+              "value": "={{ $('全都要').item.json.attachmentUrls }}",
+              "type": "array"
+            },
+            {
+              "id": "5f0089c0-1650-45b7-b62b-21edcfd172b4",
+              "name": "designUrls",
+              "value": "={{ $('全都要').item.json.designUrls }}",
+              "type": "array"
+            },
+            {
+              "id": "209bc212-9a5d-492c-a72a-b943c09d47c5",
+              "name": "=businessOrderId",
+              "value": "={{ $('附件为空').item.json.body[0].businessOrderId }}",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "include": "selected",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        -768,
+        848
+      ],
+      "id": "47813d7d-a719-403f-b73f-37300bc03b44",
+      "name": "有附件 无文字 无款式",
+      "alwaysOutputData": false
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "330bae9e-bf98-4a59-b300-0f961f35f7fb",
+              "name": "finalPrompt",
+              "value": "# 图片审核任务 - 有附件、无文字、有款式\n\n## 审核场景\n\n有附件 + 无文字 + 有款式的情况\n\n---\n\n## 步骤1：识别图片类型\n\n### 识别款式图（Style Reference Image）\n\n**款式图的典型特征**（满足以下任一条即可判定）：\n\n1. **多样本展示布局**\n   - 一张图里出现多个小样本、小缩略图\n   - 如：\"Style A / Style B / Style C\" 或 \"1-9号排版\"\n   - 通常采用九宫格、网格、多宫格等排版方式\n\n2. **明显的标注文字**\n   - 画面上标注有 \"Style 1, Style 2\", \"Layout A, Layout B\"\n   - 或 \"Font options / Color options / Background options\"\n   - 或 \"Choose your layout / Choose your style\"\n   - 英文字母A/B/C等标注在图片旁边\n\n3. **示意图/排版表特征**\n   - 不像真实产品照片，更像表格或排版示意图\n   - 白底、灰底为主，元素排列整齐规律\n   - 缺少场景感（无桌子、手、房间、模特等背景）\n\n4. **多个文字区域说明**\n   - 左侧有文字解释，右侧对应案例图\n   - 每个样本角落标注 \"Option 1 / Option 2\" 等说明\n\n### 识别稿件图（Product Design Draft）\n\n**稿件图的典型特征**：\n\n- 根据用户设计要求进行定制的美工最终设计作品\n- 已应用特定的款式、图形元素\n- 通常只有图形设计，不是参考图\n\n### 识别附件图（Attachment Image）\n\n**附件图的典型特征**：\n\n- 用户提供的参考图（纯照片）\n- 包含人、动物、物品照片等具体内容\n- 需要在稿件图中被使用/呈现\n\n---\n\n## 步骤2：理解设计要求\n\n设计要求内容：`${requirement}`\n\n**需要提取的信息**：\n\n1. **定制款式**\n   - 设计要求中指定的款式选项（如款式A、款式B等）\n   - 通常出现在括号内或特殊标注中\n\n2. **图形/图案要求**\n   - 设计要求中指定的图案/图形元素\n   - 通常来自于附件图的内容\n\n3. **附件使用要求**\n   - 哪些附件需要在稿件图中使用\n   - 附件的使用位置和方式\n\n---\n\n## 步骤3：逐一对比审核（仅审核稿件图）\n\n### 关键原则\n\n- **仅以稿件图为审核对象**\n- **款式图用于验证稿件图的款式选择是否正确**\n- **附件图用于验证稿件图是否使用了提供的内容**\n\n### 审核流程\n\n#### 第一步：款式选择检查\n\n- **操作步骤**：\n  1. 在款式图中找到对应的样式参考\n  2. 将稿件图与款式图中的对应样式进行对比\n  3. 验证稿件图采用的款式是否与设计要求一致（严格）\n\n- **判断标准**：稿件图的款式特征是否与所选款式相符\n\n#### 第二步：附件使用检查\n\n- 稿件图中是否**使用了提供的附件图**？\n- **操作步骤**：\n  1. 观察附件图中的内容\n  2. 查看稿件图是否使用了该内容\n  3. 验证附件在稿件图中的位置和呈现方式\n\n- **判断标准**：\n  - 附件是否被正确使用\n  - 附件位置是否符合设计要求\n  - 附件内容是否清晰可见\n\n---\n\n## 步骤4：注意事项\n\n- 刺绣类产品只需要关注文本和字体，不需要关注颜色，刺绣的位置\n- 首饰类产品只需要关注文本和字体，不需要关注颜色，不需要关注月石这一类款式\n- 不需要关注工厂反馈\n- 稿件图有镜像的不需要关注镜像的内容\n- 不需要关注背景颜色\n\n## 步骤5：返回审核结果\n\n### 输出格式\n\n{ \"pass\": true/false, \"reason\": [\"原因1\", \"原因2\"] }\n\n### 输出要求\n\n1. **仅返回纯JSON字符串**，不添加任何解释、前缀、后缀或多余文字\n2. **pass值**：仅能为 true 或 false（布尔类型，不加引号）\n3. **reason值**：数组格式，每个元素为字符串\n\n### 通过示例\n\n{\"pass\": true, \"reason\": [\"款式为A1（已在款式图中验证）\", \"附件图（猫咪照片）已正确使用在中心位置\"]}\n\n### 不通过示例\n\n{\"pass\": false, \"reason\": [\"款式应为A1但为B2（已在款式图中对比验证）\", \"附件图未见\"]}\n",
+              "type": "string"
+            },
+            {
+              "id": "5793439c-0e35-4d5e-8b34-e9c8f19dac15",
+              "name": "=allImageUrls",
+              "value": "={{ $('全都要').item.json.allImageUrls }}",
+              "type": "string"
+            },
+            {
+              "id": "355e9ee5-b0f5-46ef-a242-00658740b770",
+              "name": "requirement",
+              "value": "={{ $('全都要').item.json.requirement }}",
+              "type": "string"
+            },
+            {
+              "id": "f7af9fdf-8c39-408f-b47d-fddb960c8a10",
+              "name": "=businessOrderId",
+              "value": "={{ $('附件为空').item.json.body[0].businessOrderId }}",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "include": "selected",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        -768,
+        656
+      ],
+      "id": "54a4124d-9832-4499-8235-aa720c07a236",
+      "name": "有附件 无文字 有款式",
+      "alwaysOutputData": false
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 2
+          },
+          "conditions": [
+            {
+              "id": "22805645-be6d-48f6-88b3-84e172788b41",
+              "leftValue": "={{ $json.body[0].attachment_images }}",
+              "rightValue": "",
+              "operator": {
+                "type": "string",
+                "operation": "empty",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        -2560,
+        176
+      ],
+      "id": "68e322b7-fd99-41c7-bedb-8e1533dffe73",
+      "name": "附件为空"
+    },
+    {
+      "parameters": {
+        "jsCode": "// ========================================\n// 函数：解析图片输入，并限制最大数量\n// ========================================\nfunction parseImageInput(inputStr, maxCount = Infinity) {\n  if (!inputStr || inputStr.trim() === '') {\n    return [];\n  }\n  \n  inputStr = inputStr.trim();\n  let urls = [];\n  \n  if (inputStr.includes('\\n')) {\n    urls = inputStr.split('\\n')\n      .filter(url => url.trim())\n      .map(url => url.trim());\n  } else if (inputStr.includes(',')) {\n    urls = inputStr.split(',')\n      .filter(url => url.trim())\n      .map(url => url.trim());\n  } else {\n    urls = [inputStr];\n  }\n  \n  // 限制最大数量\n  if (maxCount < Infinity && urls.length > maxCount) {\n    console.log(`警告：图片数量超过限制 ${urls.length} > ${maxCount}，只取前 ${maxCount} 张`);\n    return urls.slice(0, maxCount);\n  }\n  \n  return urls;\n}\n\n// ========================================\n// 主逻辑\n// ========================================\n// 关键修复：先获取 body 数组的第一个元素（输入数据的结构是外层数组包裹对象，对象里有 body 数组）\nconst inputData = $input.first().json; // 外层数组的第一个对象\nconst bodyItem = inputData.body && inputData.body.length > 0 ? inputData.body[0] : {};\n\n// 从 body[0] 中读取实际的字段值\nconst originImages = bodyItem.origin_images || '';\nconst attachmentImages = bodyItem.attachment_images || '';\nconst designImages = bodyItem.design_images || '';\nconst requirement = bodyItem.requirement || '';\n\n// 解析图片URL，并应用数量限制\nconst originUrls = parseImageInput(originImages, 6);      // 最多5张\nconst attachmentUrls = parseImageInput(attachmentImages, 3); // 最多3张\nconst designUrls = parseImageInput(designImages, 2);       // 最多2张\n\nconst hasAttachment = attachmentUrls.length > 0;\nconst allImageUrls = [...originUrls, ...attachmentUrls, ...designUrls];\n\n// 计算位置\nlet attachmentStart = 0;\nlet attachmentEnd = 0;\nlet designStart = 0;\nlet designEnd = 0;\n\nif (hasAttachment) {\n  attachmentStart = originUrls.length + 1;\n  attachmentEnd = originUrls.length + attachmentUrls.length;\n  designStart = originUrls.length + attachmentUrls.length + 1;\n  designEnd = originUrls.length + attachmentUrls.length + designUrls.length;\n} else {\n  designStart = originUrls.length + 1;\n  designEnd = originUrls.length + designUrls.length;\n}\n\n// ========================================\n// 返回结果\n// ========================================\nreturn {\n  json: {\n    originUrls: originUrls,\n    attachmentUrls: attachmentUrls,\n    designUrls: designUrls,\n    allImageUrls: allImageUrls,\n    requirement: requirement,\n    originalCount: originUrls.length,\n    attachmentCount: attachmentUrls.length,\n    designCount: designUrls.length,\n    hasAttachment: hasAttachment,\n    attachmentStart: attachmentStart,\n    attachmentEnd: attachmentEnd,\n    designStart: designStart,\n    designEnd: designEnd,\n    // 添加统计信息\n    totalImages: allImageUrls.length,\n    maxLimits: {\n      origin: 6,\n      attachment: 3,\n      design: 2\n    },\n    isOriginLimited: parseImageInput(originImages).length > 6,\n    isAttachmentLimited: parseImageInput(attachmentImages).length > 3,\n    isDesignLimited: parseImageInput(designImages).length > 2\n  }\n};"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -2336,
+        560
+      ],
+      "id": "67d285cf-50f1-41ca-90a6-d1886563d2e2",
+      "name": "全都要"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "330bae9e-bf98-4a59-b300-0f961f35f7fb",
+              "name": "finalPrompt",
+              "value": "# 设计要求分类规则\n##设计要求\n${requirement}\n\n## 分类维度\n\n根据两个维度的组合，返回对应的分类编号（1-4）：\n\n| 编号 | 定制文字 | 款式要求 | 分类说明 |\n|------|---------|---------|---------|\n| 1 |  有 |  有 | 文字+款式 |\n| 2 |  有 |  无 | 仅文字 |\n| 3 |  无 |  有 | 仅款式 |\n| 4 |  无 |  无 | 无特殊要求 |\n\n---\n\n## 分类判断规则\n\n### 定制文字的判断\n\nrequirement 中是否包含需要在稿件图中呈现的明确英文内容（如：名字、日期、信息等）\n\n### 款式要求的判断\n\nrequirement 中是否包含指定的**视觉呈现样式的选择**（不包括方向、位置、尺寸等产品规格）\n\n---\n\n## 含款式的关键词标识(设计要求中有类似的才能算款式)\n\n- **字体编号**：S1、S2、S6、d1、d2等，或\"字体：\"、\"字体2\"\n- **款式编号**：F-6、款式3、#3等，或\"款式：\"\n- **颜色+款式组合**：#3玫瑰金色、颜色5\n- **月花/月石款式**：10月花、4月花、9月花、一月石、二月石等\n\n---\n\n## 不含款式的示例特征\n\n### 产品规格（不是款式）\n- 尺寸：11oz、12 inches、7.8x7.8cm\n- 产品数量：2个、3个\n- 产品类型：玻璃杯、陶瓷挂件、圆形挂件等\n\n### 方向/位置选择（不是款式）\n- 握把向右、握把向左\n- 正面、背面、下方\n- 左上角、右下角等位置描述\n- 产品类型相关的位置说明（如：2个带把玻璃杯，握把向右雕刻定制内容）\n\n### 纯文本内容（不是款式）\n- 定制文字、日期、名字（仅文本内容，无视觉样式选择）\n\n### 产品描述（不是款式）\n- 玻璃杯握把方向、心形陶瓷挂件\n- 圆形挂件、圆形单面不带盒子（产品类型，不是款式）\n### 基础颜色说明（不是款式）\n- 黑色-1PC、蓝色+白色（基础颜色，不是款式搭配）、粉色\n\n### 默认规则（不是款式）\n- 单面定制，双面定制，带底座，正面，反面等\n- 需要附件的，那是有关附件图，不是款式了\n\n---\n\n```\n## 返回分类结果\n\n### 输出要求（强制约束）\n\n1. **仅返回纯JSON字符串**，不添加任何解释、前缀、后缀、换行、多余文字\n2. **严禁使用代码块标记**（如 ```json ）\n3. **严禁包含分析过程**，只返回最终结果\n4. **严格按照指定格式输出**，不多不少\n5. `category` 为 1-4 的整数，代表分类编号\n\n### 输出格式（最后的输出只要输入下面内容，不要有任何其他文字）\n\n{\"category\": 2}\n```\n\n## 分类示例\n\n### 分类1（文字+款式）\n**设计要求**：\"定制文字 'Happy Birthday'，采用字体S1，款式3（玫瑰金色）\"\n- 定制文字：有（'Happy Birthday'）\n- 款式要求：有（字体S1 + 款式3）\n- **输出**: {\"category\": 1}\n\n### 分类2（仅文字）\n**设计要求**：\"定制文字 'Love Layla & Karona'，Best Auntie\"\n- 定制文字：有\n- 款式要求：无\n- **输出**: {\"category\": 2}\n\n### 分类3（仅款式）\n**设计要求**：\"采用款式A1，双面定制\"\n- 定制文字：无\n- 款式要求：有（款式A1）\n- **输出**: {\"category\": 3}\n\n### 分类4（无特殊要求）\n**设计要求**：\"11oz玻璃杯\"\n- 定制文字：无\n- 款式要求：无\n- **输出**: {\"category\": 4}",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        -2112,
+        -208
+      ],
+      "id": "cbb1cfdb-ab29-453a-ae1b-0c4a90b65974",
+      "name": "无附件分类",
+      "alwaysOutputData": false
+    },
+    {
+      "parameters": {
+        "jsCode": "const response = items[0].json;\nconst content = response.choices[0].message.content;\nconst parsed = JSON.parse(content);\n\nreturn [{\n  json: {\n    category: parsed.category,  // 这会得到 1\n    fullResponse: response\n  }\n}];"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -1216,
+        560
+      ],
+      "id": "8987e4d5-2f7f-4419-9233-ca0639b61bd9",
+      "name": "获取分类1"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.bltcy.ai/v1/chat/completions",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer sk-bFbE6BpDnJyx1SgYskJhppISbwRInnK3IyJKIkQICr7o8Bp5"
+            },
+            {
+              "name": "Content-Type",
+              "value": "=application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ $json.body }}",
+        "options": {
+          "timeout": 200000
+        }
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.3,
+      "position": [
+        -1440,
+        560
+      ],
+      "id": "d2c68baa-2327-4dbd-a1b7-d515fc83ea82",
+      "name": "开始分类1",
+      "retryOnFail": false,
+      "maxTries": 5,
+      "alwaysOutputData": false
+    },
+    {
+      "parameters": {
+        "jsCode": "// 节点2：构建请求体（对齐OpenAI Python客户端格式 + 稿件审核场景）\nconst node1Output = $input.first()?.json || {}; \n// 稿件审核的核心Prompt（优先用传入的，兜底用Python示例的审核指令）\nconst basePrompt = typeof node1Output.Prompt === 'string' \n  ? node1Output.Prompt.trim() \n  : \"现在是稿件审核：设计要求为 束口圣诞袋 31.5*20.5CM 棉麻，单面定制 设计1（名字全大写） 定制内容: F===Merry Christmas===Finley;原型图作为参考，判断一下稿件图是否按照设计要求定制\"; \n\nconst baseData = typeof node1Output.baseData === 'object' && node1Output.baseData !== null \n  ? node1Output.baseData \n  : {}; \n\n// 过滤有效图片URL（保持原有逻辑，对齐Python的image_urls）\nconst filterValidImageUrls = (urls) => {\n  return Array.isArray(urls) \n    ? urls.filter(url => typeof url === 'string' && url.trim() !== '' && url.startsWith('http')) \n    : [];\n};\nconst designUrls = filterValidImageUrls(baseData.designUrls);\nconst allImageUrls = filterValidImageUrls(baseData.allImageUrls);\nconst imageInput = designUrls.length > 0 ? designUrls : allImageUrls;\n\n// 模型名称（强制对齐Python示例的gpt-5，若实际需调整可改$vars.model_name）\nconst modelName = $vars.model_name || 'gpt-5'; \n\n// 【核心：完全对齐Python的content结构】\n// 1. 初始化content（文本+图片）\nconst content = [\n  {\n    \"type\": \"text\",\n    \"text\": basePrompt // 直接使用稿件审核的核心指令\n  }\n];\n// 2. 追加图片URL（和Python循环逻辑一致）\n// imageInput.forEach(url => {\n//   content.push({\n//     \"type\": \"image_url\",\n//     \"image_url\": {\n//       \"url\": url.trim() // 仅保留url，无多余参数（对齐Python示例）\n//     }\n//   });\n// });\n\n// 3. 构建messages（严格匹配Python的结构）\nconst messages = [\n  { \n    \"role\": \"user\",\n    \"content\": content \n  }\n];\n\n// 构建最终请求体（对齐Python客户端的参数命名）\nconst requestBody = {\n  body: {\n    \"model\": modelName,\n    \"messages\": messages,\n\n\n  },\n};\n\n// 增强校验（确保和Python示例的入参有效性一致）\nif (!modelName) throw new Error('模型名称不能为空');\nif (!Array.isArray(messages) || messages.length === 0) {\n  throw new Error('messages字段不能为空');\n}\nif (!Array.isArray(content) || content.length === 0) {\n  throw new Error('content必须包含文本项');\n}\nconst textItem = content.find(item => item.type === 'text');\nif (!textItem || !textItem.text) {\n  throw new Error('content的文本项不能为空');\n}\n\n// 调试用：打印请求体（和Python的请求结构对比）\nconsole.log(\"最终请求体（对齐Python）：\", JSON.stringify(requestBody.body, null, 2));\n\n// 输出请求体\nreturn { json: requestBody };"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -1664,
+        560
+      ],
+      "id": "73f49710-037c-432e-a56f-6f29f4e46142",
+      "name": "请求体构建1"
+    },
+    {
+      "parameters": {
+        "rules": {
+          "values": [
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "leftValue": "={{ $json.category }}",
+                    "rightValue": 1,
+                    "operator": {
+                      "type": "number",
+                      "operation": "equals"
+                    },
+                    "id": "ada89c39-8255-4376-859d-d08ddea760e7"
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "无附件 有文字 有款式"
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "id": "de4d5a1c-80aa-43aa-a6dc-7c997c07ac69",
+                    "leftValue": "={{ $json.category }}",
+                    "rightValue": 2,
+                    "operator": {
+                      "type": "number",
+                      "operation": "equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "无附件 有文字 无款式"
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "id": "bfaeb1b1-7755-4e37-9f03-c696c84b9867",
+                    "leftValue": "={{ $json.category }}",
+                    "rightValue": 3,
+                    "operator": {
+                      "type": "number",
+                      "operation": "equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "无附件 无文字 有款式"
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "id": "615caf41-64eb-4325-be1b-3da5766eb3c2",
+                    "leftValue": "={{ $json.category }}",
+                    "rightValue": 4,
+                    "operator": {
+                      "type": "number",
+                      "operation": "equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "无附件 无文字 无款式"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.switch",
+      "typeVersion": 3.3,
+      "position": [
+        -992,
+        -240
+      ],
+      "id": "4b7c25f4-0645-4afc-869d-b36d2d32d443",
+      "name": "无附件分支"
+    },
+    {
+      "parameters": {
+        "rules": {
+          "values": [
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "leftValue": "={{ $json.category }}",
+                    "rightValue": 1,
+                    "operator": {
+                      "type": "number",
+                      "operation": "equals"
+                    },
+                    "id": "ada89c39-8255-4376-859d-d08ddea760e7"
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "有附件 有文字 有款式"
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "id": "de4d5a1c-80aa-43aa-a6dc-7c997c07ac69",
+                    "leftValue": "={{ $json.category }}",
+                    "rightValue": 2,
+                    "operator": {
+                      "type": "number",
+                      "operation": "equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "有附件 有文字 无款式"
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "id": "bfaeb1b1-7755-4e37-9f03-c696c84b9867",
+                    "leftValue": "={{ $json.category }}",
+                    "rightValue": 3,
+                    "operator": {
+                      "type": "number",
+                      "operation": "equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "有附件 无文字 有款式"
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 2
+                },
+                "conditions": [
+                  {
+                    "id": "615caf41-64eb-4325-be1b-3da5766eb3c2",
+                    "leftValue": "={{ $json.category }}",
+                    "rightValue": 4,
+                    "operator": {
+                      "type": "number",
+                      "operation": "equals"
+                    }
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "有附件 无文字 无款式"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.switch",
+      "typeVersion": 3.3,
+      "position": [
+        -992,
+        528
+      ],
+      "id": "0b45ad77-6c5b-4b7f-826d-4c4b07dfc6b0",
+      "name": "有附件分支"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "330bae9e-bf98-4a59-b300-0f961f35f7fb",
+              "name": "finalPrompt",
+              "value": "# 设计要求分类规则\n##设计要求\n${requirement}\n\n## 分类维度\n\n根据两个维度的组合，返回对应的分类编号（1-4）：\n\n| 编号 | 定制文字 | 款式要求 | 分类说明 |\n|------|---------|---------|---------|\n| 1 |  有 |  有 | 文字+款式 |\n| 2 |  有 |  无 | 仅文字 |\n| 3 |  无 |  有 | 仅款式 |\n| 4 |  无 |  无 | 无特殊要求 |\n\n---\n\n## 分类判断规则\n\n### 定制文字的判断\n\nrequirement 中是否包含需要在稿件图中呈现的明确英文内容（如：名字、日期、信息等）\n\n### 款式要求的判断\n\nrequirement 中是否包含指定的**视觉呈现样式的选择**（不包括方向、位置、尺寸等产品规格）\n\n---\n\n## 含款式的关键词标识(设计要求中有类似的才能算款式)\n\n- **字体编号**：S1、S2、S6、d1、d2等，或\"字体：\"、\"字体2\"\n- **款式编号**：F-6、款式3、#3等，或\"款式：\"\n- **颜色+款式组合**：#3玫瑰金色、颜色5\n- **月花/月石款式**：10月花、4月花、9月花、一月石、二月石等\n\n---\n\n## 不含款式的示例特征\n\n### 产品规格（不是款式）\n- 尺寸：11oz、12 inches、7.8x7.8cm\n- 产品数量：2个、3个\n- 产品类型：玻璃杯、陶瓷挂件、圆形挂件等\n\n### 方向/位置选择（不是款式）\n- 握把向右、握把向左\n- 正面、背面、下方\n- 左上角、右下角等位置描述\n- 产品类型相关的位置说明（如：2个带把玻璃杯，握把向右雕刻定制内容）\n\n### 纯文本内容（不是款式）\n- 定制文字、日期、名字（仅文本内容，无视觉样式选择）\n\n### 产品描述（不是款式）\n- 玻璃杯握把方向、心形陶瓷挂件\n- 圆形挂件、圆形单面不带盒子（产品类型，不是款式）\n### 基础颜色说明（不是款式）\n- 黑色-1PC、蓝色+白色（基础颜色，不是款式搭配）、粉色\n\n### 默认规则（不是款式）\n- 单面定制，双面定制，带底座，正面，反面等\n- 需要附件的，那是有关附件图，不是款式了\n\n---\n\n```\n## 返回分类结果\n\n### 输出要求（强制约束）\n\n1. **仅返回纯JSON字符串**，不添加任何解释、前缀、后缀、换行、多余文字\n2. **严禁使用代码块标记**（如 ```json ）\n3. **严禁包含分析过程**，只返回最终结果\n4. **严格按照指定格式输出**，不多不少\n5. `category` 为 1-4 的整数，代表分类编号\n\n### 输出格式（最后的输出只要输入下面内容，不要有任何其他文字）\n\n{\"category\": 2}\n```\n---\n\n## 分类示例\n\n### 分类1（文字+款式）\n**设计要求**：\"定制文字 'Happy Birthday'，采用字体S1，款式3（玫瑰金色）\"\n- 定制文字：有（'Happy Birthday'）\n- 款式要求：有（字体S1 + 款式3）\n- **输出**: {\"category\": 1}\n\n### 分类2（仅文字）\n**设计要求**：\"定制文字 'Love Layla & Karona'，Best Auntie\"\n- 定制文字：有\n- 款式要求：无\n- **输出**: {\"category\": 2}\n\n### 分类3（仅款式）\n**设计要求**：\"采用款式A1，双面定制\"\n- 定制文字：无\n- 款式要求：有（款式A1）\n- **输出**: {\"category\": 3}\n\n### 分类4（无特殊要求）\n**设计要求**：\"11oz玻璃杯\"\n- 定制文字：无\n- 款式要求：无\n- **输出**: {\"category\": 4}",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        -2112,
+        560
+      ],
+      "id": "fde616ec-c9ec-4351-a01b-f13e33e2a62b",
+      "name": "有附件分类",
+      "alwaysOutputData": false
+    },
+    {
+      "parameters": {
+        "jsCode": "// 节点：构建提示词（适配新输入结构）\n// 输入：业务数据 + 已生成的 finalPrompt\n// 输出：包含优化后提示词的JSON\n\n// 1. 读取输入数据\nconst inputData = $input.first().json;\n\n// 2. 提取必要字段\nconst requirement = inputData.requirement || '无明确设计要求';\n\n// 3. 处理 finalPrompt\nlet finalPrompt = '';\n\nif (inputData.finalPrompt) {\n  // 如果上游已经生成了 finalPrompt，需要替换 ${requirement} 占位符\n  // 注意：使用 replaceAll 替换所有出现的 ${requirement}\n  finalPrompt = inputData.finalPrompt.replace(/\\${requirement}/g, requirement);\n} else {\n  // 如果没有，则自己生成（兼容旧版本）\n  const watermarkInstruction = inputData.watermarkInstruction || '';\n  const baseAuditRulesTemplate = inputData.baseAuditRules || '';\n  const noAttachmentNote = inputData.noAttachmentNote || '';\n  const hasAttachment = inputData.hasAttachment || false;\n  \n  const baseAuditRules = baseAuditRulesTemplate.replace(/\\${requirement}/g, requirement);\n  \n  if (hasAttachment) {\n    finalPrompt = `${watermarkInstruction}${baseAuditRules}`;\n  } else {\n    finalPrompt = `${watermarkInstruction}${noAttachmentNote}${baseAuditRules}`;\n  }\n}\n\n// 4. 分离URLs到各自的数组\nconst allImageUrls = inputData.allImageUrls || [];\nconst originalCount = inputData.originalCount || 0;\nconst attachmentCount = inputData.attachmentCount || 0;\nconst designCount = inputData.designCount || 0;\nconst hasAttachment = inputData.hasAttachment || false;\n\n// 计算分割点\nconst originalUrls = allImageUrls.slice(0, originalCount);\nconst attachmentUrls = hasAttachment ? allImageUrls.slice(originalCount, originalCount + attachmentCount) : [];\nconst designUrls = allImageUrls.slice(originalCount + attachmentCount, originalCount + attachmentCount + designCount);\n\n// 5. 输出结果\nreturn {\n  json: {\n    Prompt: finalPrompt,\n    baseData: {\n      originalCount: originalCount,\n      attachmentCount: attachmentCount,\n      designCount: designCount,\n      originalUrls: originalUrls,\n      attachmentUrls: attachmentUrls,\n      designUrls: designUrls,\n      allImageUrls: allImageUrls,\n      hasAttachment: hasAttachment\n    }\n  }\n};"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -1888,
+        560
+      ],
+      "id": "c89aeb79-0ba0-4d7f-916f-1065ad07ef35",
+      "name": "整合设计要求到提示词"
+    },
+    {
+      "parameters": {
+        "jsCode": "// 节点：构建提示词（适配新输入结构）\n// 输入：业务数据 + 已生成的 finalPrompt\n// 输出：包含优化后提示词的JSON\n\n// 1. 读取输入数据\nconst inputData = $input.first().json;\n\n// 2. 提取必要字段\nconst requirement = inputData.requirement || '无明确设计要求';\n\n// 3. 处理 finalPrompt\nlet finalPrompt = '';\n\nif (inputData.finalPrompt) {\n  // 如果上游已经生成了 finalPrompt，需要替换 ${requirement} 占位符\n  // 注意：使用 replaceAll 替换所有出现的 ${requirement}\n  finalPrompt = inputData.finalPrompt.replace(/\\${requirement}/g, requirement);\n} else {\n  // 如果没有，则自己生成（兼容旧版本）\n  const watermarkInstruction = inputData.watermarkInstruction || '';\n  const baseAuditRulesTemplate = inputData.baseAuditRules || '';\n  const noAttachmentNote = inputData.noAttachmentNote || '';\n  const hasAttachment = inputData.hasAttachment || false;\n  \n  const baseAuditRules = baseAuditRulesTemplate.replace(/\\${requirement}/g, requirement);\n  \n  if (hasAttachment) {\n    finalPrompt = `${watermarkInstruction}${baseAuditRules}`;\n  } else {\n    finalPrompt = `${watermarkInstruction}${noAttachmentNote}${baseAuditRules}`;\n  }\n}\n\n// 4. 分离URLs到各自的数组\nconst allImageUrls = inputData.allImageUrls || [];\nconst originalCount = inputData.originalCount || 0;\nconst attachmentCount = inputData.attachmentCount || 0;\nconst designCount = inputData.designCount || 0;\nconst hasAttachment = inputData.hasAttachment || false;\n\n// 计算分割点\nconst originalUrls = allImageUrls.slice(0, originalCount);\nconst attachmentUrls = hasAttachment ? allImageUrls.slice(originalCount, originalCount + attachmentCount) : [];\nconst designUrls = allImageUrls.slice(originalCount + attachmentCount, originalCount + attachmentCount + designCount);\n\n// 5. 输出结果\nreturn {\n  json: {\n    Prompt: finalPrompt,\n    baseData: {\n      originalCount: originalCount,\n      attachmentCount: attachmentCount,\n      designCount: designCount,\n      originalUrls: originalUrls,\n      attachmentUrls: attachmentUrls,\n      designUrls: designUrls,\n      allImageUrls: allImageUrls,\n      hasAttachment: hasAttachment\n    }\n  }\n};"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -1888,
+        -208
+      ],
+      "id": "046a0988-f35b-4b9e-b38a-19aff35d2444",
+      "name": "整合设计要求"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "47179d85-5a93-430d-9bb5-fd20d712aeb1",
+              "name": "content",
+              "value": "={{ $json.choices[0].message.content }}",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "include": "selected",
+        "includeFields": "=",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        128,
+        -496
+      ],
+      "id": "14646fd1-e12f-4f2f-9534-79d53dc83008",
+      "name": "Edit Fields"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "47179d85-5a93-430d-9bb5-fd20d712aeb1",
+              "name": "content",
+              "value": "={{ $json.choices[0].message.content }}",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "include": "selected",
+        "includeFields": "=",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        128,
+        -304
+      ],
+      "id": "26ccdf8d-230c-4399-9bd3-c3c3a657ec28",
+      "name": "Edit Fields1"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "47179d85-5a93-430d-9bb5-fd20d712aeb1",
+              "name": "content",
+              "value": "={{ $json.choices[0].message.content }}",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "include": "selected",
+        "includeFields": "=",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        128,
+        -112
+      ],
+      "id": "221e949b-f8e9-43d7-8d16-bd52fe17e1fd",
+      "name": "Edit Fields2"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "47179d85-5a93-430d-9bb5-fd20d712aeb1",
+              "name": "content",
+              "value": "={{ $json.choices[0].message.content }}",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "include": "selected",
+        "includeFields": "=",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        128,
+        272
+      ],
+      "id": "3ebfb665-4fff-4194-9d7a-0e7024e2db02",
+      "name": "Edit Fields4"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "47179d85-5a93-430d-9bb5-fd20d712aeb1",
+              "name": "content",
+              "value": "={{ $json.choices[0].message.content }}",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "include": "selected",
+        "includeFields": "=",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        128,
+        464
+      ],
+      "id": "d32a7f5e-acb9-48ca-8cdd-5f7f07df18ea",
+      "name": "Edit Fields5"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "47179d85-5a93-430d-9bb5-fd20d712aeb1",
+              "name": "content",
+              "value": "={{ $json.choices[0].message.content }}",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "include": "selected",
+        "includeFields": "=",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        128,
+        656
+      ],
+      "id": "79b7f159-0426-41c0-bc96-5d4019276327",
+      "name": "Edit Fields6"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "47179d85-5a93-430d-9bb5-fd20d712aeb1",
+              "name": "content",
+              "value": "={{ $json.choices[0].message.content }}",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "include": "selected",
+        "includeFields": "=",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        128,
+        848
+      ],
+      "id": "4c6994ad-dfe8-4c2d-aad0-a937340b4c21",
+      "name": "Edit Fields7"
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ $json }}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.4,
+      "position": [
+        -2560,
+        1072
+      ],
+      "id": "f65a8371-862c-41cc-9ec3-df1da5524c09",
+      "name": "Respond to Webhook2"
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ $json }}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.4,
+      "position": [
+        352,
+        -304
+      ],
+      "id": "ec40e87c-d234-4097-817b-2baf05ba7c3c",
+      "name": "Respond to Webhook5"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "053656af-a115-479c-8fe9-cdf3f89700a2",
+              "name": "result",
+              "value": "该产品还未支持",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        -2784,
+        1072
+      ],
+      "id": "86329323-79a5-4361-88fc-9024d6558192",
+      "name": "Edit Fields8"
+    },
+    {
+      "parameters": {
+        "jsCode": "// 节点2：构建请求体（对齐你期望的格式）\nconst node1Output = $input.first()?.json || {}; \n// 稿件审核的核心Prompt - 没有则为空\nconst basePrompt = typeof node1Output.Prompt === 'string' \n  ? node1Output.Prompt.trim() \n  : \"\";\n\nconst baseData = typeof node1Output.baseData === 'object' && node1Output.baseData !== null \n  ? node1Output.baseData \n  : {}; \n\n// 解析 allImageUrls（如果是JSON字符串）\nlet allImageUrls = [];\ntry {\n  if (typeof baseData.allImageUrls === 'string') {\n    allImageUrls = JSON.parse(baseData.allImageUrls);\n  } else if (Array.isArray(baseData.allImageUrls)) {\n    allImageUrls = baseData.allImageUrls;\n  }\n} catch (e) {\n  console.error(\"解析 allImageUrls 失败:\", e);\n}\n\n// 过滤有效图片URL\nconst filterValidImageUrls = (urls) => {\n  return Array.isArray(urls) \n    ? urls.filter(url => typeof url === 'string' && url.trim() !== '' && url.startsWith('http')) \n    : [];\n};\n\nconst validImageUrls = filterValidImageUrls(allImageUrls);\n\n// 构建 content 数组（完全按照你期望的格式）\nconst content = [\n  {\n    \"type\": \"text\",\n    \"text\": basePrompt  // 这里会是传入的Prompt或空字符串\n  }\n];\n\n// 添加所有图片URL到content中\nvalidImageUrls.forEach(url => {\n  content.push({\n    \"type\": \"image_url\",\n    \"image_url\": {\n      \"url\": url.trim()\n    }\n  });\n});\n\n// 构建 messages\nconst messages = [\n  { \n    \"role\": \"user\",\n    \"content\": content \n  }\n];\n\n// 模型名称\nconst modelName = $vars.model_name || 'gpt-5.1'; \n\n// 构建最终请求体\nconst requestBody = {\n  body: {\n    \"model\": modelName,\n    \"messages\": messages,\n    \"max_completion_tokens\": 4000\n  }\n};\n\n// 校验\nif (!modelName) throw new Error('模型名称不能为空');\nif (!Array.isArray(messages) || messages.length === 0) {\n  throw new Error('messages字段不能为空');\n}\nif (!Array.isArray(content) || content.length === 0) {\n  throw new Error('content必须包含文本项');\n}\n\n// 调试：输出请求体结构\nconsole.log(\"构建的请求体格式：\", JSON.stringify(requestBody.body, null, 2));\n\n// 输出请求体\nreturn { json: requestBody };"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -320,
+        80
+      ],
+      "id": "c7b388e8-62ce-4922-a538-75646b2d0c91",
+      "name": "构建请求体7"
+    },
+    {
+      "parameters": {
+        "jsCode": "// 节点：构建提示词（适配新输入结构）\n// 输入：业务数据 + 已生成的 finalPrompt\n// 输出：包含优化后提示词的JSON\n\n// 1. 读取输入数据\nconst inputData = $input.first().json;\n\n// 2. 提取必要字段\nconst requirement = inputData.requirement || '无明确设计要求';\n\n// 3. 处理 finalPrompt\nlet finalPrompt = '';\n\nif (inputData.finalPrompt) {\n  // 如果上游已经生成了 finalPrompt，需要替换 ${requirement} 占位符\n  finalPrompt = inputData.finalPrompt.replace('${requirement}', requirement);\n} else {\n  // 如果没有，则自己生成（兼容旧版本）\n  const watermarkInstruction = inputData.watermarkInstruction || '';\n  const baseAuditRulesTemplate = inputData.baseAuditRules || '';\n  const noAttachmentNote = inputData.noAttachmentNote || '';\n  const hasAttachment = inputData.hasAttachment || false;\n  \n  const baseAuditRules = baseAuditRulesTemplate.replace('${requirement}', requirement);\n  \n  if (hasAttachment) {\n    finalPrompt = `${watermarkInstruction}${baseAuditRules}`;\n  } else {\n    finalPrompt = `${watermarkInstruction}${noAttachmentNote}${baseAuditRules}`;\n  }\n}\n\n// 4. 输出结果\nreturn {\n  json: {\n    Prompt: finalPrompt,\n    baseData: {\n      originalCount: inputData.originalCount || 0,\n      attachmentCount: inputData.attachmentCount || 0,\n      designCount: inputData.designCount || 0,\n      allImageUrls: inputData.allImageUrls || [],\n      hasAttachment: inputData.hasAttachment || false\n    }\n  }\n};\n"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -544,
+        80
+      ],
+      "id": "2c54c014-41d3-410b-8135-b346b74ec9e9",
+      "name": "整合8"
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "330bae9e-bf98-4a59-b300-0f961f35f7fb",
+              "name": "finalPrompt",
+              "value": "# 图片审核任务 - 图案对比\n\n## 审核任务\n\n检查稿件图中的**图案是否与原型图上的图案一致**。\n\n---\n\n## 检查规则\n\n1. **提取原型图中的所有图案元素**\n2. **提取稿件图中的所有图案元素**\n3. **逐一对比**：稿件图的图案是否与原型图的图案相符\n4. **判断标准**：图案类型、位置、数量是否完全匹配\n5. **不通过情况**：图案缺失、位置错误、类型不符、数量不对\n6. **多张原型图**： 如果有多张款式不一样的原型图，稿件图满足任意一个类型都行\n---\n\n## 关键点\n\n### 原型图的作用\n- 原型图是客户看到的产品效果图\n- 一般都包含实体产品呈现，通常有背景设计和产品展示\n- 用于参考图案应该是什么样子\n\n### 稿件图的作用\n- 稿件图是美工最终设计作品\n- 是实际要审核的对象\n- 需要与原型图中的图案一致\n\n---\n\n## 设计要求\n\n设计要求内容：`${requirement}`\n\n---\n\n##  审核范围 - 仅关注图案对比\n\n**需要审核**：\n- 图案特征是否一致（不一致→失败）\n\n**不需要审核（即使提到也忽略）**：\n-  产品形状、材质、配件、颜色等\n\n## 注意事项\n\n- 不需要关注工厂反馈\n- 稿件图有镜像的不需要关注镜像的内容\n\n## 返回结果\n\n### 输出格式\n\n{ \"pass\": true/false, \"reason\": [\"原因1\", \"原因2\"] }\n\n###  输出要求 - 严格遵守\n\n1. **只输出JSON**，不输出任何其他文字、解释、分析过程\n2. **禁止输出推理步骤**，不要包含\"步骤1\"、\"步骤2\"等说明文字\n3. **直接返回JSON对象**，不要用markdown代码块包裹\n4. **pass值**：仅能为 true 或 false（布尔类型，不加引号）\n5. **reason值**：数组格式，每个元素为字符串\n\n### 通过示例\n\n{\"pass\": true, \"reason\": [\"稿件图图案与原型图完全一致\"]}\n\n### 不通过示例\n\n{\"pass\": false, \"reason\": [\"图案缺失：原型图有爱心图案，稿件图缺失\"]}\n",
+              "type": "string"
+            },
+            {
+              "id": "5793439c-0e35-4d5e-8b34-e9c8f19dac15",
+              "name": "=allImageUrls",
+              "value": "={{ $('全都要1').item.json.allImageUrls }}",
+              "type": "string"
+            },
+            {
+              "id": "355e9ee5-b0f5-46ef-a242-00658740b770",
+              "name": "requirement",
+              "value": "={{ $('全都要1').item.json.requirement }}",
+              "type": "string"
+            },
+            {
+              "id": "7df5f729-8e2d-4e14-bcb1-c1b65f7e6d80",
+              "name": "=businessOrderId",
+              "value": "={{ $('附件为空').item.json.body[0].businessOrderId }}",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "include": "selected",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        -768,
+        80
+      ],
+      "id": "e7c72d4a-b5c5-4bea-85ad-2d526a192fc2",
+      "name": "无附件 无文字 无款式",
+      "alwaysOutputData": false
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.bltcy.ai/v1/chat/completions",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer sk-bFbE6BpDnJyx1SgYskJhppISbwRInnK3IyJKIkQICr7o8Bp5"
+            },
+            {
+              "name": "Content-Type",
+              "value": "=application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ $json.body }}",
+        "options": {
+          "timeout": 200000
+        }
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.3,
+      "position": [
+        -96,
+        80
+      ],
+      "id": "69f2d62f-6b8a-4f06-98ac-24ddb1894c62",
+      "name": "GPT5",
+      "retryOnFail": false,
+      "maxTries": 5,
+      "waitBetweenTries": 5000
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "47179d85-5a93-430d-9bb5-fd20d712aeb1",
+              "name": "content",
+              "value": "={{ $json.choices[0].message.content }}",
+              "type": "string"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "include": "selected",
+        "includeFields": "=",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        128,
+        80
+      ],
+      "id": "24c23926-7615-44b1-ae82-86ef77aa8c91",
+      "name": "Edit Fields3"
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ $json }}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.4,
+      "position": [
+        352,
+        -496
+      ],
+      "id": "65768139-1371-44f0-b1c4-fed9794ce36a",
+      "name": "Respond to Webhook"
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ $json }}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.4,
+      "position": [
+        352,
+        80
+      ],
+      "id": "d039f797-14f2-45d5-b421-998c24cb8ec2",
+      "name": "Respond to Webhook1"
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ $json }}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.4,
+      "position": [
+        352,
+        -112
+      ],
+      "id": "b2ae6a3f-3bcf-4d07-ab95-886b4836f259",
+      "name": "Respond to Webhook3"
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ $json }}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.4,
+      "position": [
+        352,
+        464
+      ],
+      "id": "2cbb77c7-b9d5-434d-b699-9674240bd427",
+      "name": "Respond to Webhook6"
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ $json }}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.4,
+      "position": [
+        352,
+        848
+      ],
+      "id": "d53c48b8-c15e-40cb-a2e8-a83096cfaad5",
+      "name": "Respond to Webhook7"
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ $json }}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.4,
+      "position": [
+        352,
+        272
+      ],
+      "id": "224c7586-fe53-4226-82a4-748bd16db5a4",
+      "name": "Respond to Webhook8"
+    }
+  ],
+  "pinData": {
+    "Webhook1": [
+      {
+        "json": {
+          "headers": {
+            "host": "192.168.39.130:56808",
+            "user-agent": "Vime N8N Kit",
+            "connection": "close",
+            "content-length": "1270",
+            "accept": "application/json",
+            "content-type": "application/json",
+            "token": "gomzPiKHG6EgEeuy3rxf2wWVp9rNDYJFyPhutoFk",
+            "accept-encoding": "gzip"
+          },
+          "params": {},
+          "query": {},
+          "body": [
+            {
+              "origin_images": "https://partner-esa.vimidiy.com/partner.SopService/ShowImage?id=999421cc2c8c93169978059a128c0c57019b5cfe,https://partner-esa.vimidiy.com/partner.SopService/ShowImage?id=2c7b81a78d0f180c5ee030d567f995af47c52e3b,https://partner-esa.vimidiy.com/partner.SopService/ShowImage?id=e253871e5a6dc157d5852d12bb423fdfd1f8f1fd,https://partner-esa.vimidiy.com/partner.SopService/ShowImage?id=cf547048e36df626a6298aa670febacee0f7ba48,https://partner-esa.vimidiy.com/partner.SopService/ShowImage?id=5e5a7e835c224718249552ca11742592bfc698c5,https://partner-esa.vimidiy.com/partner.SopService/ShowImage?id=092462d293678a8bb936feec2dd074e45a3347ae,https://partner-esa.vimidiy.com/partner.SopService/ShowImage?id=593f858dd806032c0d5cbf07c5be72f577d55bbe,https://partner-esa.vimidiy.com/partner.SopService/ShowImage?id=1f4c1fde25702e8e552faad1542d66ca3d3d3c42,https://partner-esa.vimidiy.com/partner.SopService/ShowImage?id=1d40008917afc76104016563a6016a156cfec225",
+              "attachment_images": "",
+              "design_images": "https://partner-esa.vimidiy.com/partner.SopService/ShowImage?id=4362b7873d5cfbc2e9cbbe742744da56fd4e87d5",
+              "requirement": "双面定制\n 定制内容:Grandma’s Garden === \nElisabeth -6月花\nLucas -4月花\nMegan -11月花\nAlex -5月花 === \nlove grows here"
+            }
+          ],
+          "webhookUrl": "https://v8n.vimidiy.com/webhook/audit-image",
+          "executionMode": "production"
+        },
+        "pairedItem": {
+          "item": 0
+        }
+      }
+    ]
+  },
+  "connections": {
+    "Webhook1": {
+      "main": [
+        [
+          {
+            "node": "附件为空",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "构建请求体": {
+      "main": [
+        [
+          {
+            "node": "GPT5好样的",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "整合": {
+      "main": [
+        [
+          {
+            "node": "构建请求体",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "全都要1": {
+      "main": [
+        [
+          {
+            "node": "无附件分类",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "获取分类": {
+      "main": [
+        [
+          {
+            "node": "无附件分支",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "开始分类": {
+      "main": [
+        [
+          {
+            "node": "获取分类",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "请求体构建": {
+      "main": [
+        [
+          {
+            "node": "开始分类",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "有附件 有文字 有款式": {
+      "main": [
+        [
+          {
+            "node": "整合",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "构建请求体1": {
+      "main": [
+        [
+          {
+            "node": "GPT5!!",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "整合2": {
+      "main": [
+        [
+          {
+            "node": "构建请求体1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "GPT5!!": {
+      "main": [
+        [
+          {
+            "node": "Edit Fields5",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "有附件 有文字 无款式": {
+      "main": [
+        [
+          {
+            "node": "整合2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "GPT5好样的": {
+      "main": [
+        [
+          {
+            "node": "Edit Fields4",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "构建请求体2": {
+      "main": [
+        [
+          {
+            "node": "GPT5!!1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "整合3": {
+      "main": [
+        [
+          {
+            "node": "构建请求体2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "GPT5!!1": {
+      "main": [
+        [
+          {
+            "node": "Edit Fields6",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "构建请求体3": {
+      "main": [
+        [
+          {
+            "node": "GPT5!!2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "整合4": {
+      "main": [
+        [
+          {
+            "node": "构建请求体3",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "GPT5!!2": {
+      "main": [
+        [
+          {
+            "node": "Edit Fields7",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "构建请求体4": {
+      "main": [
+        [
+          {
+            "node": "GPT5!!3",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "整合5": {
+      "main": [
+        [
+          {
+            "node": "构建请求体4",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "GPT5!!3": {
+      "main": [
+        [
+          {
+            "node": "Edit Fields",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        []
+      ]
+    },
+    "构建请求体5": {
+      "main": [
+        [
+          {
+            "node": "GPT5!!4",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "整合6": {
+      "main": [
+        [
+          {
+            "node": "构建请求体5",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "GPT5!!4": {
+      "main": [
+        [
+          {
+            "node": "Edit Fields1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "构建请求体6": {
+      "main": [
+        [
+          {
+            "node": "GPT5!!5",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "整合7": {
+      "main": [
+        [
+          {
+            "node": "构建请求体6",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "GPT5!!5": {
+      "main": [
+        [
+          {
+            "node": "Edit Fields2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "无附件 无文字 有款式": {
+      "main": [
+        [
+          {
+            "node": "整合7",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "无附件 有文字 无款式": {
+      "main": [
+        [
+          {
+            "node": "整合6",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "无附件 有文字 有款式": {
+      "main": [
+        [
+          {
+            "node": "整合5",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "有附件 无文字 无款式": {
+      "main": [
+        [
+          {
+            "node": "整合4",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "有附件 无文字 有款式": {
+      "main": [
+        [
+          {
+            "node": "整合3",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "附件为空": {
+      "main": [
+        [
+          {
+            "node": "全都要1",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "全都要",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "全都要": {
+      "main": [
+        [
+          {
+            "node": "有附件分类",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "无附件分类": {
+      "main": [
+        [
+          {
+            "node": "整合设计要求",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "获取分类1": {
+      "main": [
+        [
+          {
+            "node": "有附件分支",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "开始分类1": {
+      "main": [
+        [
+          {
+            "node": "获取分类1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "请求体构建1": {
+      "main": [
+        [
+          {
+            "node": "开始分类1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "无附件分支": {
+      "main": [
+        [
+          {
+            "node": "无附件 有文字 有款式",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "无附件 有文字 无款式",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "无附件 无文字 有款式",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "无附件 无文字 无款式",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "有附件分支": {
+      "main": [
+        [
+          {
+            "node": "有附件 有文字 有款式",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "有附件 有文字 无款式",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "有附件 无文字 有款式",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "有附件 无文字 无款式",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "有附件分类": {
+      "main": [
+        [
+          {
+            "node": "整合设计要求到提示词",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "整合设计要求到提示词": {
+      "main": [
+        [
+          {
+            "node": "请求体构建1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "整合设计要求": {
+      "main": [
+        [
+          {
+            "node": "请求体构建",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Edit Fields": {
+      "main": [
+        [
+          {
+            "node": "Respond to Webhook",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Edit Fields1": {
+      "main": [
+        [
+          {
+            "node": "Respond to Webhook5",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Edit Fields2": {
+      "main": [
+        [
+          {
+            "node": "Respond to Webhook3",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Edit Fields4": {
+      "main": [
+        [
+          {
+            "node": "Respond to Webhook8",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Edit Fields5": {
+      "main": [
+        [
+          {
+            "node": "Respond to Webhook6",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Edit Fields6": {
+      "main": [
+        [
+          {
+            "node": "Respond to Webhook4",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Edit Fields7": {
+      "main": [
+        [
+          {
+            "node": "Respond to Webhook7",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Edit Fields8": {
+      "main": [
+        [
+          {
+            "node": "Respond to Webhook2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "构建请求体7": {
+      "main": [
+        [
+          {
+            "node": "GPT5",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "整合8": {
+      "main": [
+        [
+          {
+            "node": "构建请求体7",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "无附件 无文字 无款式": {
+      "main": [
+        [
+          {
+            "node": "整合8",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "GPT5": {
+      "main": [
+        [
+          {
+            "node": "Edit Fields3",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Edit Fields3": {
+      "main": [
+        [
+          {
+            "node": "Respond to Webhook1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "versionId": "608b902d-4859-444b-96ca-5cdd90c9b39d",
+  "meta": {
+    "instanceId": "6f83a8d1b2b5e447d4e0b26a7044ce2091767b693b5daadff36384bbd6e8dcc9"
+  },
+  "id": "40Sm0jumHz3KWR5F",
+  "tags": []
+}

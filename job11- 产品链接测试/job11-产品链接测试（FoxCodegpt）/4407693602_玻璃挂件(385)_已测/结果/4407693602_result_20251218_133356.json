@@ -1,0 +1,3931 @@
+[
+  {
+    "business_order_id": "3889909374",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图选择为style2（带礼盒）符合款式要求",
+      "指示牌姓名 Michael、Rachel、Zac、Jessica、Elias、Arlo 顺序与拼写正确，且 Arlo 带有爪印图案，满足定制内容",
+      "底部文字为“Shields Family”且字体颜色为红色，符合要求",
+      "画面中未出现任何年份信息，符合“不要年份”的要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3889959568",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用style1布局且无礼盒，名字Stewart、Lorna、Cassie、Winston（含爪印）全部正确，未添加年份，底部“Davidson family”文字存在且为红色，整体符合设计要求。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3890099294",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图选择为款式1，无礼盒图案，符合要求",
+      "定制姓名Leanne、Brian、Isla、Ava及年份2025均准确呈现",
+      "底部文字“Ruddock Family”为最后一行且字体颜色为红色，符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3890089032",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "底部英文定制内容不符：要求为“The Cavanaghs”，稿件图为“The Cavanaghs Family”"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3895830557",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图选择款式2，底部“Adelbrecht family”为红色字体，包含年份“2025”及名字 Yves、Tanya、Chloé、Georges、Paddy（带爪印）、Lilou（带爪印），与定制内容完全一致。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3890883766",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895701497",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为style1（无礼盒），与款式1要求一致",
+      "画面包含年份2025、名字EMMA/DOUGIE/BEN/ELLIE，底部英文“The Buckley's”为红色字体，完全符合定制内容与文字颜色要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3889572640",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图选择为style1款式且底部“Always & Forever”文字颜色为红色，符合要求",
+      "姓名Lesley、Sarah、Becky、Beth、Layton及年份2025均完整且拼写正确，并包含定制英文“Always & Forever”"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3890973852",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用无礼盒的style1款式，与款式要求一致",
+      "底部“Martin Family”文字为红色，符合最后一行字体颜色要求",
+      "指示牌上依次显示名字Mark、Rose、Chad、Philip、Sarah，底部有年份2025及英文“Martin Family”，定制内容完整且拼写无误"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897338757",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式为款式2并带礼盒，符合设计要求",
+      "定制英文名字 Dudley、Kendra、Rory、Quinn、Indy 以及年份 2025 和底部文字 Harris Family 均准确呈现",
+      "最后一行文本“Harris Family”字体颜色为红色，符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891511086",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用style2款式（树下有礼盒），包含名字Mummy、Daddy、Frankie、Parker并带爪印图案，年份为2025，底部文字为红色“Frankie's 1st Christmas”，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891516346",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用带礼盒的款式2布局；指示牌上名字依次为“Ron, Wendy, Michael, Kalie, Leanne, George, Wren, Vale”，年份为“2025”，与定制内容一致；底部最后一行“Our Family”文字存在且为红色，符合要求。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891125682",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用style2款式并带礼盒，与要求一致",
+      "底部最后一行“Sejpal Family”文字为红色，符合要求",
+      "指示牌上依次展示姓名Poonam、Rajan、Oscar并带爪印图案，符合定制内容",
+      "底部显示年份“2025”，年份要求已满足"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893883553",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用style1款式，与要求的款式1一致",
+      "底部“Hardy family”文字为红色，符合文字颜色要求",
+      "指示牌上名字Daddy、Mummy、Haise、Halle、Max、Finn及Max和Finn带爪印均正确呈现，并包含年份“2025”，完全符合定制内容"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897665315",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图选择款式2并带礼盒，与要求一致；底部最后一行“Marnick Family”为红色字体；姓名“Mummy, Daddy, Leo, Romy, Ernie（含爪印图案）”及年份“2025”均完整准确呈现。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891409462",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API返回空内容",
+      "原始响应: data: {\"choices\":[{\"delta\":{\"content\":\"\"},\"finish_reason\":null,\"index\":0}],\"created\":1766036491,\"id\":null,\"model\":\"gpt-5.1\",\"object\":\"chat.completion.chunk\",\"response\":{\"background\":false,\"created_at\""
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3898823725",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用了Sarah、Skye（含爪印）、Indi（含爪印）、年份2025及底部“My family”文字，内容与顺序正确，底部文本为红色字体，符合款式2的定制要求。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898351463",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899276217",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式选择为style1，稿件图中圣诞树旁无礼盒，与款式图左侧风格一致",
+      "指示牌姓名依次为Ethan、Brenna、Uma（带爪印）、Uno（带爪印），拼写与要求一致",
+      "底部牌子年份为2025，符合定制内容要求",
+      "最底部文字为“Albrecht Family”，字体颜色为红色，符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891225214",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图选择的是style1（无礼盒），与要求“款式1”一致",
+      "底部“Loveridge Family”为红色字体，符合最后一行文本为红色的要求",
+      "画面中包含姓名Gloria、Robin、年份2025以及底部英文“Loveridge Family”，定制内容完整无误"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891208876",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为style1款式，与选择的款式1一致",
+      "底部“Our Family”文字为红色，符合最后一行字体颜色为红色的要求",
+      "指示牌文字Daddy/Mummy/Sofia及底部年份2025、英文“Our Family”均与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891212156",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图选择款式2且带礼盒，指示牌名字 Daddy、Mummy、Aylah、Axel（含爪印）及年份 2025 呈现正确，底部区域无任何文字，整体符合定制要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897982769",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用无礼盒款式，符合选择的style1要求",
+      "文字内容Daddy、Mama、Nick、Busy(带爪印)、Buddy(带爪印)、年份2025及底部Kuipers Family均正确呈现，且底部文字为红色"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891230800",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用style1无礼盒款式，与款式图及“款式1”要求一致",
+      "指示牌上文字Curious、Courageous、Compassionate、Competent、Cheerful及年份2025、底部英文“The OFM Family”均完整且内容正确",
+      "底部最后一行“The OFM Family”字体颜色为红色，符合“最后一行文本字体颜色是红色”的要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891230800",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图选择style1无礼盒款式，与“款式1”要求一致",
+      "底部最后一行“BOS Family”为红色字体，指示牌姓名及年份“2025”与定制内容完全吻合"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891418718",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式2（带礼盒），并正确展示姓名“Sofia”“Mama”“Dada”、年份“2025”及底部“Khan Family”文字，且底部文字为红色，完全符合设计要求的核心内容。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891212996",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为款式2且带礼盒，姓名 Daddy/Mummy/Freddie/Coco（含爪印）与年份 2025 均正确呈现，底部空白无多余文字，整体符合定制要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897720347",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891218356",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式为style1（无礼盒），与需求一致，底部文字颜色为红色",
+      "名字Sean、Chantelle、Hannah、年份2025以及底部Carr family均正确无遗漏，排版顺序正确"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891680980",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891433088",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用的为无礼盒款式，对应style1，符合“款式1”的选择要求",
+      "指示牌上文字依次为Daddy、Mummy、Bertie、Edward、Rufus且Rufus旁带爪印，底部有年份2025及英文“Wilcox Family”，与定制内容完全一致",
+      "最底部“Wilcox Family”文字为红色，符合最后一行文本需为红色的要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898341599",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为style2款式，画面中带礼盒，与设计要求一致。",
+      "定制内容包含名字Lisa、Simon、Guinevere、Esther、Eljah及年份2025，底部英文“Orr Family”文字颜色为红色，均符合要求。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897634553",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897685167",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图选择为无礼盒的款式1，底部“Our Grandchildren”为红色字体，指示牌姓名Theo、Averie、Alfie和年份2025均完整且拼写正确，符合定制内容要求。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897951329",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为款式2画面，树下带礼盒，符合款式选择要求",
+      "指示牌上名字Nafe与Neens、底部年份2025及英文“Christmas Time in our First Home”均完整且拼写正确",
+      "最底下一行“Christmas Time in our First Home”文字为红色字体，符合最后一行文本需为红色的要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897766899",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891459952",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式选择为style1（无礼盒），与要求“款式1”一致",
+      "底部文字“Owen family”为红色，符合最后一行字体红色要求",
+      "指示牌上包含名字John、Donna、Luke、Shauna，拼写完整正确",
+      "底座位置包含年份2025，满足需年份的定制要求",
+      "底部英文定制内容为“Owen family”，与定制内容描述一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891374484",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式为style2，画面中有礼盒元素，与要求一致",
+      "指示牌姓名依次为 Daddy、Mummy、Freddie、Bobbi（含爪印）、Nellie（含爪印），与定制内容一致",
+      "底部年份为“2025”，与定制内容一致",
+      "最下方文字为“Cox Family”，字体为红色，符合最后一行文字需为红色的要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897841123",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用款式2布局（圣诞树+路牌），符合款式要求",
+      "路牌上名字Isla、Erica、Orla、Tommy拼写和数量正确",
+      "画面中无年份信息，底部文字为“Merry Christmas”且字体颜色为红色"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897857415",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用带礼盒的style2款式，布局与款式图一致；底部弧形文字“Famielle JUS MARIE-CLAIRE”为红色；指示牌上依次为 Maxime、Georgina、Eva、Rufus（带爪印）、Roussette（带爪印），下方有年份“2025”，所有定制内容与设计要求完全一致。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891510378",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用的为无礼盒场景的款式1，与款式图对应且底部“The Landa Family”文本为红色，符合款式和字体颜色要求。",
+      "指示牌文字依次为Bibi Ji、Dad、Scott、Satinder、Kiran、Jay，底部年份为2025，最下方英文为“The Landa Family”，与设计要求中的全部定制内容完全一致。"
+    ],
+    "status": "一致✅"
+  },
+  {
+      "business_order_id": "3898227317",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "设计要求为款式2，但稿件图所用的圣诞树和整体图案与款式图中style2不符，更接近style1，款式选择错误"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3891647484",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898227317",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图中为带礼盒的款式2，符合款式选择要求",
+      "名字 Louis、Clare、Lily、Rosie、Tommy 以及年份 2025 和底部文字 Burns Family 均完整且拼写正确",
+      "底部最后一行 “Burns Family” 字体颜色为红色，符合文本颜色要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898542533",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式为圆形挂件布局，与款式2模板一致",
+      "底部最后一行“Extended famiLEE”文字为红色字体",
+      "指示牌上姓名依次为Sue、Wayne、Natasha、Jake、Rianna、Ollie，与定制内容一致",
+      "雪地底座处年份为2025，与定制内容一致",
+      "底部英文为“Extended famiLEE”，拼写与定制要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898820005",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用了带圣诞树与礼盒的布局，与选择的款式2一致。",
+      "指示牌上依次为 Ann、Roy、Amelia、Dylan，年份为 2025，均与定制内容相符。",
+      "底部文字为 “Merry Christmas”，且字体颜色为红色，符合最后一行文字需为红色的要求。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897731887",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "款式要求为style2（透明亚克力圆形挂件、金色挂绳、带盒子），稿件图采用的是style1风格底稿，未对应到style2款式示意图。",
+      "定制英文名字 Maria、Mick、Mickey、Keira 在指示牌上已全部正确展示，底部文本“Costello Family”也存在且字体颜色为红色，未添加年份，其他要求符合。"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3898235819",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891597196",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用style1款式，整体布局与款式图左侧一致，满足款式选择要求",
+      "姓名 Daddy、Mummy、Bonnie、Ozzy（含爪印图案）以及年份 2025 和底部英文 “Jackson Family” 均完整呈现且内容正确",
+      "底部最后一行文字 “Jackson Family” 为红色字体，符合文本颜色要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891597196",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式为style1（无礼盒），稿件图文字内容 Daddy、Mummy、Ruby、Ezra、Reggie（含爪印）、年份2025及底部“McCoy Family”均完整正确，且最后一行底部文字为红色，符合设计要求。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899035481",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图选择的是带礼盒的款式2，与设计要求一致",
+      "底部“Short Family”文字为红色，符合最后一行字体颜色要求",
+      "定制内容Papa、Mummy、Henry、Hudson、Betsy（含爪印）及年份2025均完整正确，无多字漏字"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894522469",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为带礼盒的款式2，与款式要求一致，底部最后一行文字“The 4 R's”为红色；路牌上依次为Richard、Russell、Roger、Rachelle，与定制姓名一致且无年份内容，整体完全符合设计要求。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891150660",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式为款式2且含礼盒元素，底部“Mills Family”文字为红色；定制内容“Mummy”“Daddy”“Charlie”“Olivia”“Winston（带爪印）”及年份“2025”均完整正确呈现。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898443511",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用的为款式1布局，与设计要求中的“款式1”一致",
+      "姓名 Dan、Rachael、Gracie 排列正确，包含年份 2025，底部英文为 “O'dell Family”，且最后一行文字为红色，均符合定制内容要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898635141",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式为style1（树下无礼盒）符合要求",
+      "底部“McKenna Family”字体为红色符合要求",
+      "指示牌名字为Daddy、Megan、Grace、Baby Bump、Fish（带爪印）、Mabel（带爪印）完整且正确",
+      "年份“2025”已正确显示在底部位置"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898209267",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图内容适用于款式2，未见与款式2要求相矛盾的元素",
+      "路牌上的名字依次为 Wesley、Grace、Zoey、Judah、Savannah、Macey，与定制内容一致且拼写正确",
+      "下方矩形处年份为 2026，最底部英文为 “Wolfe Family” 且字体颜色为红色，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892683640",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为款式2布局并包含礼盒元素；定制名字 Carol、Melody、Laura、Pickles（含爪印）、Lukcy（含爪印）以及年份 2025 和底部英文 The Ayers Family 均完整且拼写正确；最后一行文字颜色为红色，整体符合设计要求。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892002414",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用带礼盒的款式布局，与选择的style2一致。",
+      "底部“Thayre Family”文字为红色，符合最后一行字体颜色为红色的要求。",
+      "指示牌上依次包含名字Mummy、Daddy、Benjamin、Lewis、Jack、Noah及年份2025，定制英文和年份内容完整无误。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892106768",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899266251",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898507655",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用与款式图中款式2一致的布局，底部“Bates Family”为红色字体，姓名 Daddy、Mummy、Madeleine、Ginger（带爪印）、Tilly（带爪印）、Wilbur（带爪印），以及年份 2025 均完整且拼写正确，符合定制内容要求。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891975548",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式为style2且带礼盒，底部最后一行“Smith family”为红色字体，包含姓名Tobias、Jules、Sofia及年份2026，均与定制要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891542800",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图整体为style1款式（无礼盒），符合选择要求",
+      "指示牌文字为Listening、Speaking、Problem Solving、Creativity、Adapting、Planning、Leadership、Teamwork且无其他内容和年份信息",
+      "底部文字为“Skills Builder”，字体颜色为红色，符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898256211",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图选择为style2且带礼盒，符合款式要求",
+      "包含名字Brian、Laura、Diamond（带爪印）、Abel（带爪印）、年份2025及底部文字Clements Family，内容完整无遗漏",
+      "底部最后一行文字Clements Family为红色字体，符合颜色要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899439597",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图选择为无礼盒场景，对应style1，符合款式1要求",
+      "底部“Tadros Family”文字为红色，符合最后一行字体颜色为红色要求",
+      "指示牌上名字Steve、Randa、Rami、Lena及底部年份“2025”均完整正确呈现，符合定制内容要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895882451",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图树下无礼盒，为style1款式，符合要求",
+      "指示牌上名字Eileen、Michael、Coleen、Brad、Stephanie、Stephen拼写与数量正确",
+      "年份2025正确显示在底座位置",
+      "最底部大雪地区域无任何文本，符合“底下无文本”的要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896064535",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式为style2且画面包含礼盒元素，符合要求",
+      "底部“My Family”文字存在且字体颜色为红色",
+      "定制名字Jessy、Aurelie、Brad、Inès、Owen、Tayleur、Preston及年份2025均正确无遗漏"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898799529",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "已使用款式2，画面中圣诞树下带礼盒，与款式图右侧示意一致",
+      "路牌上依次为 Alan、Carys、Ellie、Liliana、Leilani，姓名拼写和数量均与定制要求一致",
+      "底部雪地中显示年份 2025，符合需展示年份的要求",
+      "最底部文字为 “West Family”，且字体颜色为红色，符合“最后一行文本字体颜色是红色”的要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892203138",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式2且画面中有礼盒，底部最后一行文字为红色，符合款式与文字颜色要求",
+      "指示牌上名字为Shaz、Degsy、Luna(带爪印)、Crisa(带爪印)，底座显示年份2025，底部英文为 With Love At Christmas X，与定制内容完全一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891763764",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892751326",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图选择款式1且无礼盒图案，指示牌名字为Michael、Meg、Zion（Zion带爪印）与要求一致，底部文字为“The Zuraskys”且字体颜色为红色，画面中未出现年份，整体完全符合定制要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892683640",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式2（带礼盒），底部文字为红色，姓名（Julian、Kandra、Christian、Jonathan、Kira、Memow）、爪印标识、年份2025及底部“The Vu's”均与定制要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898247411",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为无礼盒款式1，与要求一致",
+      "底部最后一行文字为红色字体，符合要求",
+      "指示牌名字Terry、Renee、Hunter、Abby Grace、Chole及年份2025和底部英文The Richardsons均正确呈现"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3889932832",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图中包含名字 David、Peri、Aria、Finley、Sophie、Odyn（带爪印）、Mew（带爪印），有年份 2025，底部为红色 \"Our Family\" 文本，均与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899289775",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式要求为style2，稿件图未与之冲突；底部“Hobbs family”文字为红色；姓名Nate、Kerry、Lily、Emily及年份2025均准确呈现，位置与示例一致且无遗漏或多余内容。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892371942",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用带礼盒的style2款式，与要求一致",
+      "姓名 Daddy、Mummy、Oliver 排列正确，含年份2025，底部文字为“Merry Christmas”且字体为红色，全部符合定制内容要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891665694",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图中底部文字为红色，符合“最后一行文本字体颜色是红色”的要求；路牌依次显示名字 Dad、Mom、Camden、Caleb、Reese、Boomer（带爪印图案），有年份2025，底部为英文 Ritger Family，均与定制内容要求一致。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898853607",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图树下无礼盒，对应款式图左侧style1，符合款式1要求",
+      "指示牌姓名依次为Brittany、Kate、Colin、Jodi，年份为2025，底部文字为Foster family且为红色，完全满足定制内容与最后一行字体颜色为红色的要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898853607",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图底部为红色“white family”文字，符合最后一行字体为红色的要求",
+      "路牌上依次包含 Mathew (dad)、Ally (mom)、Emma、Bennett、Addilyn、Baby love，且底部有年份 2025，完全符合定制内容",
+      "整体画面元素与款式2示意图一致，无款式选择错误的情况"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898853607",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为style1款式且无礼盒，与款式1要求一致",
+      "指示牌文字为“Dad Nick”“Mom Nicole”“Domino”，年份为“2025”，底部文字为红色“Foster family”，与定制内容完全一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892748504",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用style1款式，与要求的款式1一致",
+      "底部“Sidhar Family”文字为红色，符合字体颜色要求",
+      "指示牌上名字Deepak、Sharmeen、Khymaya、Naiya、Yashan及年份2025均完整准确展示"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892748504",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式为style1（无礼盒），与需求“款式1”一致",
+      "底部文字“Dhillon Family”为红色，符合颜色要求",
+      "指示牌姓名依次为Raman、Zarina、Zreh、Ariya、Kai、Drizzy且带爪印图案，和定制内容一致",
+      "年份“2025”正确展示在底部年份位置"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891843276",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892874258",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "已使用款式1（无礼盒）场景，与要求一致",
+      "路牌上7个名字为 ruari、mia、eva、ted、lily、phoebe、lola，拼写与顺序均正确",
+      "底座处显示年份“2025”，符合需年份要求",
+      "底部大块白色区域无任何文字，符合“底下无文本”要求",
+      "无多余文本或缺失内容，整体满足定制设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3889060328",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用带礼盒的款式2整体布局，与款式图右侧样式一致。",
+      "指示牌名字Pat、Jaclyn、Olivia、Morgan、Bella（含爪印）、年份2025及底部英文“Deady Family”均完整且拼写正确，最后一行“Deady Family”字体为红色，满足设计要求。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901310907",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式为style2并带礼盒，与设计要求一致",
+      "定制内容Dave、Ebony、George及年份2025、底部Sinclair Family均正确且底部文字为红色"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894151994",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用的为左树右路牌且带礼盒的款式，与款式2要求一致",
+      "底部最后一行“Allen Family”文字为红色，符合字体颜色要求",
+      "路牌姓名“Mummy”“Daddy”“Ford”“Miles”“Reed”“Wells”、年份“2025”以及底部“Allen Family”均完整准确呈现，满足定制内容要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901057627",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用的为无礼盒款式style1，符合“款式1”的要求",
+      "底部最后一行文本“LeClair Family”为红色字体，符合要求",
+      "指示牌上的名字Anson、Heather、Connor以及底部年份2025均完整且拼写正确，位置与顺序符合定制内容说明"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900094899",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用款式1布局，与要求的style1一致",
+      "指示牌上名字Bryan、Sophie、Frankie、Bobby、Florence、Milo齐全且拼写正确",
+      "底部中间年份显示为2025，符合需年份的要求",
+      "最底部英文“Herbert Family”为红色字体，满足最后一行文本需为红色的要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900013393",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用style1（无礼盒），与款式要求一致",
+      "指示牌上姓名 Mom、Dad、LJ、Sawyer、Layne、Paisley（含爪印）及年份2025全部出现且拼写正确",
+      "底部“Henson Family”文案字体颜色为红色，符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900356855",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式为style2，画面中含礼盒元素，符合款式要求",
+      "底部最后一行“Our Family”文字存在且字体颜色为红色",
+      "指示牌上依次展示名字：Mom、Dad、Carla、Gary、Garrett、Aleah、Bradey、Jack、Lori，拼写正确",
+      "底部年份“2025”已按要求显示"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894012278",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式为style1且与要求一致",
+      "底部文字“McKinney Family”为红色且内容正确",
+      "姓名及爪印图案与定制内容一致，年份2025正确"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899927723",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图整体对应款式2场景，包含圣诞树与礼盒元素，与款式2(带礼盒)要求一致",
+      "指示牌上依次包含名字Anatoli、Detelina、Sanya、Rio且Rio旁有爪印图案，符合定制姓名要求",
+      "底部雪地上有年份“2025”，满足年份展示要求",
+      "最底部文字为“Atanasov's Family”，位置正确且字体颜色为红色，符合最后一行文本为红色及定制英文内容要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901104759",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "整体设计使用带礼盒的款式2，与要求一致",
+      "指示牌上名字 Daddy、Mummy、Romi、Myah、Dash（含爪印图案）完整且顺序正确，无多余姓名",
+      "底部文字为“Wall Family”，字体颜色为红色，画面中未出现任何年份信息，符合“不要年份”的要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893032034",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图选择为style1布局，与款式1要求一致",
+      "路牌上文字依次为Papa、Mama、Aria、Leo（爪印）、Oreo（爪印），与定制内容完全匹配",
+      "雪地底座中包含年份“2025”，与定制要求一致",
+      "最底部文字为“Sapia Family”且字体为红色，符合“最后一行文本字体颜色是红色”的要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899954243",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式为style2并带礼盒，符合要求",
+      "名字 Ash、Vic、Teddy、Bertie、Bob、Alf、Derek 排列完整且正确",
+      "包含年份2025且位置正确",
+      "底部文案为“Our family”，字体颜色为红色，符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893484828",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式为style1且画面中无礼盒图案，符合款式1要求",
+      "指示牌上的名字依次为Tom、Sara、Isla、Casey、Darcey、Ivy、Dotty、Luna，拼写完整正确",
+      "年份文字为2025并已在底部雪块中展示",
+      "最底部英文“Malone family”文字内容正确且字体颜色为红色"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892920546",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图选择为款式1且画面中无礼盒图案，符合款式要求",
+      "路牌上包含名字“Nikki”和“Jason”，与定制内容一致",
+      "底部雪地牌上展示年份“2025”，符合需添加年份要求",
+      "最底部文本为“Creighton-Moss family”，字体颜色为红色，符合最后一行文本字体需为红色的要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900033905",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为款式1，树下无礼盒，与选择的style1一致。",
+      "底部“Thompson Family”文字为红色，符合字体颜色要求。",
+      "名字Jonathon、Macy、Artyom（带爪印）及年份2025均正确呈现，定制内容完整无误。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892920546",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为款式2（带礼盒）",
+      "底部最后一行“favell family”字体为红色",
+      "名字“paul”“julia”及年份“2025”均正确呈现"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900009103",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式选择为style1，与款式图左侧无礼盒款一致",
+      "底部最后一行“Rodd Family”为红色字体，符合要求",
+      "定制姓名Toby、Elise、Freddie、Finley及年份2025和“Rodd Family”均完整且拼写正确"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893572896",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式2（带礼盒），底部“Erentz Family”为红色，姓名顺序、爪印标记及年份“2025”均与定制要求完全一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894066234",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图选择的为款式2布局，与要求一致",
+      "名字Carlos、Liana、Aria及年份2025均正确显示",
+      "底部英文“Moreira’s Family”为最后一行且字体颜色为红色，符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893094230",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式为style2且画面带礼盒，与要求一致",
+      "底部“Owens Family”文本为红色，符合要求",
+      "姓名Christopher、Georgia、Jude、Phoebe（带爪印）及年份“2025”均正确无误"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894105652",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式为style2且画面中有礼盒，符合要求",
+      "姓名 Daddy、Mummy、Lukas、Nikolas 及年份 2025 均正确展示在路牌和底座位置",
+      "底部最后一行文字“Majkut Family”为红色字体，符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900449353",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API返回空内容",
+      "原始响应: data: {\"choices\":[{\"delta\":{\"content\":\"\"},\"finish_reason\":null,\"index\":0}],\"created\":1766038120,\"id\":null,\"model\":\"gpt-5.1\",\"object\":\"chat.completion.chunk\",\"response\":{\"background\":false,\"created_at\""
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3898821193",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用的是无礼盒的款式1，与要求的款式选择一致。",
+      "稿件图中包含名字 John、Susan、Peter、Tee、Cole、Natalie、Scott、Amanda，年份为2025，底部英文为“The Moschbergers”，内容与顺序均符合定制要求，且底部文字为红色。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898860985",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图中路牌姓名依次为 Tania、Cal、Isla、Amber、Mitsy，与定制内容完全一致，且包含年份 2025",
+      "底部英文为 “Bryant Family”，字体颜色为红色，符合最后一行文本颜色及内容要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899791249",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图底部最后一行文字为“Sears Family”，字体颜色为红色，符合设计要求。",
+      "指示牌上的名字依次为Lisa、Mark、Alex、Nathan，底部年份为2025，均与定制内容一致。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899804601",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式选择为style1，画面无礼盒元素，与设计要求一致",
+      "底部“Bolger family”文本为红色字体，符合最后一行字体为红色要求",
+      "指示牌上名字Daddy、Emily、Mummy及年份2025均正确呈现，定制内容完整符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894235786",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用款式1（无礼盒样式），整体为圆形挂件设计；底部最后一行文字“MSG SELs”为红色；指示牌上名字“CES、CONS、CS、FSS、LRS、SFS”及顺序正确，年份“2025”存在且位置正确，所有定制内容与要求完全一致。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892917306",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用带礼盒的款式2，与款式图右侧示意一致",
+      "姓名 Daddy、Mammy、Clodagh 及年份 2025 均完整且拼写正确",
+      "底部最后一行文字为 “Curry Family”，字体颜色为红色，符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900520883",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901345661",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图整体布局与款式1对应的样式一致",
+      "姓名顺序Kate、Adam、Evie、Polly及年份2025和底部红色“Szefer family”文字均与定制要求完全匹配"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3885815175",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图整体为款式1风格（无礼盒），与要求的style1一致",
+      "指示牌上依次包含姓名Heather、Dan、Ava、Brady，拼写正确，且有年份2025",
+      "下方弧形底部区域无任何英文或其他文本，符合“底下不要文本”的要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898258541",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用无礼盒的style1款式，符合要求",
+      "路牌上名字依次为Davy、Jennifer、Kailee、Rainie、Lyric，拼写完整正确",
+      "底座年份显示为2025，符合定制内容要求",
+      "底部英文文本为'The Dunns'且字体颜色为红色，符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3889524109",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式1（无礼盒），底部最后一行“Martinez Family”为红色；姓名“Tom、Genevieve、Lucas、Audrey、Francis、Zona（带爪印）”及年份“2025”均完整且拼写正确，满足定制要求。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893200250",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用无礼盒款式，对应style1，符合“款式1”要求",
+      "指示牌上姓名 David、Jenn、Olivia、Jacob、Gracie（含爪印图案）及年份“2025”均正确呈现",
+      "底部文案为“Oberwise family”，位置正确且字体颜色为红色，符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900151971",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892925712",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用带礼盒的款式2，与款式图右侧风格一致",
+      "路牌上名字Sophie、Mike、Joshua完整呈现且无多余姓名",
+      "底部年份为2025，位置与示例一致",
+      "最底一行英文为“Wearing Family”，拼写正确且字体颜色为红色"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900151971",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式为style1且画面中树下无礼盒，符合款式1要求",
+      "指示牌上的英文名字Tom、Lauren、Oliver、Dutton完整且拼写正确",
+      "底部年份为2025，符合定制需年份2025的要求",
+      "底部雪地处无任何文本内容，符合“底下无文本”要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899827145",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图选择为款式1，无礼盒场景，与要求的style1一致。",
+      "姓名George、Bethany、Florence、Alfred及年份2025、底部“Hill Family”均完整呈现且拼写正确。",
+      "底部最后一行文本“Hill Family”为红色字体，符合“最后一行文本字体颜色是红色”的要求。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891800132",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893404404",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图中无礼盒元素，为style1款式，符合“款式1”要求",
+      "底部“Arora family”文字为红色，符合最后一行字体颜色为红色的要求",
+      "指示牌上依次出现Daddy、Mummy、Aryan、Viaan四个名字，底部有年份2025及“Arora family”，定制内容完整且正确"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900186163",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图选择为无礼盒款，符合款式1要求（style1）",
+      "底部最后一行“Adams family”使用红色字体，符合文本颜色要求",
+      "指示牌上依次为“Daddy”“Mummy”“Finley”，底座为“2025”，底部文字为“Adams family”，与定制内容完全一致并包含年份"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893285274",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "定制名字不符：指示牌最上方名字为“Granadad”，与设计要求的“Grandad”拼写不一致"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3893770992",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式2（带礼盒），姓名依次为 Graham、Caz、Ben、Louise、Indi、Josh、Ashley、Lola、Marlowe 全部正确且无多余姓名，未出现年份数字，底部文案为“The Parris Family”且字体颜色为红色，整体与设计要求完全一致。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899842225",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式2，场景中有礼盒元素",
+      "底部文字为“The O’Neills”，字体颜色为红色且无年份",
+      "指示牌姓名依次为Daddy、Mummy、Kian、Nellie、Freddie、Sydney、Arlo，并在Arlo处有爪印图案，完全符合定制内容"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893409604",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为款式1效果，画面中无礼盒元素，符合款式选择要求",
+      "路牌姓名依次为Neil、Jen、Hazel、Holly，年份为2025，底部英文为“Bremner family”，与定制内容完全一致",
+      "最下方“Bremner family”一行文字为红色字体，满足最后一行文本需为红色的要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893044638",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图选择的样式为style1，与要求的款式1一致",
+      "底部文字Allan Family为红色字体，符合最后一行字体为红色的要求",
+      "路牌姓名Mum、Dad、Kirsty、Gemma、David、Oreo以及年份2025与定制内容完全一致，无遗漏或拼写错误"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900242539",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "指示牌第三行名字要求为“Neansaí”，稿件图为“Neansai”，少了字母í上的重音，未完全符合定制英文内容要求。"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3894588185",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图选择款式1（无礼盒），底部英文为红色，与要求一致",
+      "定制姓名 Daddy、Mummy、Lucia、Jude、Hermonie、KiKi（含爪印）、年份2025及底部文字 Thornton Family 均完整准确呈现"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900018259",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为style2且有礼盒，底部“Our Family Christmas”文字为红色，包含年份2025及定制姓名Lianne、Lowri、Rhiain、Seren、Rio（带爪印）、Rupert（带爪印），与设计要求一致。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896252387",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图底部最后一行“MacNeil & Stagnaro Family”为红色字体，符合“最后一行文本字体颜色是红色”的要求",
+      "路牌上名字依次为Christine、Gian B.、Allan、Anthony、Gian P.、Olivia、Frances、Cali、Vivi（带爪印）、Arya（带爪印），与定制名字要求一致",
+      "底座处标注年份为“2025”，与定制年份要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901560623",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用带礼盒场景，对应款式2要求",
+      "指示牌姓名Chase、Kaylan、Colby、Harvie、Roscoe、Izzy及年份2025均完整正确",
+      "底部文字'The Weaver Family'位于最后一行且为红色字体，符合设计说明"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894076832",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为款式2风格，画面中有礼盒元素，符合款式选择要求",
+      "底部最后一行“Oldfield family”为红色字体，符合文本颜色要求",
+      "路牌三块木牌文字分别为“Mike”“Jo”“Freddie”，拼写及数量均与定制内容一致",
+      "底座位置标注年份“2025”，与定制年份要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901053429",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为款式1风格（无礼盒），与要求“款式1”一致",
+      "底部“Peppe Family”文字为红色，符合最后一行字体颜色为红色的要求",
+      "指示牌上姓名 Dan、Sholly、Anna、James 均完整呈现且拼写正确",
+      "年份“2025”已在底部单独一行展示，符合定制年份需求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894076832",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式为style2（带礼盒元素），指示牌名字Gaz、Sam、Alicia、Layla及年份2025均正确呈现，底部“Wolstenholme Family”为红色字体且拼写无误，整体完全符合设计要求。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893342300",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用无礼盒场景，符合选择的款式1要求",
+      "路牌上姓名 Mum、James、Auntie Angie、Yasmin、Josh、Domino、Crunchie 拼写完整且全部呈现，年份为 2025，符合定制内容",
+      "底部弧形雪地处无任何文字，符合“底下无文本”的要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894076832",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图选择为style2（带礼盒），与款式要求一致",
+      "指示牌名字为Dave、Karen、Emma、Ben，年份为2025，底部文本为“Barber Family”且字体为红色，均与定制内容要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894076832",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用带礼盒的style2样式，底部最后一行“Carter Family”为红色字体，姓名Tom、Jo、Lexie、Mikey及年份2025均完整正确呈现"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893748162",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为款式2且带礼盒，底部“Our Family”文字为红色，名字与爪印及年份“2025”均与定制要求一致。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901252059",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图选择为款式1，树下无礼盒，与款式要求一致",
+      "底部最后一行文本为“The Stewart Family”，字体颜色为红色，符合要求",
+      "指示牌上名字按“Mummy、Daddy、Ella、Erin、Evie”顺序排列，拼写正确，年份“2025”也正确展示"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894326864",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "定制名字Britainie拼写错误，稿件图中为Britanie"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3894326864",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为style1款式（无礼盒），与设计要求“款式1”一致",
+      "指示牌上的名字Jessica、William、Lochlin、Lucas、Shanon、Keven、Ayla及年份2025均正确呈现，底部“Stickley/Doecke Family”文字内容正确且为红色，符合最后一行字体颜色为红色的要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894326864",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式1布局，包含名字Daniel、Lindsey、Georgie、Tommy、Toby、Cleo（带爪印）、Benson（带爪印）、年份2025及底部红色“Stickley Family”文字，均与定制要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901254407",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为树+路牌+礼盒组合，对应款式2，款式选择正确",
+      "路牌姓名依次为Mark、Claire、Laoise、Rían，与定制名字要求一致",
+      "底座年份为2025，符合需添加年份的定制要求",
+      "底部英文为“The Hayes’”，内容与定制要求一致",
+      "最底一行“The Hayes’”字体为红色，符合最后一行文本需为红色的要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893481122",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用的为style1款式，与款式图中style1（无礼盒）对应一致",
+      "指示牌上名字顺序为 Dad、Mummy、Isaiah、Azelle，且均拼写正确并包含年份2025",
+      "底部文字为“Weatherly-Tuck Family”，内容正确且字体颜色为红色，符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893646052",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用style1款式，底部“Woods Family”文字为红色，包含年份“2025”，路牌上依次为“Bliss”“Ryan”“Rosina”“Millie”且配有爪印图案，所有提取的设计要求均已符合。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901112433",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图整体为款式2效果（带礼盒），与要求一致",
+      "定制内容 Daddy、Mummy、Luke 及底部 The Crawfords 均正确且底部文字为红色，未出现年份"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900671685",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "要求款式为style2（透明亚克力圆形挂件配金色挂绳带盒子），稿件图使用的是style1底图风格，与款式选择不符"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3894700788",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用style1无礼盒款式，底部“Jenkins Family”为红色字体，指示牌上依次包含名字Daddy、Mummy、Bash、Callie、Lincoln、Parker，底座显示年份2025，所有定制内容与设计要求完全一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893231172",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式选择为style2且画面包含礼盒",
+      "底部文字“Our First Christmas”字体为红色",
+      "人名Broghan、Robbie、Kaicee、Kaiya、Bryce顺序与拼写均正确",
+      "年份2025已正确显示在底部"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893708634",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图整体设计为带圣诞树与礼盒的style2款式，版式与款式图要求一致",
+      "姓名依次为Narcisa、Alex、Anamaria、Maya且Maya旁有爪印图案，年份为2025，底部文案为“Sărbători fericite!”且最后一行文字为红色，均与定制内容相符"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893708634",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式2布局，右侧路牌+左侧圣诞树并带礼盒元素，与款式要求一致。",
+      "底部“Sărbători fericite!”祝福语为红色字体，满足“最后一行文本字体颜色是红色”的要求。",
+      "路牌上依次包含名字：Unchiu、Nela、Ciprian、Cristina、Andreea、Alex、Luna、Suzi、Miți，顺序和拼写均与定制内容一致。",
+      "Luna、Suzi、Miți对应的路牌位置均带有爪印图案，符合“爪印图案”需求。",
+      "下方年份显示为“2025”，与定制年份要求一致。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900208489",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用款式1，无礼盒元素，符合款式要求",
+      "指示牌文字依次为Dad、Mum、Haley、Ben、Jack且Jack旁有爪印图案，并包含年份“2025”",
+      "底部英文为“Costello Family”，字体颜色为红色，符合最后一行文本需为红色的要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900859703",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图选择为style1，与款式要求一致",
+      "定制名字Chris、Rebecca、Harry、Archie及年份2025均正确展示",
+      "底部英文“Rawlinson Family”为最后一行且字体颜色为红色，符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893772784",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为style1无礼盒款式，与款式1要求一致",
+      "定制名字Gerard、Lorraine、Charlie、Farrah、April及年份2025均完整正确展示",
+      "底部英文 \"Doolan Family\" 存在且字体颜色为红色，符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901011995",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "稿件图底部牌子上仍有“2025”年份文字，设计要求明确不要年份，未完全删除年份内容。"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3893260966",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图底部“2025”文字为红色，符合“最后一行文本字体颜色是红色”的要求",
+      "路牌指示牌上依次为 Italy、France、Japan、Norway、Belgium、Germany，无缺失或多余内容，且不带年份，仅在最底部出现年份“2025”，符合“定制内容: 名字…不要年份，底下 2025”的要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893368420",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式为style2，画面含礼盒元素，符合选择要求",
+      "指示牌姓名Kyle、Maria、Quinn、Corbin拼写及顺序正确",
+      "底部年份显示为2025，符合定制要求",
+      "最底部英文“Jacques Family”内容正确且字体颜色为红色"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894271230",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图包含定制名字 Craig、Becky、Tyler、Lilly、Evie、Maeve，拼写完整清晰可见",
+      "稿件图包含年份 2025 以及底部文字 “Our Family”，且底部文字为红色字体，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3875738390",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900290707",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图选择的为style2款式，与款式图中右侧带礼盒款式一致",
+      "底部“Rackow Family”文字为红色，符合最后一行需红色字体要求",
+      "指示牌上姓名Adam、Angie、Corey、Kyle、Courtney及年份2025均完整准确，无多漏字样"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898316475",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3885088074",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用无礼盒的style1布局，符合“款式1”要求",
+      "姓名及顺序（含Reece爪印）、年份2025和底部“The Orman Family”文案均正确，且底部文字为红色"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895010920",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用款式2且画面带礼盒，与要求一致",
+      "底部“Challinor Family”文字为红色，符合最后一行字体颜色要求",
+      "定制内容包含姓名 Mummy、Daddy、Nora、Wendy（带爪印图案）和年份 2025，未出现多余的“=”等符号，整体与定制要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895362394",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式为style2，与带礼盒要求一致",
+      "木牌姓名Daddy、Mommy、Caelan拼写及顺序正确",
+      "年份为2025，显示正确",
+      "底部“Pugh Family”为最后一行且字体为红色，符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901835439",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式选择为style1，与设计要求一致",
+      "名字Conan、Aya、Summer、Archie以及年份2025和底部英文“Turnbull Family”均正确呈现，且底部最后一行文字为红色"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894773722",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3902014289",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图选择款式为style2且带礼盒，符合要求",
+      "最后一行文字“The Clifford family”为红色字体，符合要求",
+      "路牌姓名Daddy、Mummy、Jessica及年份2025与定制内容完全一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901840543",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为无礼盒款式，对应style1，符合款式1要求",
+      "姓名Daisuke、Kana、Rei、Suzu及年份2025均完整正确显示",
+      "底部英文“Komata Family”为最后一行文本且字体颜色为红色，符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895170354",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式为style2，场景与款式图一致",
+      "路牌上名字为Charlie、Samuel、Bella、Isla、Elijah，拼写顺序正确且无多余文本",
+      "年份区域未添加年份文字，底部弧形区域无任何文本，符合“不要年份”“底下无文本”要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3903210809",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式为style1（无礼盒），与设计要求“款式1”一致",
+      "底部最后一行“Hall Family”为红色字体，符合要求",
+      "画面包含年份“2025”以及底部英文“Hall Family”，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901903395",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式为style2，整体布局与款式图一致（左树右路牌）",
+      "最后一行底部文字“The Abbate Family”为红色字体",
+      "路牌文字依次为Daddy、Mommy、Emily、Lucy配爪印、Mandi配爪印，拼写正确且无缺失或多余名字",
+      "年份“2025”已在底部中间位置显示，满足年份定制要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894928220",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图对应款式图中的style1，样式选择正确。",
+      "指示牌上名字Kim、Diane、Niko、Ranger及底部年份“2025”均完整正确呈现。",
+      "底部最后一行文字“Mopo Family”为红色字体，符合设计要求。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3902225587",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3902078169",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式选择为style1且画面中无礼盒，符合要求；底部最后一行“Ford Family”为红色字体；指示牌姓名Lewis、Lucy、Finley、Bump及年份2025与定制内容完全一致。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3903014353",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为款式1（无礼盒），指示牌名字为Lewis、May、Sienna，未添加年份，底部文字为“Mel's family”且字体颜色为红色，均符合设计要求。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3902026353",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图中的名字顺序、爪印标记、年份“2025”及底部文字“Gisborn Family”均与定制要求一致，底部最后一行文字为红色且版式符合所选款式2。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3903323305",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "选择了款式2并带礼盒元素",
+      "包含年份2025及全部定制英文内容（Visiting Attorneys、Bruno Fiorino、Carlos Góngora、Pancho Álvarez、2025、Winston & Strawn Family）",
+      "底部“Winston & Strawn Family”为红色字体，符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3903392851",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用style1款式且树下无礼盒图案，符合款式选择要求",
+      "指示牌上的名字为Calum、Catherine、Skye、Bump，拼写完整且齐全",
+      "画面中未出现年份数字元素，符合“不要年份”的要求",
+      "底部最后一行文字为“Harris Family”，字体颜色为红色，符合文本颜色与内容要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901997531",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式选择为style2（带礼盒）符合要求，底部“Tay Family”文字为红色",
+      "稿件图中姓名依次为David、Evonne、Moses、Daniel、Esther、Lydia、Ezekiel，包含年份2025及英文“Tay Family”，与定制内容完全一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3902823429",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用带礼盒的场景布局，符合款式2要求。",
+      "竖牌依次为“Marcus”“Claire”“Daisy”，雪地处显示年份“2025”，最底部红色文字为“Holford Family”，与定制内容及最后一行字体为红色的要求完全一致。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3903408211",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图版式与款式2一致，元素位置与款式图对应",
+      "名字 Gavin、Lauren、Cameron、Brodie、Rubys 及年份 2025 均正确呈现",
+      "底部文字为 “Roberts family”，且为红色字体，符合最后一行文本需为红色的要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894806066",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用带礼盒的款式，符合style2要求",
+      "指示牌文字为Wifey、Hubby、Ozzy且Ozzy带爪印，包含年份2025与底部Hill Family，定制内容正确完整",
+      "底部最后一行Hill Family字体颜色为红色，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3902271923",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图选择的为款式2，与要求一致",
+      "指示牌上名字 Daddy、Mummy、Evie、The Bump 排列完整且拼写正确",
+      "底部年份为 2025，与定制内容一致",
+      "最底部文字为“The Kleiner Family”，字体颜色为红色，符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894996096",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式为style1，树下无礼盒，符合款式1要求",
+      "底部“Alexander Family”文本为红色，符合最后一行字体颜色要求",
+      "指示牌上按顺序展示 Mum、Dad、Sky（带爪印）、Stanley（带爪印），年份为2025，且位置正确，符合定制内容要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893990474",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图中场景为带礼盒款式，对应style2要求",
+      "底部最后一行“Bell Family”文字颜色为红色，符合要求",
+      "路牌上名字Steven、Laura、Casey、Corey及年份2025均完整且顺序正确显示"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895048760",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图选择的是带礼盒的style2款式，符合要求",
+      "名字“Mummy、Daddy、Oliver、Henry、Toby、Layla、Logan”与年份“2025”以及底部文案“Our family”均完整正确呈现",
+      "底部最后一行“Our family”文字为红色，符合字体颜色要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3903058455",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式为style1且无礼盒，与要求一致；底部“DeCoster Family”文字为红色；名字Kevin、Meagan、Russell、Zeke、Tilly、Ares、Grumbles及年份2025均正确显示。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895249454",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为带礼盒款式，对应style2，符合款式要求",
+      "定制名字James、Kim、Brent、Nik、Lindsey、Kolson、Kyndal、Korbyn、Max及年份2025、底部文案Fox Family均正确呈现，且底部最后一行文字为红色，完全符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895620536",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用无礼盒的style1款式，与要求“款式1”一致",
+      "底部最后一行文字“McMurray Family”为红色字体，符合要求",
+      "路牌上名字 Robbie、Antoinette、Jason、Nuala、Ruairi、Sonia、Jonathan、Margot、Bléu 拼写与顺序全部正确",
+      "年份“2025”已在底部中间位置正确展示"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895779298",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: {'error': {'message': 'Timeout while downloading https://partner-esa.vimidiy.com/partner.SopService/ShowImage?id=33379dd9ecf800ad7ae3235644aaf8fc46c845b7.', 'type': 'invalid_request_error', 'param': 'url', 'code': 'invalid_value'}}"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3902890661",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图选择为style1款式，画面中圣诞树下无礼物盒，与无礼盒款式要求一致",
+      "指示牌上姓名依次为George、Nia、Steve、Baby，拼写与顺序均与定制内容一致",
+      "底座上年份文字为“2025”，与定制年份要求一致",
+      "最下方文字为“Burnett Family”，且字体为红色，符合最后一行文本字体为红色的要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895551640",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式为style2且画面带礼盒元素，符合选择要求",
+      "定制姓名Jack、Sarah、Ellie、Kit、Teddy及年份2025与底部英文Allen Family均完整且拼写正确",
+      "最底一行“Allen Family”文字颜色为红色，符合字体颜色要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894867200",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为款式2（带礼盒），底部“Briggs Family”文字为红色，符合设计要求",
+      "定制内容包含Jamie、Lucy、Bella、Sophia、Teddy（带爪印）、Garfield（带爪印）及年份2025，均与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3903231339",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式为style2（带礼盒），符合要求",
+      "姓名依次为Tom、Sarah、Chloe、Zachary、Finlay，全部正确",
+      "年份为2025，显示正确",
+      "底部文字为“Wormald Family”，且为红色字体，符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3902733813",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为款式1（树下无礼盒），与要求款式一致",
+      "指示牌名字 Zach、Gabriella、Lincoln、Uzi（带爪印）、Scarlett（带爪印）、Baby（带爪印）完整且顺序正确",
+      "包含年份2025，底部英文为 Buell Family，且最后一行文字颜色为红色"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895357008",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图选择款式1，画面中无礼盒元素，与款式图style1一致",
+      "指示牌上名字 Ian、Julie、Kaydence、Christian、Josephine 拼写及从上到下顺序与定制要求一致",
+      "底部年份文字为“2025”，与定制年份要求一致",
+      "最底部英文为“Lord Family”，且字体颜色为红色，符合最后一行文字需为红色的要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895873108",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式2模板，符合款式选择要求",
+      "木牌名字顺序为Ewan、Cara、Holly(带爪印)、Kitty(带爪印)，含年份2025，均与定制内容一致",
+      "底部最后一行文字为“Nixon Family”，字体颜色为红色，符合颜色要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3902058071",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: {'error': {'message': 'Timeout while downloading https://partner-esa.vimidiy.com/partner.SopService/ShowImage?id=33379dd9ecf800ad7ae3235644aaf8fc46c845b7.', 'type': 'invalid_request_error', 'param': 'url', 'code': 'invalid_value'}}"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3903082273",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用带礼盒的款式2，整体布局与右侧style2一致",
+      "姓名Graham、Beverley、Ben、Ted及爪印图案均正确呈现，无多漏字",
+      "年份文字为2025，位置正确且未缺失",
+      "底部英文为“Hinman Family”，且最后一行字体颜色为红色，符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895489300",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图中圣诞树在左、路牌在右，匹配款式图中的style2布局要求",
+      "底部最后一行文字“Reddi Family”为红色，符合文字颜色要求",
+      "路牌上名字依次为Vijay、Namita、Ravi、Dinesh、Daisy，与定制内容一致",
+      "底座位置显示年份“2025”，符合需年份2025的要求",
+      "底部英文文本为“Reddi Family”，与定制底部英文内容完全一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895359666",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式为style1，画面无礼盒，与设计要求的款式1一致",
+      "底部“Harris Family”文字为红色，符合字体颜色要求",
+      "指示牌上名字Dave、Kelly、Morgan、Paige、Ace（带爪印）、Molly（带爪印）及年份“2025”均完整且拼写正确"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904093883",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为款式2（带礼盒场景），与设计要求一致",
+      "姓名Eric、Julie、Tibor、Nicholas、Victoria及年份2025和底部英文“Somers Family”均完整呈现，且最后一行文字颜色为红色，符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3878957689",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图对应款式2整体画面布局，与款式图右侧及带白色丝带礼盒的产品效果图风格一致，底部“Edwards family”为红色文本符合要求的文本颜色。",
+      "指示牌名字依次为Sam、Fiona、Miles、Vallie、George（附爪印）、Cyril（附爪印），顺序与拼写均符合定制内容且最后一个名字为Cyril。",
+      "画面中包含年份“2025”，底部英文为“Edwards family”，与定制内容中的年份及英文完全一致。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3902401425",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式为style2，画面中含礼盒，符合要求",
+      "指示牌名字依次为Dada、Dadi、Nana、Nani、Kavita、Chris、Nina、Priya、Ronan，拼写完整正确",
+      "中间底座处包含年份2025，符合需年份要求",
+      "底部英文为“Raniga Family”，字体颜色为红色，符合最后一行文字需为红色的要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3903554791",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894989238",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图选择了style1（无礼盒）款式，与设计要求“款式1”一致",
+      "姓名顺序及对应爪印、年份“2025”和底部红色文字“Horrocks Doggy Family”均与定制内容要求完全一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895126000",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用带礼盒的style2款式，底部文字Hedley Family为红色，姓名 Daddy、Lucy、James、Emily、Bump、Klaus（含爪印）、Maggie（含爪印）及年份2024均完整且拼写正确，符合全部定制要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3903584087",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式1（无礼盒）布局，与要求款式1一致",
+      "指示牌上依次为 Raj、Sushma、Leah、Indi，且 Indi 旁带有爪印图案，符合定制名字要求",
+      "雪地底座中间显示年份 2025，符合年份定制要求",
+      "最底部英文为 “Kholia Family”，字体颜色为红色，符合最后一行文本颜色及内容要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3903462461",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图布局与款式2一致（左树右指示牌）",
+      "指示牌姓名依次为Ivonne、Angel、Vanese、Joseph、Ruth、Olivia、Kia，拼写和数量正确",
+      "底部年份为“2025”，位置正确",
+      "最底下一行文本为“HIM Department”，字体颜色为红色，符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3903820919",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式2样式，底部“Kiso family”文字为红色；指示牌上依次为Brandon、Helen、Solana、Marcela、Evey且Evey旁有爪印图案；画面中未出现任何年份文字，所有定制要求均已满足。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896363412",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896230442",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图整体风格与所选款式2对应的元素布局一致。",
+      "指示牌上依次出现名字：Momo、Michael、Makenzi、Micah、Carolina、Henry，与定制内容完全一致。",
+      "底座位置显示年份“2025”，满足需年份的要求。",
+      "最下方文字为“Bartlett Family”，字体颜色为红色，符合最后一行文本需为红色的要求。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3902952365",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "定制要求中 Simba 名字需带爪印，但稿件图中 Simba 旁未添加爪印图标"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3895800876",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式1，与款式图中对应款式一致",
+      "姓名 David、Erin、Charlie、Ruby 全部出现且拼写正确",
+      "年份为 2025，与定制要求一致",
+      "底部文字为 Townsend family，且字体颜色为红色，符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895873976",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图选择为style1，与款式图对应样式一致（无礼盒样式正确）",
+      "定制姓名Robert Jr.、Heidi、Robert III、Selena及年份2026、底部英文Gilmore Family均完整且拼写正确，底部最后一行文字颜色为红色，符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3885566896",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "稿件图底部底座位置仍保留年份“2025”，但设计要求为“不要年份”，需去除年份数字。"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3904828409",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图选择款式1，与款式图中style1（无礼盒）一致",
+      "底部最后一行“Swan Family”文本为红色字体，符合要求",
+      "指示牌上名字 Mom、Dad、Kaitlin、Joe Jr、Jake、Chief（带爪印）、CeeCee（带爪印）以及年份“2025”均完整准确，排列合理，底部“Swan Family”文字存在且内容正确"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3903864293",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896429312",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图中姓名 Dan、Cathy、Audrey、Austin、年份 2025 以及底部“Francis Family”均与定制要求一致，且最后一行文字为红色"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905530827",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897903364",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用带圣诞树与路牌组合的款式，符合style2要求；底部“Babilinska-Wegielek Family”文字为红色；路牌上的名字依次为Ola、Arek、Victor、Molly且Molly后带爪印，底部年份为2025，所有定制文字内容与顺序均与要求一致。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896772278",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图选择了含礼盒的style2款式，底部最后一行“Allen family”为红色字体，指示牌姓名依次为“Mummy, Joshua, Jasper, Raffy(配爪印), Lily(配爪印)”，年份为“2025”，所有定制内容与设计要求完全一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904432811",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图整体为款式2风格（有圣诞树与礼物盒场景），与要求“款式2”相符",
+      "路牌姓名依次为 Paul、Karen、Emma、Katie、Adam、Albie、Obi、Adam、Hannah，与定制名字内容一致",
+      "底部矩形内年份为“2025”，与定制年份要求一致",
+      "最底部文案为“Our Family”，字体为红色，符合“最后一行文本字体颜色是红色”的要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904434165",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: {'error': {'message': 'Timeout while downloading https://partner-esa.vimidiy.com/partner.SopService/ShowImage?id=33379dd9ecf800ad7ae3235644aaf8fc46c845b7.', 'type': 'invalid_request_error', 'param': 'url', 'code': 'invalid_value'}}"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3896701628",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图选择的为style1款式，与需求中的“款式1”一致。",
+      "路牌上依次展示 Mam、Dad、Daniel、Alex、Lauren、Millie 六个名字及年份“2025”，底部无任何额外英文或文字，符合“底下文本不要”的定制要求。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904983337",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "定制名字要求“Buddy”旁有爪印图案，稿件图中未体现该爪印设计"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3884827846",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式2布局（带礼盒圣诞树场景），底部“Annison family”文字为红色；指示牌依次为 Dan、Sophie、Hunter、Bean (baby)、Luna（带爪印图案）、Wednesday（带爪印图案），底座年份为2025，所有定制内容及括号说明均完整正确。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897356842",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: {'error': {'message': 'Timeout while downloading https://s3.cn-north-1.amazonaws.com.cn/s3.diyway.com/design/efb9350ab17d0a9a90153c90ba556ae9.png.', 'type': 'invalid_request_error', 'param': 'url', 'code': 'invalid_value'}}"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3905438955",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用款式2布局，与要求一致",
+      "指示牌上名字为 Raymond、Gillian、Daniel、Ross，与定制内容一致",
+      "底部文字为“Carey family”，字体颜色为红色",
+      "画面中未出现年份文本，符合“不要年份”的要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904345247",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式为style2且画面中带礼盒，与要求一致",
+      "底部“Rowlands family”文字为红色，符合要求",
+      "指示牌上名字Daddy、Mammy、Griff、Sonny、Frankie、Olive及爪印图案完整且拼写正确",
+      "底座处年份为2025，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904357221",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "款式要求为style1（无礼盒），稿件图中左侧圣诞树下方没有礼盒元素，整体风格与产品示意一致，此项通过。",
+      "设计要求最后一行文字颜色为红色，稿件图底部“Case Family”文字已为红色，此项通过。",
+      "定制名字应为：Phil、Rosie、George、Harry、Lily、Jonny、Sophie、Poppy（含爪印图案）。稿件图中名字顺序为：Phil、Rosie、George、Harry、Lily、Jonny、Sophie、Poppy，名字正确且在最后一名“Poppy”后添加了爪印图案，此项通过。",
+      "需要显示年份“2025”，稿件图中年份“2025”已显示且位置正确，此项通过。"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3896366472",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图选择为style1（无礼盒），与款式1要求一致。",
+      "姓名Rick、Catherine、Miguel、Alejandro、Kaley及年份2025均准确呈现，底部“Pabón Family”文字存在且字体颜色为红色，满足定制内容与颜色要求。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3886107806",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API返回空内容",
+      "原始响应: data: {\"choices\":[{\"delta\":{\"content\":\"\"},\"finish_reason\":null,\"index\":0}],\"created\":1766040400,\"id\":null,\"model\":\"gpt-5.1\",\"object\":\"chat.completion.chunk\",\"response\":{\"background\":false,\"created_at\""
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3885423352",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "稿件图中仍然显示年份“2025”，与“不要年份”的定制要求不符。"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3886107806",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图中姓名顺序为 Mummy、Daddy、Ella、Rocco（含爪印），未在指示牌或其他位置添加年份，仅底部显示“Christmas 2025”，且底部最后一行文字颜色为红色，整体符合款式2的文字与内容要求。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904375597",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用款式2布局，场景中包含礼盒元素，符合style2要求",
+      "底部“DeSellems Family”作为最后一行文字且字体颜色为红色，符合要求",
+      "指示牌上名字Randy、Shannon、Amanda、Andrew、Zande、Lucian、Meadow及年份2025均完整正确展示"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905648135",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式选择为style1（无礼盒），与要求一致",
+      "底部“Semidei Family”文字为红色，符合要求",
+      "姓名Roberto、Kate、Victoria、Tristan、LIam及年份2025均准确呈现，顺序正确且无缺失或多余内容"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896823032",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式为style1，画面中无礼盒元素，符合款式1要求",
+      "定制姓名 Kyle、Eloise、Cora、Ayda、Oscar 及爪印图案均正确呈现且排列顺序一致",
+      "年份文本为 2025，位置正确",
+      "底部文案为“Lowry Family”，字体为红色，符合最后一行文本需为红色的要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896832154",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "已选择款式2并包含礼盒元素，名字 Mummy、Daddy、Sam、Gene 排列正确，年份为 2025，底部文字为 Goodwill Family 且为红色字体，均与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905649213",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用的是树+路牌的款式2布局，与款式图右侧一致；底部“Woodstone Avenue”文字为红色；路牌上依次包含名字 Gavin、Heather、Euan、Callum、Casey、Lois、Orla（带爪印）、Mabel（带爪印）；中间位置有年份 2025；底部文字为 Woodstone Avenue，所有定制内容与要求完全一致。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897116964",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用带礼盒布局，为style2，符合“款式2”要求",
+      "定制名字“André, Stephanie, Irini, Talia, Allegra”及年份“2025”全部出现且拼写正确",
+      "底部最后一行文本“Wright family”为红色字体，符合最后一行字体需为红色的要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905717851",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式为style1且与款式图一致，符合选择要求",
+      "指示牌上名字Tommy、Madalyn、George、Jack完整且拼写正确，未出现年份，符合定制内容“不要年份”的要求",
+      "底部文字为“Lenaghan Family”，且为红色字体，符合底部文案和颜色要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905313259",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "设计要求中 Bilbo、Luna、Red 名字后均需带爪印图案，稿件图中 Luna 所在木牌后没有爪印图案，未完全满足定制内容要求。"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3898044868",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904285347",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用style1款式，画面中无礼盒元素，符合款式1要求且底部文案为红色字体。",
+      "稿件图中依次包含名字Mama、Tata、Luka、Lana、Milica，年份为2026，最下方英文为“Ivanovic Family”，与定制内容完全一致。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904689531",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "定制年份要求为2023，但稿件图中显示为2025，不符合设计要求"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3903729675",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图整体款式对应style1（无礼盒），符合款式1要求。",
+      "指示牌上的名字顺序为Ben、Helen、Evie、Ben、Henry、Lucy（含爪印）、Reenie（含爪印），与定制内容一致。",
+      "底座中间有年份“2025”，与定制要求一致。",
+      "最底部英文为“Gaston Family”，字体颜色为红色，符合“最后一行文本字体颜色是红色”的要求。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3903729675",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图选择为style1（无礼盒），与款式要求一致",
+      "底部最后一行“Goodwin Family”文本为红色，符合要求",
+      "路牌上姓名Terry、Michelle、Amber、Alfie、Kayleigh、Poppy及爪印图案完整且拼写正确",
+      "年份“2025”已在底部标注，符合需年份要求",
+      "稿件图整体定制内容与提供的设计要求完全一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905583647",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图选择为style1且画面无礼盒，符合款式要求",
+      "底部“Clarkson family”为红色字体，符合最后一行字体颜色要求",
+      "姓名 Father、Mother、Tilly、Matthew、Bob（带爪印）、Ivan（带爪印）及年份“2025”均完整且拼写正确，符合定制内容要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905042085",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式2，包含姓名Ashley、Lucy、Elliot、Maeve、Albie、Newt及年份2025，底部无文本，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904424445",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式2（带礼盒场景），与要求的style2相符",
+      "指示牌名字内容为 Dad、Mum、Sebastian、Josephine，包含年份2025，底部文字为“Merry Christmas”，内容完整无误",
+      "底部最后一行“Merry Christmas”文本颜色为红色，符合字体颜色要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904202917",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图选择的是带礼盒的款式2，符合设计要求",
+      "底部“Ryan Family”文字为红色，符合最后一行字体颜色要求",
+      "指示牌上的名字“Mummy”“Daddy”“Josh”“Lola-Rose”“Bump”以及年份“2025”均完整且拼写正确，底部文字为“Ryan Family”，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896853874",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式为style2（带礼盒元素），与款式图要求一致",
+      "路牌上的姓名依次为David、Sarah、Ada、Lyall、Harris，拼写与顺序均正确，无多余姓名",
+      "底部文案为“Duffus Family”，内容正确且字体颜色为红色，符合“最后一行文本字体颜色是红色”的要求",
+      "画面中未出现年份信息，符合“不要年份”的要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897055896",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为款式1，无礼盒，符合选择要求；底部“Aitken Family”文字为红色；指示牌姓名顺序为 Kyle、Charlie、Mason、Jasmine、Caspar（含爪印图案），年份为2025，底部英文“Aitken Family”均与定制内容一致。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904476275",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图选择款式2（带礼盒），树下有礼盒；底部“Koehler Family”为红色字体；路牌姓名依次为Tom、Mona、Laura、Anni、Erik、Sam、Cloud并带爪印图案；中间年份为2025，各项定制内容与设计要求完全一致。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898318438",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用带礼盒的style2款式，符合要求",
+      "名字 Malcolm、Knox、Andrew、Rob、Heather 排列完整，年份为 2025，底部文字为“Family Christmas”且字体颜色为红色，全部与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904009213",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为款式2并包含礼盒元素",
+      "底部“Montejano Family”文案存在且字体颜色为红色",
+      "指示牌上名字Dennis、Jackie、Jack、Nate、Chelsea及年份2025均完整且拼写正确"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904241225",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用带礼盒的款式2，与款式图要求一致",
+      "底部文字为“Our Grandchildren”且字体为红色，未显示年份，定制名字 Grace、Amie、Daniel、Emma、Adam、William 全部正确无遗漏"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904241225",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式2（带礼盒），底部 Our Grandchildren 为红色字体，包含姓名 Callum、Charlie、Grace、Daniel、Aaron、Adam，且未添加年份，整体符合设计要求。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906091349",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式为style2，整体布局与款式图一致，底部最后一行“Hanna Family”文字为红色，符合要求",
+      "定制内容包含名字Romany、Merna、Elijah、Jerome，年份2025以及底部文本“Hanna Family”，拼写及顺序均正确"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906091349",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图选择款式2（带礼盒），展示了名字 Kerollos、Melanie、Gabriella，包含年份 2025，底部文字为 “Wissa Family” 且字体颜色为红色，全部符合设计要求。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906091349",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式为style2，元素布局与款式图右侧一致",
+      "名字George、Clara、Lucas、Jacob及年份2025均完整正确呈现",
+      "底部英文“Georgy Family”内容正确且最后一行文字为红色"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896915828",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式1（无礼盒），与要求一致",
+      "指示牌名字为 Jayce、Taesha、Delaney，顺序正确",
+      "底部年份为 2025，位置正确",
+      "最底行文字为 “Warren Family”，字体颜色为红色，符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904514033",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图选择的是款式2，画面中树下有礼盒元素，符合“款式2带礼盒”的要求",
+      "指示牌上名字依次为Rob、Lauren、Keira、Olivia，与定制内容一致，且无多余名字",
+      "底部中间为年份2025，下方文字为“England Family”，最后一行文字为红色字体，符合设计说明"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897192938",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图选择款式1，画面中无礼盒元素，符合款式要求",
+      "稿件图中木牌依次展示名字 Morgan、Michelle、Mason，内容正确完整",
+      "底部雪地牌中包含年份“2025”，与定制年份要求一致",
+      "最底部文本为“Clark Family”，字体颜色为红色，符合最后一行文本颜色要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904527555",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式为style1，与设计要求的款式1一致",
+      "指示牌上的姓名Matthew、Lauren、Paisley、Elyias及年份2025均正确呈现",
+      "底部文字'Salaman Family'存在且字体颜色为红色，符合最后一行字体为红色的要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897055896",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为款式1（无礼盒）布局，符合“款式1”要求",
+      "姓名 Sean、Chantelle、Toby、Danny、Bailey、Archie 均完整出现且拼写正确",
+      "年份“2025”和底部文字“Aitken Family”均有展示，且底部最后一行文字颜色为红色，符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897324024",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "已采用款式2（带礼盒），姓名 Brian/Sheila/Julie/Gary/Amelia/Louie/Lucie/Ellie 及年份 2025 呈现正确，底部无任何文字，整体符合定制要求。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904677691",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式为style1，无礼盒图案，符合要求",
+      "路牌三块依次为Daddy、Mummy、Emerson，符合定制名字要求",
+      "画面中未添加任何年份文字，符合“不要年份”要求",
+      "底部“The Gray Family”一行文字为红色，符合字体颜色要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905298103",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "款式不符：要求选择style2（透明亚克力圆形挂件、配金色挂绳、带盒子），但稿件图使用的是style1样式的底图。"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3905315989",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用与款式2对应的场景与布局，整体风格与款式图/产品效果图一致",
+      "路牌名字依次为Todd、Marta、Nolan、Emma、Angus且Angus旁有爪印，年份为2025，底部英文为Heinrich Family，均与定制内容一致",
+      "底部最后一行“Heinrich Family”文字为红色字体，符合最后一行文本字体颜色为红色的要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904530041",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式为带礼盒的款式2，符合要求",
+      "文字内容包含Scott、Valerie、Caitlin、Aaron、Tilly（带爪印）、年份2025及底部MacDonald Family，最后一行文字颜色为红色，均符合定制要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904521787",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式2模板，姓名 John、Deborah、Stuart、Maisie、Roobee、Tilly、年份 2025 及底部文字 Marshall Family 均完整且拼写正确，且最后一行底部文字为红色字体。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906294455",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: {'error': {'message': 'Timeout while downloading https://s3.cn-north-1.amazonaws.com.cn/s3.diyway.com/design/7def6c50c47c279dc2dea2c9d0363ee7.png.', 'type': 'invalid_request_error', 'param': 'url', 'code': 'invalid_value'}}"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3906294455",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用无礼盒场景，符合选择的款式1要求。",
+      "姓名Scott、Danielle、Ivy、Graham、Kona（含爪印）、年份2025及底部“Czarnik Family”均完整正确，且底部文字为红色，符合定制内容与字体颜色要求。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905794877",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用款式2，场景中有礼盒元素",
+      "底部“Marsh Family”文案为红色字体，符合要求",
+      "姓名 Carol、Julie、Catherine、Victoria、Rachel、James、Jack、Lucy、Charlie 及年份 2025 全部呈现且内容正确"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905087017",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图中树下无礼盒，符合选择的style1款式要求，底部“Dodds Family”文字为红色符合说明。",
+      "定制内容包含Daddy、Mummy、Amélie、Bump、Chase（带爪印图案）、年份2025以及底部文字Dodds Family，内容完整且拼写顺序与要求一致。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905075801",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图整体为无礼盒样式，对应款式1，符合款式选择要求",
+      "路牌三块木牌文字分别为“Kady”“Becky”“Bruno”，且“Bruno”旁有爪印图标，符合定制名字与爪印要求",
+      "雪地上矩形区域标注年份“2025”，符合年份要求",
+      "底部最后一行文字为“Calpin-Latif family”，字体为红色，符合内容与颜色要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897702990",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用的是款式1（无礼盒款），与设计要求一致",
+      "路牌名字为 Dad、Mom、Courtney、Carly，全部正确显示",
+      "年份“2025”已在底部中间位置显示，符合要求",
+      "最底部英文“Gemmett Family”内容正确且字体颜色为红色，满足“最后一行文本字体颜色是红色”的要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905574579",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图选择款式1且无礼盒，符合款式要求",
+      "指示牌名字dad、mum、zeren、zander及年份2025均正确，底部“Strickett family”文字内容正确且为红色，符合定制与颜色要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897461744",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用style2款式，画面含圣诞树与礼物；底部英文“Our family”为红色字体；指示牌依次为姓名 Zak、Maisie、Jess，底座年份为2025，所有定制内容与要求完全一致。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897494362",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用带礼盒的款式布局，满足款式2要求",
+      "指示牌上名字 Jimmy、Mary、John、James、Olivia、Maeve 排列完整且拼写正确",
+      "底座年份文字为 2025，符合定制年份要求",
+      "底部英文为 Murray family，字体颜色为红色，满足最后一行文字颜色与内容要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898408458",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为style2款式，整体元素布局与款式图右侧一致",
+      "指示牌上文字依次为“Baba”“Mama”“Taym”“Tia”“Iyan”，与定制名字完全一致",
+      "底部文字为“Alqassis Family”，内容正确且字体颜色为红色",
+      "画面中未出现任何年份内容，符合“不要年份”的要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897931138",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式为style2，画面中有礼盒元素，符合带礼盒要求",
+      "路牌上定制名字 Eddie、Elinor、Tom、Bethany、James 全部正确呈现",
+      "雪地底座位置显示年份“2025”，内容无误",
+      "最底部文字为“Hamill Family”，且字体颜色为红色，符合最后一行文本为红色的要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897793980",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式为style2且画面元素与款式图一致",
+      "定制名字Jack、Emma、Lucas、Izzy(带爪印)、Angela(带爪印)、Norman(带爪印)全部正确展示",
+      "年份“2025”与底部“Our Family”文字均已添加，且最后一行文本颜色为红色"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905189675",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图选择为style1，无礼盒，符合款式要求",
+      "木牌姓名为Andy、Andrew、Lydia、Hattie，拼写与数量正确",
+      "包含年份2025，位置与示例一致",
+      "底部文字为“Malcolm Family”，且最后一行文本字体颜色为红色，符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905094333",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905389449",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用的为右侧带礼盒的style2款式，底部文字为红色“Christmas 2025”；路牌上按要求依次包含名字 Sarah、Daniella、Bailey、Rhiannah、Taylor、Arlo、River，且已去除底座单独年份区域，仅在底部文字中出现“Christmas 2025”，整体完全符合设计要求。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905231801",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式2（带礼盒），底部最后一行文字为红色；姓名 Nathan、Maya、Aggy（含爪印）、Gary（含爪印）、年份2025以及底部英文“Soft Emo Trash Panda Club”均与定制要求完全一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904546795",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为款式2，底部文字“Smith family”为红色，包含姓名 Paul、Claire、Harrison、Elliot、Ralph（Ralph 带爪印），未出现年份，均符合提取的设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896080154",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式2样式，底部“Dangay Family”为红色字体，并正确包含名字 Julian、Raquel、Bella、Layla、Remy（带爪印）、年份 2025 和底部英文“Dangay Family”，与定制要求完全一致。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898512278",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图中场景符合款式2布局，路牌上三行名字为 Mom、Aurora、Gabriel，底座显示年份 2025，底部英文为 Merry Christmas，且最后一行文字颜色为红色，全部满足定制设计要求。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906487041",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为款式2布局，与款式图一致",
+      "定制名字Josh、Nee、Maisy、Bump、Bassett（含爪印）及年份2025均正确",
+      "底部无额外文字，符合“底下文本不要”的要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898821858",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用style1款式，与设计要求一致",
+      "姓名列表、年份“2025”及底部“Dickie Family”文案均正确呈现且底部文字为红色"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897754934",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用款式1且无礼盒元素，符合款式选择要求",
+      "指示牌上姓名 Mum、Dad、Declan、Molly、Bella（含爪印图案）及年份2025均完整呈现",
+      "底部最后一行文字 Evans Family 字体颜色为红色，符合文本颜色要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897764956",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905162719",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图左上角标有“稿件图”水印，类型正确，可作为审核对象",
+      "设计为style1款式（树下无礼盒装饰），与“款式1”要求一致",
+      "路牌上名字依次为 Bill、Shona、Brian，且无多余英文，符合定制内容要求",
+      "底部包含年份“2025”，位置在名字下方，符合需年份的要求",
+      "最底部文本为“Murray Family”，字体为红色，满足“最后一行文本字体颜色是红色”的要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897230714",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用款式2布局，与款式图要求一致",
+      "路牌名字为 Mummy、Daddy、Kale、Kore，顺序及拼写正确",
+      "底部中间包含年份 2025，显示正常",
+      "最底部文字为 “Boulton Family”，字体颜色为红色，符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898323898",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图选择款式2（带礼盒），与要求一致",
+      "指示牌姓名依次为Jackie、Katie、Arte、Winry，拼写和顺序正确",
+      "底部年份显示为2025，符合定制内容要求",
+      "最底行“Wallace Family”为红色字体，颜色要求正确"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905824219",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用style1款式且无礼盒，底部最后一行“Molnar Family”为红色字体，定制名字Andrew、Julie及年份2025均完整且拼写正确。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905983237",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用款式2且画面带礼盒，底部文字“Shah Family”为红色，名字顺序为Rishul、Arti、Amaya、Reyona并包含年份2025，均与设计要求的定制内容完全一致。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898173856",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "定制英文名字不完整：要求包含 Andy、Sam、Brooke、Wyatt、Bailey、London、Moose，但稿件图中缺少“Moose”且“London”重复出现。",
+      "定制内容需完全匹配设计要求，存在遗漏姓名因此整体不通过。"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3905574097",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: {'error': {'message': 'Timeout while downloading https://partner-esa.vimidiy.com/partner.SopService/ShowImage?id=22ff6345569eec98e03dab4610717e76b018ac77.', 'type': 'invalid_request_error', 'param': 'url', 'code': 'invalid_value'}}"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3898277096",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式为style2（画面中有礼盒），底部“Schramel Family”文字为红色，定制姓名Bryan、Asia、Emmy及年份2025均正确呈现，未发现与需求不符之处。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3903996679",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式为style2且带礼盒，定制名字和年份“2025”及底部英文“Our Family”均正确，最后一行文字颜色为红色，整体符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898894894",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "名字 Sampson 对应的指示牌上没有任何爪印图标，未满足“爪加爪印”的定制要求。"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3905589497",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为style1样式且无礼盒，符合款式1要求；底部“Shepherd Family”为红色字体；指示牌姓名Daddy、Mummy、Rome、Polly、Teddy及年份2025均完整且正确。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905456389",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: {'error': {'message': 'Timeout while downloading https://s3.cn-north-1.amazonaws.com.cn/s3.diyway.com/design/c633e209e6013ccfff10fca93e594fd3.png.', 'type': 'invalid_request_error', 'param': 'url', 'code': 'invalid_value'}}"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3898008574",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图左上角标明为稿件图，类型正确",
+      "指示牌上依次显示名字 Daddy、Mummy、William、Joshua，顺序与定制要求一致",
+      "底座位置包含年份 2025，符合需年份要求",
+      "最下方文字为 “Hucker Family”，内容正确且字体颜色为红色",
+      "未发现与款式2选择存在明显冲突的设计元素"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896795564",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: {'error': {'message': 'Timeout while downloading https://s3.cn-north-1.amazonaws.com.cn/s3.diyway.com/design/a93b4773019f0167192d285fe8a8e54d.png.', 'type': 'invalid_request_error', 'param': 'url', 'code': 'invalid_value'}}"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3897742065",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用style2带礼盒款式，底部“The Diamond Family”为红色字体，姓名Daddy、Mammy、Daniel、Ryan、Patrick顺序正确且完整，年份为2025，与定制要求完全一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894813502",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式为style2（带礼盒）且与款式图一致",
+      "底部文字“Belham Family”为红色字体，符合要求",
+      "指示牌名字 Lisa、Antony、Jack、Lola、Bramble（含爪印）、Miller（含爪印）、Moggy（含爪印）全部正确",
+      "年份“2025”正确显示在底部位置，满足定制内容要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896972224",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897780291",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用style1（无礼盒），与要求“款式1”相符",
+      "底部最后一行“Verhoff family”为红色字体，满足颜色要求",
+      "路牌上名字 Caleb、Brittani、Odin、Chaos、Bear 顺序及拼写与定制内容一致",
+      "底部小牌为“Est. 2023”，包含正确年份信息"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3902329089",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图符合设计要求：选择款式2，底部最后一行“Bear’s Blooms”为红色字体，木牌上依次包含姓名 Tess、Evan、Lillian、Kristen、Taya、Ilaria，雪地底座上有年份 2025，定制内容完整且无多余文字。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896143668",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用的设计元素与款式图中右侧style2一致",
+      "指示牌姓名依次为Daddy、Mommy、Winona、Arden、Valkyrie且拼写正确",
+      "中部年份显示为2025，位置与要求一致",
+      "底部文字为“Holt Family”，内容正确且字体颜色为红色"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906094277",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893001586",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "底部文字为红色“Raithatha Family”，符合款式2要求且与款式无冲突",
+      "指示牌上依次为Karan、Pooja、Jaiden、Rian、Skye且最后一名带爪印图案，画面中无年份显示，完全符合定制内容要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898513002",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式为style2，画面包含圣诞树与礼盒，符合款式2要求",
+      "底部“Ferguson Family”文案为红色字体，符合最后一行字体颜色为红色要求",
+      "路牌姓名依次为Peter、Kelly、Declan、Conor，年份为2025，底部英文为Ferguson Family，与定制内容完全一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906518363",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式为style1且画面无礼盒装饰，与要求一致",
+      "名字Connor、Lisa、Oliver、Chris及爪印、年份2025均正确呈现",
+      "底部文字“Our First Family Christmas”内容正确且字体颜色为红色"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895485032",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式为带礼盒的款式2，画面元素与参考款式一致",
+      "路牌姓名依次为Anna、Kanan、Summer，拼写与顺序正确",
+      "底部年份为2025，已按要求展示",
+      "最下方文字为First Christmas且字体颜色为红色，符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898860376",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为款式2场景，包含礼盒，款式选择正确",
+      "姓名Matthew、Laura、Arthur、Margot、Toby及年份2025与“Mills Family”英文字样均完整准确，底部最后一行文字为红色，符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898860376",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899128484",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用款式2（右侧带礼盒样式）符合要求",
+      "最后一行底部文字“Morgan Family”为红色字体符合要求",
+      "定制内容姓名 Claire、David、George、Bailey（含爪印）及年份“2025”均完整且正确展示"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893281648",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用无礼盒款，符合设计要求的style1款式选择",
+      "底部文字“Mrs. Fran’s Daycare”为红色，符合最后一行字体颜色为红色的要求",
+      "路牌名字Owen、Wade、Tripp、Miley、Ben及年份2025均完整呈现，符合定制内容要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897982978",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用右侧场景布局，符合款式2要求（带礼盒）",
+      "定制名字 Lisa、Craig、Tierney 排列完整，年份为 2025，底部文案为 Our Family，且最后一行文字为红色，全部与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898116653",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893161030",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为款式2，名字 Rebecca/Patrina/Jemma、年份 2025 及底部文字“Pink Pony Club”均正确呈现，且最后一行文字为红色，符合设计要求。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894903480",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901587131",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式为style1（无礼盒），与要求“款式1”一致",
+      "指示牌上名字为Lisa、Andy、Lily、Sarah，无遗漏或多余名字",
+      "底部文字为“McNaughton family”，且未添加任何年份，符合“不要年份”要求",
+      "底部最后一行文字为红色字体，符合“最后一行文本字体颜色是红色”的要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895616738",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与style1对应，整体元素匹配正确",
+      "姓名Claire、Erin、Sophie、holly含爪印及年份2025均正确呈现，底部无多余文本"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901587131",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为style1款式，与要求“款式1”一致",
+      "指示牌名字依次为Kevin、Brandy、Caroline、Grant，完整无误",
+      "底部文字为“Kuntz Family”且字体颜色为红色",
+      "画面中未出现年份文字，符合“不要年份”要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893842517",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为款式2（带礼盒场景），包含名字 Sotia、Sophia、Frosty（带爪印图案）及年份 2025，底部留白无文字，整体符合设计要求。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905967281",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "年份不符：设计要求为2021，稿件图显示为2025"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3893909900",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式选择正确：稿件图使用款式2对应模板",
+      "底部最后一行“Tholcke Family”为红色字体",
+      "定制名字 Dad/Mom/Noah/Kian/Koda（含爪印）全部呈现且拼写正确",
+      "年份“2025”正确显示在底部牌子内"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899992063",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式为style2，树与礼盒等元素布局正确",
+      "底部“Waddell family”文字颜色为红色",
+      "定制姓名 Mum、Dad、Eilidh、Isla、Isla、Monty(带爪印) 及年份2025均完整无误"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905670517",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式2（带礼盒）且最底部文字为红色字体",
+      "姓名Elvin、Yvonne、Ted、Debbie及年份2025和底部英文“The Blanks”均与定制内容完全一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898050606",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图选择style1款式（无礼盒），符合要求",
+      "指示牌姓名依次为Derry、Catrin、Rees、Mali，拼写及顺序正确",
+      "年份文字为2025，位置正确",
+      "底部文案为Hartery Gang，且字体颜色为红色，符合“最后一行文本字体颜色红色”的要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904262605",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "µ¼ŠÕ╝ÅõĖ║style2’╝īńö╗ķØóõĖŁµ£ēńż╝ńøÆ’╝īń¼”ÕÉłŌĆ£µ¼ŠÕ╝Å2’╝łÕĖ”ńż╝ńøÆ’╝ēŌĆØĶ”üµ▒é",
+      "Õ║Ģķā©µ£ĆÕÉÄõĖĆĶĪīŌĆ£Our familyŌĆØµ¢ćÕŁŚõĖ║ń║óĶē▓’╝īń¼”ÕÉłµ¢ćµ£¼ķó£Ķē▓Ķ”üµ▒é",
+      "ĶĘ»ńēīõ╗ÄõĖŖÕł░õĖŗµ¢ćÕŁŚõŠØµ¼ĪõĖ║ DaddyŃĆüMummyŃĆüArloŃĆüOtisŃĆüDollyŃĆüWillow’╝īõĖÄÕ«ÜÕłČÕÉŹÕŁŚÕåģÕ«╣õĖĆĶć┤’╝īõĖö Dolly õĖÄ Willow µŚüµ£ēńł¬ÕŹ░ÕøŠµĪł",
+      "Õ║Ģķā©Õ╣┤õ╗ĮõĖ║ŌĆ£2025ŌĆØ’╝īõĖÄÕ«ÜÕłČÕ╣┤õ╗ĮõĖĆĶć┤",
+      "Õ║Ģķā©µ¢ćµĪłõĖ║ŌĆ£Our familyŌĆØ’╝īõĖÄÕ«ÜÕłČÕ║Ģķā©Ķŗ▒µ¢ćõĖĆĶć┤"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906698075",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905817465",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用带礼盒的场景，符合style2款式要求",
+      "底部英文“The Farlow Family”字体颜色为红色，符合要求",
+      "指示牌上依次展示名字Beren、Erin、Beau、Briggs，以及年份2025，定制内容完整无误"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895681202",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3907459989",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图选择款式2（带礼盒），姓名顺序及带爪印的“Murphy”、年份“2025”及底部红色“Gaulton Family”文字均与定制要求完全一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3907459989",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图选择款式2并带礼盒元素，名字 Lucy、Matthew、Frank、Phoebe 分别呈现在指示牌上，年份 2025 显示在底座位置，底部英文为 Spellman Family 且字体颜色为红色，与提取的所有设计要求完全一致。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905404629",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为style1布局，与款式图中style1（无礼盒）一致",
+      "底部最后一行“Merry Christmas”文字为红色字体",
+      "定制内容全部正确：包含名字Andy、Alannah、Lewis、Lacey Rose、Cooper（带爪印）、Tilly（带爪印）、Tommy（带爪印），年份2025及底部“Merry Christmas”"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898393062",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式2布局，符合款式要求",
+      "包含定制名字Victoria、BA、Brandon、Rayna及年份2025，内容正确无缺失",
+      "底部“Judd Family”一行文字存在且为红色，符合最后一行字体颜色要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906081015",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式2布局，包含礼盒；指示牌姓名为“Daddy、Mummy、Teddy、George”，年份为“2025”，底部英文“The Rose Family”为红色字体，均与定制要求一致。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899726450",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图选择的是style2款式（带礼盒），符合“款式2”要求",
+      "指示牌文字为Daddy、Mummy、Baani (baby)，包含年份2025，底部文字为Chana Family且字体颜色为红色，均与定制内容要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899352484",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用的树与路牌款式与右侧style2模板一致，符合款式2要求",
+      "定制内容包含名字Scott、Lorraine、Damien、Cain、Cruz且Cruz旁有爪印，年份2025也正确呈现",
+      "底部最后一行文字为“Sommerville family”，字体颜色为红色，符合最后一行文本需为红色的要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906531093",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898862284",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图选择为款式1（无礼盒场景），与要求一致",
+      "路牌上姓名Jake、Rachel、Millie、Jesse及底部年份2025均正确呈现",
+      "底部最后一行英文“The Gilbeys”为红色字体，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898727598",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "款式不符：设计要求选择style2（带礼盒），而稿件图采用的是无礼盒的style1样式，圣诞树下没有礼盒。"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3905875253",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式选择为style1且与款式图一致（无礼盒样式）",
+      "底部“Ramirez Family”文本为红色，符合要求",
+      "指示牌上名字依次为Brett、Hannah、Brooks、Neavia、Luna，拼写正确且Neavia与Luna均带爪印图案",
+      "下方矩形内包含年份“2025”，底部文字为“Ramirez Family”，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906523485",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图选择为style1，画面中无礼盒元素，符合款式1要求",
+      "路牌上名字Mummy、Daddy、Iona、Ruby、Rhona、Rhea均完整且顺序正确",
+      "底座年份为2025，底部文案为“How Family”，且最后一行文字颜色为红色，满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3907771479",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用款式2布局，含礼盒元素，符合款式要求",
+      "指示牌上名字依次为Mark、Eilidh、Bethany、Alfie、Buzz且带爪印，年份为2025，与定制内容一致",
+      "底部英文为“1st Christmas in your new home”，字体颜色为红色，符合最后一行文本颜色及内容要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906618365",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图整体对应款式2风格。",
+      "底部文字“Serle Family”为红色，符合最后一行文本为红色要求。",
+      "指示牌上包含名字 Ryan、Emma、Ewan、Alice、Wilf，拼写正确。",
+      "“Wilf”名字旁带有爪印图案，符合定制说明。",
+      "稿件图中包含年份“2025”，位置正确。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899151300",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用带礼盒场景的款式2，画面中圣诞树下有礼盒，与款式选择一致",
+      "底部最后一行文本“Santos family”存在且字体颜色为红色，符合要求",
+      "指示牌上名字 Maria、Carlos、Chris、Megan、Emily、Jaeden、Nox 排列完整且拼写正确，并带有爪印图案",
+      "年份“2025”清晰显示在底部位置，满足定制年份要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906922699",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为style1（无礼盒）款式，与设计要求款式1一致",
+      "设计中包含姓名Tony、Sherry、Vinnie、Harvey，年份2025，且底部英文Our family xxxx为红色字体，符合定制要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906922699",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件画面为款式1，无礼盒元素，符合款式选择要求",
+      "姓名“Jennifer”“Scott”“Franklin”、年份“2025”以及底部“Our family xxx”文字完整正确，且最后一行文字为红色，符合定制与颜色要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906465985",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图选择style1款式，底部文字为红色，姓名顺序及爪印标注、年份2025和底部“The Banks Family”均与定制内容完全一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899146118",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API返回空内容",
+      "原始响应: data: {\"choices\":[{\"delta\":{\"content\":\"\"},\"finish_reason\":null,\"index\":0}],\"created\":1766042464,\"id\":null,\"model\":\"gpt-5.1\",\"object\":\"chat.completion.chunk\",\"response\":{\"background\":false,\"created_at\""
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3904451717",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用的是款式2（带礼盒场景），底部最后一行“Bowles Family”字体为红色，符合要求",
+      "指示牌文字为“Mom”“Dad”“Bobby”“Baby Boy”，带有年份“2025”，底部文字为“Bowles Family”，与定制内容完全一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899636646",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式选择为style1且与款式图左侧无礼盒样式一致",
+      "稿件图包含定制姓名 Daddy、Mummy、Reggie、Isla、Tommy、Tilliarna、Daisy，顺序正确无缺漏",
+      "稿件图年份为2025，与要求一致",
+      "底部文字为“Sales Family”，字体颜色为红色，符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905188949",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式2布局，包含礼盒场景；路牌姓名 Zachary、Mummy、Bob、Dinky（含爪印图案）及年份2025和底部 Our Family 文本均完整正确，且最后一行 Our Family 字体颜色为红色，整体符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898898582",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用无礼盒款式，对应style1，符合要求的款式选择",
+      "底部最后一行“Webb Family”文字为红色字体，符合文本颜色要求",
+      "指示牌上姓名依次为Roger、Liz、Mike、Dave、Lisa、Lewis、Danny、Kristin、Catherine，与定制内容一致",
+      "底部未出现年份数字，符合“去掉年份”的要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3907407375",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为style1（无礼盒），符合款式要求",
+      "姓名依次为Sandra、Clemens、Florian、Elli（带爪印）、Monty（带爪印），均正确出现",
+      "包含年份2025，底部文字为红色“Familie Heumesesr”，符合颜色与内容要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906608847",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为无礼盒款式，对应style1，符合要求",
+      "底部“Guglielmino Family”为红色字体，颜色正确",
+      "指示牌姓名依次为Matteo、Nicole、Massimo、Leonardo，拼写完整正确",
+      "底部年份为2025，与定制内容要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3907476471",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用style2款式并包含礼盒元素，符合款式2要求",
+      "定制名字Ashley、Craig、Harry、Louie、Dougie（含爪印图案）、年份2025及底部文本Johnson Family均完整且拼写正确",
+      "底部最后一行“Johnson Family”字体颜色为红色，符合文本颜色要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900013136",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图对应款式2（带礼盒场景）且底部“Miller Family”文字为红色",
+      "路牌依次为Zoe、Mark、Ava、Harry、Lottie且Lottie旁有爪印图案，英文内容正确无遗漏",
+      "画面中未出现年份文字，符合“不要年份”的要求",
+      "底部英文为“Miller Family”，与定制要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906751653",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为款式1布局（无礼盒），与款式选择要求一致",
+      "路牌名字为Paul、Jenni、Jessie，包含年份2025，底部英文“The hazbeanz Family”为红色字体，与定制内容完全一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899530206",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "款式选择不符：稿件图采用的树与场景对应款式1（玻璃款），而设计要求为款式2（透明亚克力圆形挂件，配金色挂绳，带盒子）。"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3906602647",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为款式2，底部文字为红色“The Raffertys”，姓名依次为Emma、Andrew、Charlie、Ted，且未出现年份，均符合定制要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906751653",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906751653",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "款式要求为style1（带礼盒），稿件图中圣诞树下没有礼盒，款式与设计要求不符"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3906795507",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式2，包含姓名Sam、Darlene、Summer、Natalia Star、带爪印的Diesel，年份2025以及底部红色“Ciresi Family”文字，均与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3907973147",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式选择为style2，与款式图右侧带礼盒款式一致",
+      "指示牌上名字Radek、Dorota、Adam、Antek拼写及顺序正确",
+      "中间底座位置年份显示为“2025”，符合要求",
+      "最下方文本为“Wyczachowscy Family”，字体颜色为红色，符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3908685115",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为款式2（带礼盒），底部“Sawyer Family”文本为红色，名字“Mummy”“Daddy”“Spencer”“Rhino（爪印）”“Bonnie（爪印）”及年份“2025”均完整且拼写正确，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3907897325",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式为style2，符合设计要求。",
+      "底部“Whittingham Family”文字为红色，符合“最后一行文本字体颜色是红色”的要求。",
+      "指示牌上名字依次为 Dad、Mum、Emily、Freya，拼写正确且没有多余姓名。",
+      "画面中未出现年份，符合“不要年份”的要求。",
+      "底部文字内容为“Whittingham Family”，与定制内容一致。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3908663467",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图对应款式2，场景中有礼盒，与款式要求一致",
+      "底部“Hickson Family”文字为红色，与字体颜色要求一致",
+      "指示牌上依次为Daddy、Mummy、Harrison、Leon、Rocky且Rocky配有爪印，底座为年份2024，定制内容完整无误"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3908587621",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用带礼盒场景的款式2，元素布局与款式图一致",
+      "姓名 Cole、Isa、Nova、年份 2025 以及底部文字 Shafer Family 均完整且拼写正确",
+      "底部最后一行文字“Shafer Family”为红色字体，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899597028",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式为带礼盒的style2，符合要求",
+      "文字内容及顺序（John、Rhiannon、Mikey带爪印、Dolly带爪印、年份2025、底部Parkin Family）均正确",
+      "底部最后一行“Parkin Family”字体颜色为红色"
+    ],
+    "status": "一致✅"
+  }
+]

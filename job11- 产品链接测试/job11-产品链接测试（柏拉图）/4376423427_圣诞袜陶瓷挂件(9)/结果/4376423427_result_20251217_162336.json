@@ -1,0 +1,99 @@
+[
+  {
+    "business_order_id": "3895592203",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为圆形单面挂件设计，包含4个成员元素：Mummy大红袜、Daddy大红袜、Tallulah条纹小袜、Mabel(dog)爪子，款式匹配要求",
+      "底部定制文字包含“Family of Four”，年份为2025，姓名拼写与位置对应正确"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898282341",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为圆形单面挂件设计，3个成员对应3只袜子款式正确（JP大红袜、Graham爪子、Millie大红袜）",
+      "定制姓名JP/Graham/Millie正确",
+      "底部文字包含Family of Three，年份为2025，满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898988743",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为圆形单面挂件设计，包含4只袜子且款式对应：Daddy/ Mommy为大红色袜子，Teddy为爪子款，Ezra为小条纹袜子",
+      "定制姓名拼写正确：DADDY、TEDDY、EZRA、MOMMY",
+      "底部包含文字“Family of Four”且年份为2025"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3874256851",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图包含6个成员对应6个挂件（2个大红袜子+2个小条纹袜子+2个爪子款式）且与要求一致",
+      "姓名定制正确：Dan、Danni、Ruby、Ellis、Bleu、Milo",
+      "底部两行文字符合要求：Home is where the heart is at christmas / in our family",
+      "未出现年份，符合No year要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3889407129",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为圆形单面挂件设计，包含4只袜子且款式匹配：Mom/Dad为大红色袜子，Alex/Niko为小条纹袜子",
+      "底部文字符合要求：第一行“MERRY CHRISTMAS”（大写），第二行“Zurek Family”，年份为2025"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3902252681",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为圆形单面挂件设计",
+      "3只袜子对应3个家庭成员：Daddy与Mummy为大红色袜子，Finn为小条纹袜子，款式正确",
+      "定制文字包含“Family of Three”，姓名为Daddy/Mummy/Finn，年份为2025，满足要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904274749",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为圆形单面挂件设计，包含4个成员对应4只袜子",
+      "袜子款式匹配：Mummy大红袜、Milo爪子袜、Millie小条纹袜、Mum大红袜",
+      "定制姓名与底部文字“Family of Four”及年份“2025”符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899391030",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为圆形单面挂件设计，包含5只袜子且款式对应：Daddy大红袜、Indie爪子、Cian小条纹袜、River爪子、Mummy大红袜",
+      "定制英文姓名拼写与位置正确，底部包含“Family of Five”，年份为2025"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3907273767",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为圆形单面设计，包含4只袜子并对应4位成员",
+      "姓名与款式匹配：Daddy/Mummy为大红色袜子，Oliver/Esme为小条纹袜子",
+      "包含底部文字“Family of Four”及年份“2025”"
+    ],
+    "status": "一致✅"
+  }
+]

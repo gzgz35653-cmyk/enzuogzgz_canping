@@ -1,0 +1,791 @@
+[
+  {
+    "business_order_id": "3891839817",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、颜色方案、印花要求满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892663021",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、颜色方案及印花要求均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3887058708",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3886948778",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893087147",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、颜色方案（Color 4）及印花要求均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3886948778",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、颜色方案（Color 2）及印花图案均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3889632900",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、颜色方案（Color 3）及印花要求均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895790409",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、背雕内容、颜色方案及印花要求均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896072445",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字内容为ALICE，符合定制要求",
+      "稿件图中包含印花设计，且印花图案与产品效果图一致",
+      "稿件图颜色方案符合Color 2的配色要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3889954090",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、背后印字内容、颜色方案及印花要求均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897012179",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、颜色方案、印花图案及背后印字内容均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897362751",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、印花及颜色方案均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896072445",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "稿件图中颜色方案与款式图Color 2不一致：根据款式图Color 2的配色规律（第2、5、8位为白色），名字AVERY的第5个字母'Y'应为白色，但稿件图中显示为粉色"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3891077676",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、印花图案以及颜色方案均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897351873",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、印花要求、颜色方案均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3890908376",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "稿件图颜色方案与款式图Color 2不一致，第6位字母应为粉色，第7位字母应为浅粉色"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3897351873",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、颜色方案、印花要求满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893234049",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、背部印字内容、印花图案及颜色方案均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895464159",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、颜色方案、印花及背后印字内容均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3887920238",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、颜色方案（Color 6）及印花要求均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3889180432",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、印花配件及颜色方案（Color 5）均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3890720696",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、印花要求、颜色方案均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897216281",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、印花要求、颜色方案均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891025690",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、颜色方案、背后印字及印花要求均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895097309",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "稿件图颜色方案与设计要求不符，未按照Color 2的粉白交替顺序排列（稿件中A、N、O、R的颜色顺序有误）"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3896294321",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896294321",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898302283",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字内容为KYMBER，符合定制要求",
+      "颜色方案符合Color 2的配色设计",
+      "稿件图中包含印花设计，且印花图案与产品效果图一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897763825",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3884197532",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "稿件格式错误，文字未转曲",
+      "颜色方案与款式图Color 2不一致，字母E颜色应为粉色",
+      "背后印字内容大小写与设计要求不符"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3899329367",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、颜色方案、印花要求满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891415384",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、背后印字内容、印花图案以及颜色方案均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897872357",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、印花及颜色方案满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891781248",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891766462",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898782175",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905592483",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894388540",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3902803919",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、背后印字内容、印花及颜色方案均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896007960",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、印花图案以及颜色方案（Color 2）均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905010431",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、背字内容、印花图案及颜色方案均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897636982",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、颜色方案及印花要求均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897520628",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、印花要求、颜色方案均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3903162259",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "稿件图中第4个字母'V'的颜色为浅橘色/肤色，而款式图Color 3中第4个颜色应为浅蓝色，颜色方案不一致"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3897520628",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、颜色方案、印花要求满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893253784",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "稿件图颜色方案与款式图Color 2不一致，未采用粉白交替的配色方案"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3900913419",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "稿件图颜色方案与设计要求的Color 5不一致"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3900772053",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3903923523",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "稿件图颜色排列与款式图2不符，未遵循粉白交替原则（字母M应为白色，字母I应为粉色）"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3895719026",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3902817155",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3903799969",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895617830",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "稿件图颜色方案与Color 5不一致，字母颜色顺序及颜色选用错误（如第4个字母S应为蓝色，稿件中为黄色）"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3900682611",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、颜色方案、印花及背后印字内容均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901615697",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3903249111",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、印花及颜色方案均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895719026",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、印花要求、颜色方案均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3902673971",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3903799969",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、印花要求、颜色方案均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3903768233",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、背后印字内容、印花图案及颜色方案均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3902817155",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "稿件图中字母颜色排列顺序与Color 2方案不符（Color 2应为粉白交替，稿件中I和L颜色重复）"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3900033953",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "稿件图颜色方案与款式图Color 2不一致，字母颜色未按照粉色和白色交替排列（稿件中出现了连续的粉色E和连续的白色L、Y）"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3900913419",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "稿件图颜色序列与款式图Color 5不一致，存在相邻字母颜色重复（如两个L均为黄色）且未按照色系循环排列"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3903799969",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3902564717",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905477385",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896704906",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905702715",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894361150",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897165380",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "设计要求需要印花，但稿件图中的底板部分（前两行长方形区域）没有显示与产品效果图一致的印花图案"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3898562624",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899587790",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、印花要求、颜色方案（Color 3）均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906446051",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "稿件图中的字母颜色方案与款式图Color 2不一致，应为粉白交替（J粉、U白、L粉、I白、E粉），稿件中I和E的颜色顺序错误"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3906438045",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "稿件图颜色方案与款式图Color 2不符，未按照粉、白交替顺序排列"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3906627319",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、背部印字内容、印花图案及颜色方案（Color 2）均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899733128",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、印花及颜色方案均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896446010",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、背后印字内容、印花图案以及Color 3颜色方案均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906836733",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3907114105",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、印花及颜色方案均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899513074",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "稿件图颜色方案与设计要求的Color 5不一致（颜色顺序及颜色选用与款式图Color 5不符）"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3900314110",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、印花配件及颜色方案（Color 4）均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900483598",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、印花及颜色方案均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900465614",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、颜色方案及印花要求均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3908584639",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897936500",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、颜色方案、印花及背后印字内容均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904005475",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、颜色方案、印花要求及背后印字内容均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898465294",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "稿件图中的颜色方案与设计要求的Color 5不一致，稿件中缺少白色字母，且字母颜色排列顺序错误，存在相邻字母颜色相同的情况"
+    ],
+    "status": "不一致❌"
+  }
+]

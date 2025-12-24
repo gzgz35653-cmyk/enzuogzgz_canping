@@ -1,0 +1,93 @@
+[
+  {
+    "business_order_id": "3895592203",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图中4个挂件分别为2只大红色袜子、1只小条纹袜子和1个爪印，数量及款式与4个家庭成员要求对应正确",
+      "姓名Mummy、Daddy、Tallulah、Mabel与对应款式位置匹配，底部文字“Family of Four”及年份2025均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898282341",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图中三位成员对应的大红袜子和爪印款式正确，姓名拼写无误，底部文字为“Family of Three”，年份为2025，整体符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898988743",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图中4个挂件对应Daddy大红袜、Teddy爪印、Ezra条纹小袜、Mommy大红袜，款式与设计要求一致",
+      "底部文字包含Family of Four且年份为2025，满足定制要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3874256851",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "6个家庭成员数量正确，但存在款式错误",
+      "设计要求中RUBY应为条纹小袜子（small stripped），稿件图中RUBY使用了纯红小袜子款式，与要求不符"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3889407129",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为圆形单面挂件，整体版式符合产品效果图",
+      "4个家庭成员均对应4只袜子，Mom和Dad为大红色袜子，Alex和Niko为小条纹袜子，款式匹配设计要求",
+      "底部文字第一行为“MERRY CHRISTMAS”全大写，第二行为“Zurek Family”，年份为2025，定制文字内容与要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3902252681",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "3个家庭成员对应3只袜子，Daddy和Mummy为大红色袜子，Finn为条纹小袜子，款式正确",
+      "底部文字包含“Family of Three”，且年份为2025，符合设计要求",
+      "稿件图整体为圆形挂件效果，满足定制需求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904274749",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "袜子数量和款式（大红色袜子2个、宠物爪印1个、小条纹袜1个）与设计要求一致",
+      "姓名 Mummy、Milo、Millie、Mum 与设计要求相符",
+      "底部文字包含“Family of Four”且年份为 2025，定制内容正确"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899391030",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "姓名 Cian 拼写错误，稿件图中为 CLAN"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3907273767",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为4个家庭成员对应4只袜子，Daddy/Oliver/Esme/Mummy姓名正确且袜子款式（大红袜与小条纹袜）与设计要求一致",
+      "底部文字包含“Family of Four”且年份为2025，整体排版内容满足定制要求"
+    ],
+    "status": "一致✅"
+  }
+]

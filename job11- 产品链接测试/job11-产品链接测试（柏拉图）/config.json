@@ -1,0 +1,8 @@
+{
+  "API_URL": "https://api.bltcy.ai/v1/chat/completions",
+  "API_KEY": "sk-bFbE6BpDnJyx1SgYskJhppISbwRInnK3IyJKIkQICr7o8Bp5",
+  "MODEL": "gemini-3-flash-preview",
+  "MAX_WORKERS": 2,
+  "REQUEST_TIMEOUT": 180,
+  "MAX_COMPLETION_TOKENS": 4000
+}

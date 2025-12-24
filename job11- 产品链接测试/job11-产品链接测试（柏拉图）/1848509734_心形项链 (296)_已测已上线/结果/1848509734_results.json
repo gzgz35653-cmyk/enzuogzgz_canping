@@ -1,0 +1,2930 @@
+[
+  {
+    "business_order_id": "3894224973",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图爱心数量为2个，符合设计要求中2个爱心的要求",
+      "稿件图英文名字为Lindsay和Marcus，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896684849",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为两个爱心造型，符合2个爱心设计要求",
+      "稿件图中的定制英文名为London和Abbey，拼写正确且数量一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896712753",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为2个爱心，与设计要求中2个爱心一致",
+      "稿件图中英文名称为Wrenly和Wesley，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896722949",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为两个爱心，与设计要求中的2个爱心一致",
+      "稿件图文字为“Blake”和“Romie”，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894094209",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心，数量符合设计要求",
+      "稿件图上的英文名字为Gabi、Jannik、Lea，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3886788936",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心，与设计要求一致",
+      "稿件图上的英文名Benjamin、Oliver、Laurel与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892299347",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心设计，符合3个爱心的款式要求",
+      "稿件图上定制英文名为Heather、Jennifer、Jessica，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3890603164",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为两个爱心设计，符合2个爱心要求",
+      "稿件图中英文名称为Dylan和Dominic，定制内容正确"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896607289",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心设计，符合3个爱心款式要求",
+      "稿件图英文名字为Sofia、Gianna、Milena，排列清晰且拼写正确"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3890933655",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为2个爱心设计，满足2个爱心要求",
+      "稿件图英文名为David和Fiona，符合定制内容要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3888030008",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图中为2个爱心，符合设计要求中的2个爱心款式",
+      "稿件图中文字为“Danny”和“Teddy”，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896851967",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为2个爱心，与设计要求一致",
+      "稿件图姓名为Carter和Camryn，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894041525",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "定制文本内容错误，设计要求为“Maximus”，稿件图中拼写为“Maxtmus”"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3888273102",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心，与设计要求一致",
+      "稿件图中的英文名字Riley、Hannah、Benjamin拼写和排列与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892899009",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: {'error': {'message': 'Timeout while downloading https://partner-esa.vimidiy.com/partner.SopService/ShowImage?id=2f5d7696c9346a05c4cc980ac4381aa9f6bb923e.', 'type': 'invalid_request_error', 'param': 'url', 'code': 'invalid_value'}}"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3888910684",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为两个相连爱心，符合2个爱心的款式设计要求",
+      "稿件图上姓名为Ari和David，与定制内容要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3890393858",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心设计，文字Bianca、Daniela、Mama与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895716939",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为1个爱心，与设计要求一致",
+      "稿件图英文名称为“Maxence”，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895746285",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为2个爱心设计，符合2个爱心的款式要求",
+      "稿件图英文名为Krislyn和Kendan，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895836005",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心，与设计要求一致",
+      "稿件图中的英文名字Leia、Mansoor、Sophia拼写完整且与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895177429",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心，与设计要求一致",
+      "稿件图上的定制英文名Jayden、Emma、Connor与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3889505748",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "爱心数量为1个，符合设计要求",
+      "文本定制错误，设计要求为Jay，稿件图为Joy"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3895696839",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心，数量符合设计要求",
+      "稿件图文字为Stella, Alec, Clark，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3890321274",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心，与设计要求“3个爱心”一致",
+      "稿件图定制英文名为Nathan、Liam、Iris，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896785553",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图中为2个爱心，英文名字为Clara和Mason，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3887722930",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "稿件图中文字为“Chopito Neha”，与设计要求“Chopito-Neha”不符，缺少连字符“-”"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3892606719",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "款式为两个爱心，数量正确",
+      "左侧名字与设计要求“Bridgette”不完全一致，字形更像“Burdgette/Brudgette”，拼写存在偏差",
+      "右侧名字“Isabella”与设计要求一致"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3889984782",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心，与设计要求一致",
+      "稿件图中定制英文名Emmett、Jensen、Sterling与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895920281",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为三个相连爱心设计，符合3个爱心的款式要求",
+      "稿件图中定制英文名为Chiara、Matteo、Alberto，拼写和数量与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894992393",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为两个爱心，与2个爱心设计要求一致",
+      "稿件图英文定制名为Brady和Hailee，与设计要求完全一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895159661",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为两个爱心，符合2个爱心款式要求",
+      "稿件图上英文名字为Dave和Megan，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896162397",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心，与设计要求一致",
+      "定制英文名Tristan, Elijah, Zoey的拼写和分配均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896211627",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为1个爱心，符合设计要求中的款式数量",
+      "稿件图英文定制名为Levi，拼写与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3889716498",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "第二个爱心上的定制姓名不符合要求，设计要求为“Ari”，稿件图为“Art”"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3896378637",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为1个爱心，符合设计要求中的款式数量",
+      "稿件图定制英文名为Callahan，拼写正确且与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895910147",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: {'error': {'message': 'Timeout while downloading https://partner-esa.vimidiy.com/partner.SopService/ShowImage?id=171ff67dc4bbd0da6515d8d5030eb46711497651.', 'type': 'invalid_request_error', 'param': 'url', 'code': 'invalid_value'}}"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3889209188",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心款式，符合3个爱心设计要求",
+      "稿件图定制内容文字为Bo、Mom、Mya，英文名称与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3890037399",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "设计要求为4个名字Rassen/Dhyae/Noaim/Esra，稿件图中第3个名字的拼写与“Noaim”不一致"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3897166567",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图中为3个爱心，数量与设计要求一致",
+      "稿件图中定制英文名为Matt、Abby、Max，拼写与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3884770410",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为4个爱心，与设计要求一致",
+      "稿件图上姓名为Lucie、Louise、Jules、Gabriel，拼写与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893975201",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心，与设计要求一致",
+      "稿件图上的英文名字Tonya、Jonathan、Logan与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892871501",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为4个相连爱心，与设计要求的数量一致",
+      "四个英文名Niko、Quentin、Ella、Enzo的拼写及排列顺序均符合定制要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3888909714",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心，满足款式为3个爱心的设计要求",
+      "稿件图中英文名依次为Gabriel、Lyllee、Kali，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3886978582",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为4个爱心设计，符合设计要求",
+      "稿件图中文本为Samantha, Ashlyn, Kaitlyn, Isabella，英文名称均与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896143861",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为两个相连爱心，符合2个爱心的款式要求",
+      "稿件图中的定制英文名称为Manon和Thomas，拼写与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895155151",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心设计，符合3个爱心的款式要求",
+      "稿件图中的英文名为Tennley、Oliver、Rosalie，拼写与定制内容一致",
+      "链长与颜色在稿件线稿中未体现，不影响本次设计审核通过"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3889596078",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "设计要求为名字 Sasha 和 Calypso，稿件图中右侧名字为 Calypsa，拼写错误"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3889311018",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: {'error': {'message': 'Timeout while downloading https://partner-esa.vimidiy.com/partner.SopService/ShowImage?id=171ff67dc4bbd0da6515d8d5030eb46711497651.', 'type': 'invalid_request_error', 'param': 'url', 'code': 'invalid_value'}}"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3886560288",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: {'error': {'message': 'Timeout while downloading https://partner-esa.vimidiy.com/partner.SopService/ShowImage?id=171ff67dc4bbd0da6515d8d5030eb46711497651.', 'type': 'invalid_request_error', 'param': 'url', 'code': 'invalid_value'}}"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3897071645",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为两个爱心，符合2个爱心款式要求",
+      "稿件图英文定制名字为Madison和Brianna，拼写与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3888863585",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心，符合3个爱心款式要求",
+      "稿件图中的英文名为Ella、Rhea、Kira，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895345183",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心设计，数量与要求一致",
+      "稿件图中英文名字Carter、Harper、Hailey均完整且拼写正确，符合定制内容要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896392747",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API速率限制(已重试3次)"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3892520436",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为4个相连爱心，数量符合设计要求",
+      "稿件图中依次显示英文名Aaron、Alec、Whiskey、Jon，拼写正确且与设计要求一致",
+      "颜色和链长在稿件线稿中未体现，但无与设计要求冲突的内容"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898583423",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "稿件图为3个爱心，数量符合设计要求",
+      "定制名字1拼写错误，稿件为“Maddac”，应为“Maddax”",
+      "定制名字2拼写错误，稿件为“Maveruck”，应为“Maverick”"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3891605836",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心，数量符合设计要求",
+      "稿件图英文名字为Zoe、Connor、Ginny，拼写与顺序均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899543195",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为4个爱心，符合设计要求数量",
+      "稿件图中的英文名Kaitlyn, Kelli, Cora, Lincoln与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899570873",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为两个相连爱心，与设计要求中2个爱心一致",
+      "稿件图上定制英文名称为Brooklyn和Marlie，内容与设计要求一致且拼写正确"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891760756",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为2个爱心造型，符合设计要求中的2个爱心款式",
+      "两个爱心中分别定制文字“Cooper”和“Morgan”，与设计要求定制内容“Cooper Morgan”一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898287443",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为两个爱心造型，数量与设计要求2个爱心一致",
+      "稿件图中定制英文名为Liam和Layla，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897549201",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "设计要求中英文名为 Jaydn, Niko, Malachi，稿件图中为 Jaydn, Niko, Malachi!，多了感叹号"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3892351456",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为两个爱心，与设计要求中的2个爱心一致",
+      "稿件图中的定制英文名称为Dinis和Catarina，拼写与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897549201",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "定制内容错误：设计要求为“J’lene”，稿件图中文字为“Ilene”，拼写不一致且缺少撇号"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3891760756",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心设计，符合3个爱心要求",
+      "稿件图中的英文名字为Cooper、Morgan、Jaxon，拼写与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891760756",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "爱心数量为1个，符合设计要求",
+      "文本定制错误，设计要求为Jaxon，稿件图为Jascon"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3892229852",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心，且定制英文名Michael、Ciara、Bowen与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892205980",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图中为2个相连爱心，符合“2个爱心”的设计要求",
+      "稿件图中定制英文名称为“Jackson”和“Emerson”，与设计要求内容一致且拼写正确"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897445039",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图爱心数量为3个，符合设计要求",
+      "稿件图定制英文名称为“Brooks, Lily, Mike”，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891845174",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为三个爱心设计，符合3个爱心要求",
+      "稿件图上的英文名为Tiago、Nina、Tom，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898180593",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为2个爱心设计，符合2个爱心款式要求",
+      "稿件图中的英文名字为Julian和Vivienne，拼写与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897474833",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为2个爱心，与设计要求一致",
+      "稿件图英文名称Blaze和Haven与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897316577",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心款式，数量符合设计要求",
+      "稿件图英文名称为Cristal、Kana、Yayo，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892819664",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "设计要求为3个爱心，稿件图中仅有2个爱心",
+      "设计要求姓名为Aubrey、Jream、Braden Jr，稿件图中仅显示Aubrey、Jream、Bradesly，且第三个名字拼写不符且缺少“Jr”"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3892515130",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为2个相连爱心，数量为2个，符合设计要求",
+      "稿件图中定制英文名为Aria和Paisley，拼写正确且完整，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897127731",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为2个相连爱心造型，符合2个爱心款式要求",
+      "稿件图中文字为“Dakoda”“Dominique”，与设计要求定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898648571",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为两个相连爱心，符合2个爱心款式要求",
+      "左侧爱心文字为Aubree，右侧爱心文字为Aulden，英文名称与定制内容一致",
+      "稿件图为黑色线稿，未体现银色与40cm链长，不构成与设计要求的冲突"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892039100",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API速率限制(已重试3次)"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3891195096",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图中有3个爱心，符合设计要求中的3个爱心",
+      "稿件图定制英文名为Elea、Maelle、Arta，拼写和数量均与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891594884",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心款式，且定制英文名Lena、Leo、Kevin与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3890905220",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为2个爱心设计，数量符合“2个爱心”的要求",
+      "稿件图中英文名字为Desiree、Ilaria，与定制内容要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898884969",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心，与设计要求一致",
+      "定制英文名Lane, Libby, Lukas拼写正确且位置对应"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891622000",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为2个爱心，定制名字Kevin和Max，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3890911208",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: {'error': {'message': 'Timeout while downloading https://s3.cn-north-1.amazonaws.com.cn/s3.diyway.com/order/2025-12-05/88a64c3df478f5dd6404b593f1e6610f.png.', 'type': 'invalid_request_error', 'param': 'url', 'code': 'invalid_value'}}"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3891861282",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为两个爱心设计，符合2个爱心的款式要求",
+      "稿件图上的英文名为Lisa和Elizabeth，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3890813004",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: {'error': {'message': 'Timeout while downloading https://s3.cn-north-1.amazonaws.com.cn/s3.diyway.com/order/2025-12-05/0159dfd37992e11920726c9c55456f04.png.', 'type': 'invalid_request_error', 'param': 'url', 'code': 'invalid_value'}}"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3891153200",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: {'error': {'message': 'Timeout while downloading https://s3.cn-north-1.amazonaws.com.cn/s3.diyway.com/order/2025-12-05/7b23c0fff9644ed356c7db66de815054.png.', 'type': 'invalid_request_error', 'param': 'url', 'code': 'invalid_value'}}"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3897349453",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心，符合设计要求中的款式数量",
+      "稿件图英文名称为Jude、Noah、Eden，定制内容完整且拼写正确"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897349453",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: {'error': {'message': 'Timeout while downloading https://s3.cn-north-1.amazonaws.com.cn/s3.diyway.com/order/2025-12-05/88371a715c9cf6f65bf3b49425aef098.png.', 'type': 'invalid_request_error', 'param': 'url', 'code': 'invalid_value'}}"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3887301404",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心，符合3个爱心款式要求",
+      "稿件图文字为Lucas、Ambre、Émy，均与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3888431464",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心设计，符合3个爱心要求",
+      "稿件图姓名为“Émilie、Clara、Julia”，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896592113",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为4个爱心，与设计要求一致",
+      "稿件图中的英文名字Kambree、Maverick、Gunner、Wrigley与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3888874466",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心款式，符合设计要求中的3个爱心设计",
+      "定制英文名Mike、Rachele、Parker均出现且拼写正确，Mike和Rachele位于同一侧，Parker在相对另一侧，符合客户特别说明"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896219147",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "设计要求中的名字为“Maëlann”，稿件图中为“Maelann”，少了变音符号ë",
+      "其他设计要素（3个爱心及名字顺序）符合要求"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3899146663",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为2个爱心，与设计要求中“2个爱心”一致",
+      "稿件图上定制英文名为“Emilee”和“Leni”，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898798663",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个相连爱心，数量与设计要求一致",
+      "稿件图中的定制名字为William、Emma、Charlotte，拼写与顺序均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891648950",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心设计，依次标注Jaden、Ben、Alexis，均与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892184694",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心设计，符合设计要求中的3个爱心",
+      "稿件图上的英文名字为Annie、Bennie、Arlo，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898160523",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为2个爱心，与设计要求一致",
+      "稿件图上定制名字为Morganne和Evie，顺序与拼写均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898404823",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心，英文名DeLana、Anna、Bray书写完整且对应一个爱心，符合设计要求中的款式与定制内容"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898055615",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为三连爱心设计，符合3个爱心要求",
+      "稿件图英文名称为Birdie、Holden、Tanner，拼写与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898997317",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心，与设计要求一致",
+      "稿件图英文名为Liam、Devon、Levi，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898782321",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "设计要求定制名称为 Kaia 和 Danny，稿件图中左侧心形上的名字与 Kaia 的拼写不一致"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3892631798",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图中为3个爱心，符合3个爱心的设计要求",
+      "稿件图中的英文名字为Harvey、Adeline、Margo，拼写及数量均与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3888018330",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "设计要求名字为“P.Antoine、Cassandra、Romy”，稿件图左侧名字缺少“P.”中的点号，与“P.Antoine”不完全一致"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3898708815",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图中为2个爱心，符合设计要求的款式数量",
+      "稿件图中文字为Jenny和Liam，英文名称与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898708815",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为单个爱心造型，符合“1个爱心”的款式要求",
+      "稿件图中定制英文名为“Axel”，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3884740884",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心，符合设计要求中的3个爱心款式",
+      "稿件图英文姓名Théo、Nina、Romy与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897871021",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图爱心数量为1个，符合设计要求",
+      "稿件图中定制英文名称为Indy，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896778783",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为双爱心设计，符合2个爱心要求",
+      "左侧文字为“Annabelle”，右侧文字为“Émilie”，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3886856095",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心，与设计要求一致",
+      "稿件图中的英文名Claudi、Enzo、Sully与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898055615",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为2个爱心，文字为“Birdie”和“Tanner”，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3889062158",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心结构，符合3个爱心款式要求",
+      "稿件图文字为“Familia Est Sempiternum”，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3885449562",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "设计要求为1个爱心，稿件图中有2个爱心"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3896278177",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心，与设计要求一致",
+      "稿件图上的英文名称为Maritza、Airan、Anahi，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897896755",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为1个爱心，符合1个爱心款式设计要求",
+      "稿件图定制文字为“Olivia”，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891864778",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心设计，与设计要求一致",
+      "稿件图中的英文名Hayden、Emery、Raelynn拼写及对应位置均符合定制要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892008762",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为单个爱心造型，符合1个爱心的款式要求",
+      "稿件图上英文名字为“Anniston”，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893377319",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图中为3个爱心，与设计要求一致",
+      "稿件图中的定制英文名 Alban、Emilie、Clément 与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897230105",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心，符合设计要求中的3个爱心款式",
+      "稿件图中的英文名称Jaycie、Julia、Jessica与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892502944",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图中为3个爱心，与设计要求一致",
+      "稿件图中的定制英文名Grace、Isaac、Hattie与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898800553",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心设计，数量符合“3个爱心”的要求",
+      "稿件图中定制英文名称为Berlin、Hector、Roman，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901266291",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为两个爱心，符合2个爱心款式要求",
+      "稿件图上的英文名为Ella和Talin，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892414860",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心，符合3个爱心的款式设计要求",
+      "稿件图上定制英文名称为Alice、Anabelle、Amber，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900966383",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心，符合设计要求中3个爱心的款式",
+      "稿件图英文名依次为Tripp、Jase、Indy，拼写与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893803058",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心设计，满足款式要求",
+      "稿件图文字为Dharma、Richie、Monte，定制内容正确"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901076895",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心结构，定制英文名Alba、Nike、Charlie拼写及对应位置均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900807787",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为三个爱心，数量与设计要求一致",
+      "稿件图定制英文名为Amy、Adam、Alex，内容与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892305838",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图中包含4个爱心，满足款式设计要求",
+      "稿件图上英文名称依次为Phoebe、Molly、Tinker、Betty，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3890940736",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为1个爱心款式，符合1个爱心设计要求",
+      "稿件图英文名字为Greyson，拼写与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3886635822",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心，符合设计要求",
+      "稿件图英文名称为Cendy、Jefferson、Camille，顺序与内容均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894575003",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心，符合设计要求",
+      "稿件图英文姓名为Joseph、Benjamin、Claire，定制内容正确"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892894922",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心设计，符合3个爱心款式要求",
+      "稿件图文字为Antonio、Colette、Celine，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893541148",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为三连心设计，与3个爱心款式要求一致",
+      "稿件图中名字依次为Leo、Mary、Pepper，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3890554008",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为2个爱心，与设计要求2个爱心一致",
+      "左侧文字为“Tobias”，右侧文字为“Elliott”，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894141340",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为2个相连爱心，符合“2个爱心”的款式要求",
+      "稿件图上文字为“Heather”和“adam”，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901220219",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心，满足3个爱心设计要求",
+      "稿件图中的英文名分别为Janelle、RaeLynn、Zadaya，拼写与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893539094",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心的设计，符合3个爱心的款式要求",
+      "稿件图中文字为Diana、Jesica、Gina，与定制内容要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894699291",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心，符合3个爱心款式要求",
+      "稿件图上的定制英文名称为Jo、Anaé、Ayden，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901236851",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: {'error': {'message': 'Timeout while downloading https://s3.cn-north-1.amazonaws.com.cn/s3.diyway.com/order/2025-12-06/50a928b89409d6185276caef5f4180fb.png.', 'type': 'invalid_request_error', 'param': 'url', 'code': 'invalid_value'}}"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3894001004",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图中为3个爱心，符合设计要求中的3个爱心",
+      "稿件图中的定制英文名Blase、Caroline、Michael与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894007208",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: {'error': {'message': 'Timeout while downloading https://s3.cn-north-1.amazonaws.com.cn/s3.diyway.com/order/2025-12-06/7a2fdcb564ca2db02e3dabba5537372f.png.', 'type': 'invalid_request_error', 'param': 'url', 'code': 'invalid_value'}}"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3900556527",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为三连心设计，符合3个爱心要求",
+      "稿件图中的英文名字Johnathan、Everly、Anthony与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901253755",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心设计，满足3个爱心要求",
+      "稿件图上姓名为Lilah、Isabella、Ethan，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900402011",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为两个相连爱心，符合2个爱心的款式要求",
+      "稿件图上的英文名字为“Makenna”“Rae”，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893715396",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为四个相连爱心，与设计要求4个爱心一致",
+      "稿件图中英文姓名为Dulce、Itzel、Jasmin、Karina，拼写与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900634647",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "设计要求为2个爱心，稿件图中为2个爱心，位置布局正确",
+      "定制内容为Abbie和Violet，稿件图中文字内容及拼写均与要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893266082",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为2个爱心设计，符合2个爱心要求",
+      "稿件中英文名字为“Adalynn”和“hazalynn”，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893246560",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: {'error': {'message': 'Timeout while downloading https://s3.cn-north-1.amazonaws.com.cn/s3.diyway.com/order/2025-12-06/488c499a511888c6ba18a99188b27add.png.', 'type': 'invalid_request_error', 'param': 'url', 'code': 'invalid_value'}}"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3900939821",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为2个爱心，与设计要求一致",
+      "稿件图英文名字为Blakely和Trevor，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893758792",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图3个爱心与设计要求一致",
+      "稿件图英文名字Ryan、Linda、Ryan Jr与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893348478",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心，与设计要求一致",
+      "稿件图中文字为Tate、Miley、Truitt，拼写与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900630313",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心，与设计要求一致",
+      "稿件图中文本定制为Kinzy、Rae、Keni，拼写及顺序与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900068055",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图爱心数量为1个且定制名字为Eva，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894018672",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图中为3个爱心，满足款式设计要求",
+      "稿件图中文字为Kara、Devin、Ernie，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900377105",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心，数量与设计要求一致",
+      "稿件图定制英文名称为Mackenzie、Justine、Madison，拼写与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900377105",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为1个爱心，满足款式设计要求",
+      "稿件图定制英文名为Maddy，拼写与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900645589",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "心形数量为2个，符合设计要求",
+      "稿件图英文名字为Beth和Haley，拼写与顺序均符合定制内容"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893563542",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为4个相连爱心，数量符合设计要求",
+      "稿件图中英文名字为Scarlett, Adeline, Savannah, Mabel，拼写及顺序均与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900978429",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心款式，文字为Katerhyna、Antonios、Zoe，与设计要求的爱心数量和定制英文名称一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901063291",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为两个爱心，与设计要求2个爱心一致",
+      "稿件图文字为Jake和Kenzie，英文姓名与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894114954",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为2个爱心设计，符合设计要求中的2个爱心款式",
+      "稿件图中的英文名称为Megan和Andrew，与定制内容要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893827692",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为4个爱心，与设计要求一致",
+      "稿件图英文名字Genesis、Samuel、Jayden、Luis与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892788730",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "设计要求定制英文名为“Jazzy”，稿件图中文字不可识别，未体现该名字"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3900485771",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: {'error': {'message': 'Timeout while downloading https://s3.cn-north-1.amazonaws.com.cn/s3.diyway.com/order/2025-12-06/56a43be2fe3e55071816abc4a3812fa1.png.', 'type': 'invalid_request_error', 'param': 'url', 'code': 'invalid_value'}}"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3892788730",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为1个爱心款式，符合设计中1个爱心要求",
+      "稿件图上定制英文名为“Mila”，拼写正确且位置合理，符合定制内容要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893071454",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为2个爱心，符合设计要求中的2个爱心款式",
+      "稿件图上文字为Esme和Sebas，拼写与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894513018",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: {'error': {'message': 'Timeout while downloading https://s3.cn-north-1.amazonaws.com.cn/s3.diyway.com/order/2025-12-06/01a0d1d0c2063e00ec254e0400fdeb08.png.', 'type': 'invalid_request_error', 'param': 'url', 'code': 'invalid_value'}}"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3901928915",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为两个相连爱心，数量符合2个爱心的设计要求",
+      "稿件图中文字为“Lionel”和“Celeste”，与定制内容完全一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901344329",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "稿件图为1个爱心，数量与设计要求一致",
+      "定制英文名应为Maxine，稿件图中文字拼写不符"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3901711471",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心设计，符合3个爱心要求",
+      "稿件图中的定制名字依次为Sarah、Abigail、Rebekah，拼写与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894343250",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为两个爱心，与设计要求中的2个爱心一致",
+      "稿件图中文字定制为Chris和Gabby，拼写与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901464307",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为2个爱心，与设计要求一致",
+      "定制英文名称“Bubba”和“Ashe”与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894429026",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图爱心数量为2个，满足设计要求中的2个爱心",
+      "稿件图定制英文名为Madison和Max，拼写与人数均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894036424",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为1个爱心，符合1个爱心的款式要求",
+      "稿件图定制英文名为Tesla，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900782107",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为两个相连爱心，与2个爱心款式要求一致",
+      "稿件图中英文名称为Krissy和Ryan，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894568874",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为4个爱心，符合4个爱心款式要求",
+      "稿件图定制英文名为Lauren、Alex、Maggie、Jace，拼写与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893566324",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图爱心数量为2个，符合设计要求中的2个爱心",
+      "稿件图定制英文名称为Adah和Ruth，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894571148",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为2个爱心，与设计要求一致",
+      "稿件图定制英文名为Grady和Leni，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893459076",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为2个相连爱心，符合“2个爱心”设计要求",
+      "稿件图左侧文字为“Stella”，右侧文字为“Callum”，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900244975",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: {'error': {'message': 'Error while downloading https://s3.cn-north-1.amazonaws.com.cn/s3.diyway.com/order/2025-12-06/098d5eb6d64d1aab15985a2af917c98d.png.', 'type': 'invalid_request_error', 'param': 'url', 'code': 'invalid_value'}}"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3901688905",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心，数量符合设计要求",
+      "稿件图中的英文名Chelsea、Harold、Emma与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900636295",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图有3个爱心，满足3个爱心款式要求",
+      "稿件图英文名字为Ryker、Zachary、Selah，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901760649",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为单个爱心，与设计要求的1个爱心一致",
+      "稿件图上的英文名为“Brayden”，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894365870",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为2个爱心，与设计要求中的2个爱心一致",
+      "稿件图中的英文名字为Kaitlin和Jonathan，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893537294",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "设计要求的名字为Leo、Liz、Pepper，稿件图中中间名字的拼写与“Liz”不一致"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3900560817",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为两个爱心，符合2个爱心款式设计要求",
+      "稿件图英文名称为Delaney和Dylan，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897213853",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图包含4个爱心结构，符合款式设计要求",
+      "稿件图上的英文名字Tommy、June、Ella、Theo与设计要求一致，拼写正确"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894457012",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心，符合设计要求的款式数量",
+      "稿件图中英文名字为Mollie、Chloe、Sadie，与定制内容完全一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894312352",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为2个爱心，与设计要求一致",
+      "稿件图上的名字为Ellie和Jaxson，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901760649",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图中有3个爱心，与设计要求一致",
+      "定制英文名Kristin、Lindsey、Cara与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891759368",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心设计，数量符合设计要求",
+      "稿件图中的英文名为Myles、Colson、Avery，拼写与顺序均与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901480709",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: {'error': {'message': 'Error while downloading https://s3.cn-north-1.amazonaws.com.cn/s3.diyway.com/order/2025-12-06/3c501856c94b2ca734f2f1c201198c3c.png.', 'type': 'invalid_request_error', 'param': 'url', 'code': 'invalid_value'}}"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3898128983",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为2个爱心，与设计要求的2个爱心一致",
+      "稿件图英文名字为Teddy和Sunny，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897135973",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心，与设计要求一致",
+      "稿件图中的定制英文名称为Makayla、Avery、Natalie，拼写与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3888311584",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心设计，符合3个爱心款式要求",
+      "稿件图定制英文名为Kayla、Emma、Ashley，拼写与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3890886352",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: {'error': {'message': 'Timeout while downloading https://s3.cn-north-1.amazonaws.com.cn/s3.diyway.com/order/2025-12-07/ec3ffed6c20dca1b2696438e80fbbb06.png.', 'type': 'invalid_request_error', 'param': 'url', 'code': 'invalid_value'}}"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3898654729",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: {'error': {'message': 'Timeout while downloading https://s3.cn-north-1.amazonaws.com.cn/s3.diyway.com/order/2025-12-07/d4f5489271440c54253e27fac3baa779.png.', 'type': 'invalid_request_error', 'param': 'url', 'code': 'invalid_value'}}"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3891889567-1",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为4个爱心款式，符合设计要求中的“4个爱心”",
+      "稿件图上英文名字为Alec、Ethan、Payton、Morgan，顺序与拼写均符合定制内容要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898219773",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图爱心数量为1个，符合设计要求",
+      "稿件图英文名称为Aria，符合定制内容要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905892495",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图爱心数量为3个，符合设计要求中的3个爱心",
+      "稿件图中的英文名为Gary、Donny、Kim，拼写及数量均与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898567921",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "稿件为3个爱心符合要求，但定制名字不符：设计要求为Zeke、Rosi、Flor，稿件中第二个名字为Best，未按要求使用Rosi"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3901480709",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图中为两个爱心，符合2个爱心款式要求",
+      "稿件图上英文名字为Silas和Eleanor，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898310056",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心，与设计要求一致",
+      "稿件图定制英文名Angelina、Casey、Nolan与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905905031",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心，与设计要求一致",
+      "稿件图英文名字为Morgan、Ryan、Mia，均与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904870419",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心，与设计要求一致",
+      "稿件图中的英文名称为Olivia、Chloe、Claire，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904703767",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "款式要求为2个爱心，稿件图爱心数量正确",
+      "定制英文名要求为“Lenyx, Noelia”，稿件图中英文名拼写与设计要求不一致"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3902385009",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "稿件图为3个爱心，数量与设计要求一致",
+      "稿件图中第二、第三个爱心的名字与设计要求“Kailey”“Keira”不一致，存在拼写错误"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3897230663",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图爱心数量为2个，符合设计要求",
+      "定制英文名称为Lily和Colby，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904011169",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心，定制英文名sarah、kilah、abby与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897717486",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为2个爱心，符合设计要求中的款式数量",
+      "稿件图中姓名Jacques与Annie均出现且拼写正确，符合定制内容要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3903000643",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心设计，且定制名字\"Asia\"、\"Iris\"、\"Davide\"与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901708343",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为4个爱心，与设计要求一致",
+      "稿件图英文名字David、Tucker、Sienna、Pua均与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3903240357",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图中为3个爱心，与设计要求一致",
+      "稿件图中文本为“Karely, Emily, Wendy”，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3903240357",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "稿件图中有3个爱心，数量符合设计要求",
+      "定制内容中第二个名字设计要求为Alex，但稿件图上为Ales，拼写错误"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3895981134",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为4个爱心，符合4个爱心设计要求",
+      "稿件图英文名字为“Tanner, Peyton, Brandon, Macayle”，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895306722",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为2个爱心，符合设计要求",
+      "稿件图定制英文名为Gracelynn和Aspyn，拼写及对应位置正确"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897247286",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为2个爱心结构，符合款式中2个爱心的要求",
+      "稿件图中定制英文名为wells和sawyer，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895121094",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为2个爱心，符合设计要求中的2个爱心款式",
+      "稿件图中英文名为Gino和Amelia，拼写与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901597763",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为2个爱心，文字内容为“Étienne”“Simon”，与设计要求中的爱心数量和定制英文名称一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895169326",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "设计要求为4个爱心，稿件图中爱心数量正确",
+      "定制名字应为John, Felicity, Eloise, Sophie，稿件图中第二个名字拼写错误，与Felicity不一致"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3898050686",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心，与设计要求一致",
+      "稿件图中的英文名Bean、Cash、Levi与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895158462",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为三个爱心，与设计要求的3个爱心一致",
+      "稿件图中的英文名为Colin、Miranda、Cooper，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895418488",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图中为3个相连爱心，满足“3个爱心”的设计要求",
+      "稿件图中英文名为Jake、Josie、Jada，与定制内容完全一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897822570",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心，与设计要求一致",
+      "稿件图中文字为Nadia、Amiyah、Elliana，拼写与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895915346",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心款式，与设计要求一致",
+      "稿件图英文名称为Madison、Mom、Lauryn，内容及拼写均符合定制要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897588672",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图包含3个爱心，数量符合设计要求",
+      "稿件图中文字为Sally、Caroline、Mary，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3902324729",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为两个相连爱心，符合2个爱心的款式要求",
+      "稿件图中文字为“Leo”和“Austin”，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895516592",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心，符合款式设计要求",
+      "稿件图英文名称为Callahan、Jettson、August，拼写与顺序均满足定制内容要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905604019",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个相连爱心，数量符合设计要求",
+      "稿件图文字定制为James、Ally、Emily，内容与拼写均与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895487428",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API速率限制(已重试3次)"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3896133492",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心，与设计要求一致",
+      "稿件图英文姓名为Dani、Nick、Melissa，均与定制内容相符"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906210957",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心设计，符合3个爱心要求",
+      "稿件图定制英文名为Jaden、Kate、Kalli，拼写与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3902812447",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图包含两个爱心，与设计要求2个爱心一致",
+      "稿件图上的英文名为\"Nell\"和\"Jack\"，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905604019",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图爱心数量为2个，符合设计要求",
+      "稿件图英文名称为Jack和George，拼写与顺序均正确"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895158462",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心，符合3个爱心款式要求",
+      "稿件图中的英文名为Brooke、Nathan、Luke，顺序与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906085751",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图中有2个爱心，与设计要求一致",
+      "稿件图定制英文名为Jacob和Ensley，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899058392",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为2个爱心设计，符合2个爱心的款式要求",
+      "稿件图中的英文名为Adeline和Everly，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898388230",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图中有2个爱心，符合设计要求中的2个爱心",
+      "稿件图英文名称为Gavin和Grace，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894884550",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心设计，定制英文名Navid、Tania、Nakisa均正确，满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898918666",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: {'error': {'message': 'Timeout while downloading https://partner-esa.vimidiy.com/partner.SopService/ShowImage?id=523920e24202e4eae11464332340648453c0bb97.', 'type': 'invalid_request_error', 'param': 'url', 'code': 'invalid_value'}}"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3903245575",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图中为3个爱心的款式设计，符合“3个爱心”的要求",
+      "稿件图姓名为“Tiffany”“Cameron”“Roman”，与定制内容完全一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3903297943",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为4个爱心，与设计要求4个爱心一致",
+      "稿件图中的定制英文名为Jhoswell, Ashley, Jason, Esther，拼写清晰完整，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3908128337",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心款式，符合设计要求",
+      "三个爱心上的英文名分别为Walker、Wren、Watson，拼写和数量均与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896122938",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为4个爱心，符合设计要求中的款式数量",
+      "稿件图上的英文名字为Jason、Lauren、Isabella、Ava，与定制内容完全一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896877132",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心设计，满足款式要求",
+      "稿件图英文名字为Robert、Elizabeth、John，拼写与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906377449",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API速率限制(已重试3次)"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3894535554",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图中为3个爱心，与设计要求一致",
+      "稿件图中的英文名字为Avery、Christopher、Kinsley，拼写与定制内容相符"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898496024",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个相连爱心，符合3个爱心款式设计要求",
+      "稿件图中定制内容Jonathan、Jeremiah、James与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899512618",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为2个爱心设计，文字为Camden和Jackson，均与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906964769",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为单个爱心款式，符合1个爱心设计要求",
+      "稿件图上定制英文名为“Coleson”，拼写正确且展示清晰"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899948566",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为2个相连爱心，符合“2个爱心”的设计要求",
+      "稿件图中定制英文名为“John”和“Kathryn”，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904132151",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心设计，与设计要求一致",
+      "稿件图定制英文名为Sarah、Hannah、Lucas，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900129010",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为1个爱心，与设计要求一致",
+      "稿件图英文名字为Thomas，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3907388703",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心款式，符合设计要求中的3个爱心",
+      "稿件图上的英文名为Darren、David、Devin，与定制内容要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3907443277",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为三个爱心连在一起的设计，符合3个爱心的款式要求",
+      "稿件图中的英文名字为Brianna、Caleb、Aislee，姓名内容与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904037761",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为4个爱心，与设计要求一致",
+      "稿件图中姓名Dave、Mindi、Ashley、Courtney拼写完整正确，顺序与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899753444",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为1个爱心，符合设计要求中的1个爱心款式",
+      "稿件图上的英文名为“Brody”，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899444706",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "设计要求为3个爱心，定制内容为Kyle, Haile, Finn",
+      "稿件图中文字为Kyle, Haile, Ann，第三个名字与设计要求不符"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3897374814",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图展示3个爱心，符合款式设计要求",
+      "稿件图定制名字为Naomie、Léo、Noah，拼写正确且与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899455837",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图中为3个爱心，与设计要求一致",
+      "稿件图中定制英文名称为Eugene、Peyton、Carson，拼写及数量均与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3903887777",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心，符合设计要求的3个爱心款式",
+      "稿件图中文字为Tyler、Lorelai、Zachary，英文名与定制内容一致且顺序相同"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899326978",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为4个爱心设计，数量与设计要求一致",
+      "稿件图中文字为“Sydni, Taylor, Ross, Zoe”，拼写完整且与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906842843",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为2个相连爱心，符合2个爱心款式要求",
+      "稿件图左侧为“Ransom”、右侧为“Emuniah”，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3907685655",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为2个爱心造型",
+      "稿件图中的英文名为Annette和Christian，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906842843",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心，与设计要求一致",
+      "稿件中文字依次为Vincent、Zion、Emerie，拼写与顺序均符合定制内容"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898970836",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为2个爱心，满足款式要求",
+      "文字定制内容为Lea和Nick，拼写与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3903914237",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个相连爱心，符合3个爱心款式要求",
+      "稿件图中英文名Lauren、Alaina、Joshua与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3903641281",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心，符合款式设计要求",
+      "稿件图英文姓名为August、Lilly、Arlo，拼写及顺序均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900003928",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个相连爱心，满足3个爱心款式要求",
+      "稿件图中的英文名依次为Malani、Art、Ryan，与定制内容一致",
+      "银色和45cm长度在线稿稿件图中无法体现，不影响款式及文字设计审核通过"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900136754",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为两个爱心设计，符合2个爱心要求",
+      "稿件图中的英文名字为Violet和Ember，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3907982901",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为两个相连爱心，与设计要求“2个爱心”一致",
+      "稿件图定制英文名为“Briana, Brandon”，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906791563",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心设计，符合3个爱心的款式要求",
+      "稿件图中文本为Jalyn、Levi、Anakin，英文名称与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3907705533",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图爱心数量为2个，符合设计要求",
+      "稿件图英文名称为“Jasper”“Oliver”，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899852758",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为2个爱心，与设计要求数量一致",
+      "稿件图中定制英文名为Bailey和Hayden，与设计要求相符"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3907378847",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为两个爱心，数量与设计要求中“2个爱心”一致",
+      "稿件图中英文名字为“Elliott”和“Owen”，与定制内容要求完全一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906957089",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为2个爱心设计，分别配有英文名字Melody和Rose，满足定制要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898832030",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API速率限制(已重试3次)"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3907084897",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "款式为2个爱心，与设计要求一致",
+      "左侧名字拼写错误，设计要求为Dimitri，稿件为Dimitru"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3898048200",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为4个爱心，数量符合设计要求",
+      "稿件图上的英文名称Shelly、Neny、Gigy、Beba与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904697445",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心，定制内容Holger、Natalie、Viola与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897872722",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个相连爱心，符合设计要求中的3个爱心款式",
+      "稿件图中定制英文名为Devin、Donovan、Mya，拼写正确且与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899677010",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心，符合款式设计要求",
+      "稿件图文字为Arianna、Micah、Rafael，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895897304",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为两个爱心，与设计要求中的2个爱心一致",
+      "稿件图上定制英文名称为“Nicholas”“Robin”，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900338289",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心，与设计要求的3个爱心一致",
+      "稿件图中定制英文名Robert、Thomas、Michael与设计要求完全一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894149844",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: {'error': {'message': 'Timeout while downloading https://partner-esa.vimidiy.com/partner.SopService/ShowImage?id=171ff67dc4bbd0da6515d8d5030eb46711497651.', 'type': 'invalid_request_error', 'param': 'url', 'code': 'invalid_value'}}"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3899693306",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心设计，符合3个爱心要求",
+      "稿件图中姓名为Stephanie、Melia、Adel，拼写与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900562301",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为三个爱心，符合3个爱心款式要求",
+      "稿件图中名字为Stephanie、Kayleigh、Michael，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901139813",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为4个爱心，满足设计要求中的款式数量",
+      "稿件图上的英文名Cory、Brooklyn、David、Ari与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893983822",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为4个爱心，符合4个爱心款式设计要求",
+      "稿件图中的姓名“Madyson, Ilyana, kylian, Myla”与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900151434",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心设计，数量符合设计要求",
+      "稿件图英文名字为Pierre、Louis、Antoine，拼写及顺序均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3902360761",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为两个爱心设计，爱心数量为2个符合设计要求",
+      "左右爱心上分别为英文名Russell和Aria，与定制内容要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899979382",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心，与设计要求一致",
+      "稿件图英文名字Carter、McClain、Hudson与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904736295",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API速率限制(已重试3次)"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3898378416",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为3个爱心，与设计要求一致",
+      "稿件图英文名字为Andrew、Christina、Eva，符合定制内容"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896557510",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图中为3个爱心，与设计要求的3个爱心一致",
+      "稿件图中文字定制为Jordan、Abigail、Kathryn，拼写与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3903531645",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为4个爱心，定制名字Phillip、Jennifer、Valentina、Isabella与设计要求一致"
+    ],
+    "status": "一致✅"
+  }
+]

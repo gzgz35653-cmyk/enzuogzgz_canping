@@ -1,0 +1,207 @@
+{
+  "test_time": "2025-12-24 16:30:31",
+  "model_type": "Gemini",
+  "summary": {
+    "total_tests": 6,
+    "successful_tests": 6,
+    "failed_tests": 0
+  },
+  "results_by_test_case": {
+    "类别390": [
+      {
+        "model": "Gemini-3-Pro",
+        "test_case": "类别390",
+        "status": "success",
+        "output_file": "C:\\enzuoproject\\vime-try-产品拍照审核\\产品测试（母体ID）\\模型测试结果\\Gemini\\类别390_Gemini_3_Pro_results.json",
+        "stats": {
+          "total": 50,
+          "pass_count": 43,
+          "fail_count": 7,
+          "pass_rate": 86.0,
+          "accuracy": 86.0,
+          "consistent_count": 43,
+          "elapsed_time": 1137.12,
+          "avg_time_per_case": 22.74
+        }
+      },
+      {
+        "model": "Gemini-3-Pro-High",
+        "test_case": "类别390",
+        "status": "success",
+        "output_file": "C:\\enzuoproject\\vime-try-产品拍照审核\\产品测试（母体ID）\\模型测试结果\\Gemini\\类别390_Gemini_3_Pro_High_results.json",
+        "stats": {
+          "total": 50,
+          "pass_count": 47,
+          "fail_count": 3,
+          "pass_rate": 94.0,
+          "accuracy": 94.0,
+          "consistent_count": 47,
+          "elapsed_time": 1132.38,
+          "avg_time_per_case": 22.65
+        }
+      },
+      {
+        "model": "Gemini-3-Pro-Preview",
+        "test_case": "类别390",
+        "status": "success",
+        "output_file": "C:\\enzuoproject\\vime-try-产品拍照审核\\产品测试（母体ID）\\模型测试结果\\Gemini\\类别390_Gemini_3_Pro_Preview_results.json",
+        "stats": {
+          "total": 50,
+          "pass_count": 44,
+          "fail_count": 6,
+          "pass_rate": 88.0,
+          "accuracy": 88.0,
+          "consistent_count": 44,
+          "elapsed_time": 1199.31,
+          "avg_time_per_case": 23.99
+        }
+      },
+      {
+        "model": "Gemini-2.5-Pro",
+        "test_case": "类别390",
+        "status": "success",
+        "output_file": "C:\\enzuoproject\\vime-try-产品拍照审核\\产品测试（母体ID）\\模型测试结果\\Gemini\\类别390_Gemini_2.5_Pro_results.json",
+        "stats": {
+          "total": 50,
+          "pass_count": 43,
+          "fail_count": 7,
+          "pass_rate": 86.0,
+          "accuracy": 86.0,
+          "consistent_count": 43,
+          "elapsed_time": 1130.25,
+          "avg_time_per_case": 22.6
+        }
+      },
+      {
+        "model": "Gemini-2.5-Flash",
+        "test_case": "类别390",
+        "status": "success",
+        "output_file": "C:\\enzuoproject\\vime-try-产品拍照审核\\产品测试（母体ID）\\模型测试结果\\Gemini\\类别390_Gemini_2.5_Flash_results.json",
+        "stats": {
+          "total": 50,
+          "pass_count": 44,
+          "fail_count": 6,
+          "pass_rate": 88.0,
+          "accuracy": 88.0,
+          "consistent_count": 44,
+          "elapsed_time": 697.65,
+          "avg_time_per_case": 13.95
+        }
+      },
+      {
+        "model": "Gemini-2.5-Flash-Lite",
+        "test_case": "类别390",
+        "status": "success",
+        "output_file": "C:\\enzuoproject\\vime-try-产品拍照审核\\产品测试（母体ID）\\模型测试结果\\Gemini\\类别390_Gemini_2.5_Flash_Lite_results.json",
+        "stats": {
+          "total": 50,
+          "pass_count": 31,
+          "fail_count": 19,
+          "pass_rate": 62.0,
+          "accuracy": 62.0,
+          "consistent_count": 31,
+          "elapsed_time": 250.88,
+          "avg_time_per_case": 5.02
+        }
+      }
+    ]
+  },
+  "all_results": [
+    {
+      "model": "Gemini-3-Pro",
+      "test_case": "类别390",
+      "status": "success",
+      "output_file": "C:\\enzuoproject\\vime-try-产品拍照审核\\产品测试（母体ID）\\模型测试结果\\Gemini\\类别390_Gemini_3_Pro_results.json",
+      "stats": {
+        "total": 50,
+        "pass_count": 43,
+        "fail_count": 7,
+        "pass_rate": 86.0,
+        "accuracy": 86.0,
+        "consistent_count": 43,
+        "elapsed_time": 1137.12,
+        "avg_time_per_case": 22.74
+      }
+    },
+    {
+      "model": "Gemini-3-Pro-High",
+      "test_case": "类别390",
+      "status": "success",
+      "output_file": "C:\\enzuoproject\\vime-try-产品拍照审核\\产品测试（母体ID）\\模型测试结果\\Gemini\\类别390_Gemini_3_Pro_High_results.json",
+      "stats": {
+        "total": 50,
+        "pass_count": 47,
+        "fail_count": 3,
+        "pass_rate": 94.0,
+        "accuracy": 94.0,
+        "consistent_count": 47,
+        "elapsed_time": 1132.38,
+        "avg_time_per_case": 22.65
+      }
+    },
+    {
+      "model": "Gemini-3-Pro-Preview",
+      "test_case": "类别390",
+      "status": "success",
+      "output_file": "C:\\enzuoproject\\vime-try-产品拍照审核\\产品测试（母体ID）\\模型测试结果\\Gemini\\类别390_Gemini_3_Pro_Preview_results.json",
+      "stats": {
+        "total": 50,
+        "pass_count": 44,
+        "fail_count": 6,
+        "pass_rate": 88.0,
+        "accuracy": 88.0,
+        "consistent_count": 44,
+        "elapsed_time": 1199.31,
+        "avg_time_per_case": 23.99
+      }
+    },
+    {
+      "model": "Gemini-2.5-Pro",
+      "test_case": "类别390",
+      "status": "success",
+      "output_file": "C:\\enzuoproject\\vime-try-产品拍照审核\\产品测试（母体ID）\\模型测试结果\\Gemini\\类别390_Gemini_2.5_Pro_results.json",
+      "stats": {
+        "total": 50,
+        "pass_count": 43,
+        "fail_count": 7,
+        "pass_rate": 86.0,
+        "accuracy": 86.0,
+        "consistent_count": 43,
+        "elapsed_time": 1130.25,
+        "avg_time_per_case": 22.6
+      }
+    },
+    {
+      "model": "Gemini-2.5-Flash",
+      "test_case": "类别390",
+      "status": "success",
+      "output_file": "C:\\enzuoproject\\vime-try-产品拍照审核\\产品测试（母体ID）\\模型测试结果\\Gemini\\类别390_Gemini_2.5_Flash_results.json",
+      "stats": {
+        "total": 50,
+        "pass_count": 44,
+        "fail_count": 6,
+        "pass_rate": 88.0,
+        "accuracy": 88.0,
+        "consistent_count": 44,
+        "elapsed_time": 697.65,
+        "avg_time_per_case": 13.95
+      }
+    },
+    {
+      "model": "Gemini-2.5-Flash-Lite",
+      "test_case": "类别390",
+      "status": "success",
+      "output_file": "C:\\enzuoproject\\vime-try-产品拍照审核\\产品测试（母体ID）\\模型测试结果\\Gemini\\类别390_Gemini_2.5_Flash_Lite_results.json",
+      "stats": {
+        "total": 50,
+        "pass_count": 31,
+        "fail_count": 19,
+        "pass_rate": 62.0,
+        "accuracy": 62.0,
+        "consistent_count": 31,
+        "elapsed_time": 250.88,
+        "avg_time_per_case": 5.02
+      }
+    }
+  ]
+}

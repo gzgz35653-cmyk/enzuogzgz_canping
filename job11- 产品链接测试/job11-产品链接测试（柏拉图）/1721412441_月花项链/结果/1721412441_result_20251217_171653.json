@@ -1,0 +1,43 @@
+[
+  {
+    "business_order_id": "3900091703",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "稿件图花朵数量为4朵，但花朵款式与定制月份不符：定制需1月(Carnation)、3月(Daffodil)、8月(Poppy)、11月(Chrysanthemum)",
+      "稿件图中出现类似玫瑰/雏菊等非定制月份花型，且未看到8月Poppy对应花型"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3894101399",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图花束数量为3朵，符合要求",
+      "稿件图三朵花造型与定制内容对应的7月花（Water Lily）、8月花（Poppy）、10月花（Cosmos）一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897230844",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为2朵花设计，花朵数量符合要求",
+      "稿件图花型匹配定制内容：1月花（Carnation）与5月花（Lily）"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3908000077",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为双线条线稿稿件图",
+      "稿件图花束为2朵花，符合“2朵花”要求",
+      "两朵花造型与定制内容“12月花(December Narcissus)、3月花(March Daffodil)”对应一致"
+    ],
+    "status": "一致✅"
+  }
+]

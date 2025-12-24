@@ -1,0 +1,390 @@
+[
+  {
+    "business_order_id": "3896191113",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "设计要求字体为Font4/Milkshake，稿件图所用字体与原型图中的Font4不一致"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3893691813",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "设计要求为字体3，但稿件图中的文字字形与原型图中Font3样式不一致",
+      "设计要求为“Meliyah ❤️”，稿件图中仅有“Meliyah”和实心爱心形状，无单独的❤️符号表现形式说明不明确"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3896201893",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图文字样式为连笔手写体，整体风格与原型图中Font2一致，符合“字体2”要求",
+      "稿件图中包含美元符号“$”，与定制内容“Mir$kii”的特殊符号要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895897485",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "设计要求字体为字体3，但稿件图中使用的字形与原型图中Font3不一致",
+      "字体3示例中的字母造型（如E、v、R、s等）与稿件图中的字母造型差异明显，判断为未正确套用指定字体"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3892246678",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "设计要求字体为字体2（Mystified），稿件图所用字体与原型图中的Font2样式不一致"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3885818956",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图文字为“Pavan”，与定制内容一致",
+      "稿件图字体风格为连笔英文字体，整体与原型图中Font7（Bigunna Script）风格匹配",
+      "已提供完整切割稿件，工厂反馈的“缺失稿件”问题已解决"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3871261808",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "设计要求为字体4（Mystified），但稿件图中“Scarlet”所用字体与原型图中Font4字体风格不一致，字体选择错误"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3889092504",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "定制内容为“Delton”，稿件图文字与之匹配",
+      "要求字体7，稿件图整体风格与原型图中Font7一致",
+      "工厂反馈缺失稿件的问题已解决，目前已提供正确字体的切割稿件"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896924485",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "设计要求字体为字体1（The Kediri Art），但稿件图中“Rhea”字样字体与示例中的Font1不一致",
+      "工厂反馈缺失切割稿件，当前稿件图不符合要求"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3901262377",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图文字整体风格与原型图中字体7（Emily示例）一致，为连笔手写体效果",
+      "字形粗细、连笔方式和整体气质与Bigunna Script/字体7要求相符，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893453039",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图文字“Maëlys”的书写样式与原型图中Font3字体风格一致，为连笔花体字并带心形元素，符合“字体3”及指定字体要求",
+      "未发现字体样式选择错误或明显不符设计要求的情况"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894246478",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图“Aria Rey”整体字形与原型图中Font1字体风格一致，符合字体1/The Kediri Art要求",
+      "仅审核字体是否匹配，稿件设计无明显字体选择错误"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901211457",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "设计要求字体为字体4（Milkshake），但稿件图所用字体与原型图中的Font4不一致"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3894070050",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "设计要求为字体1，对照原型图可见稿件图所用字体与Font1不一致，整体字形结构差异较大",
+      "稿件图字体未体现出原要求“The Kediri Art”或其对应示意字体风格，需重新按正确字体出稿"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3897728559",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件文字“Darcie”与定制内容一致",
+      "稿件采用的为款式图中Font7对应的连笔字体，符合“字体7 / Bigunna Script”的要求",
+      "工厂反馈缺失切割稿件的问题已通过当前稿件图补充，不再缺失"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893392180",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图文字内容为“Valérie”，与定制内容一致",
+      "稿件图所用字体为款式图中的字体1（Font1），与设计要求“字体1 / The Kediri Art”一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893392180",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "设计要求为字体1（The Kediri Art），稿件图所用字体与原型图中Font1样式不一致，整体笔画造型和细节不同",
+      "定制内容要求为“Émilie”，稿件图展示为“Emilie”，未体现首字母大写带重音符的É"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3893542410",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图文字“Emma-Rae”选择的手写连笔体与款式图中Font7（Bigunna Script）风格完全一致，字体选择正确",
+      "仅审核字体与款式匹配度，其他如材质、长度和排版不在本次审核范围内，均无影响"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893592370",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图文字“Nellie-Grace”与定制内容一致",
+      "稿件图所用字体与原型图中Font2字体风格匹配，符合“字体2/Mystified”的设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894089946",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图所用字体风格与字体2示例（Emma款式）一致，为同一字体样式",
+      "无发现字体样式与设计要求不符的问题，整体排版连接方式正常"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892264058",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "设计要求字体为Font4（Milkshake），但稿件图中“Esmé”的字体与原型图中的Font4样式不一致，疑似使用了错误字体"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3890623317",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "设计要求字体为字体7（Bigunna Script），稿件图中“Puri”字形与原型图中Font7样式明显不一致",
+      "工厂反馈缺失切割稿件，本次提供的稿件图无法直接作为切割稿使用"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3890147612",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "设计要求字体为字体6（Autumn Chant），稿件图所用字体与原型图中Font6不一致",
+      "定制内容应为“Bjørn”，稿件图中字符造型与该拼写不符，需重新按字体6排版"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3899085713",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图文字为“Billie-jo”，与定制内容一致",
+      "稿件图所用手写连笔字体与原型图中Font6（Autumn Chant）风格一致，字体选择正确",
+      "未发现与字体要求相关的明显问题，可以生产"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3907572171",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图文字“Brayden”与定制内容一致，拼写正确",
+      "稿件图所用字形与原型图中Font6（字体6 / Autumn Chant）匹配，字体选择正确"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892182288",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图文字“Courtney-Leigh”与定制内容一致，连接符位置正确",
+      "稿件图整体字形、笔画风格与原型图中Font1所示字体风格一致，首字母大写、连笔及装饰细节匹配"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3902062945",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "设计要求为字体7，但稿件图中“Raya-Hope”使用的字形与原型图中Font7不一致，疑似用了其他字体（更接近Font5/6风格）",
+      "定制内容“Raya-Hope”的整体连笔和字母造型与Font7示例“Emily”/“Mama”的结构差异明显，需更换为正确的字体7样式"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3900607259",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图文字“Najat”整体书写风格与款式图中Font4（Milkshake）字体风格一致，符合“字体4 字体：Milkshake”的设计要求",
+      "稿件图左右两侧均为实心爱心图案，与设计要求中♡符号元素相吻合，无明显字体选择错误"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900450863",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图“Brooklyn”字样采用的是Font7款式，与原型图中Font7（Emily示例）的字形特征一致，符合“字体7 / 字体：Milkshake”的设计要求",
+      "设计要求仅限定字体款式，未涉及颜色和长度在稿件图中的体现，当前字体选择无不符情况"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904809457",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "定制内容“Mali-Mai”正确无误",
+      "设计稿使用的是Font4对应的粗体连笔字体，与要求的“字体4 Milkshake”不一致，Milkshake为较细长的连笔风格，需更换为正确字体"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3899484380",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图文字整体字形、连笔方式与原型图中的字体3一致，符合“字体3 / Hugh is Life Personal Use”的设计要求",
+      "心形元素与文字搭配正常，未见不符合字体或款式要求的情况"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899160518",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图文字内容为“A2Trappy”，与定制内容一致，长度排版合理",
+      "稿件图所用字体为连笔手写体风格，与款式图中Font1样式一致，满足“字体1/The Kediri Art”要求",
+      "整体字形粗细、连笔方式与原型图Font1示例高度匹配，可用于生产"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898970298",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图文字样式与原型图中Font5字体一致，为指定的字体5/Brilhant风格",
+      "文字为连笔手写体且字母粗细、弧度和连接方式与Font5示例高度匹配，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906691927",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "设计要求为字体2，但稿件图中的字体与原型图中Font2不一致",
+      "设计要求定制内容为“Emília”，但稿件图文字为“Emilia”，缺少重音符号"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3907795375",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "设计要求为字体1，但稿件图中“Ami-Ruby”所用字体与原型图中Font1样式（如大写A的结构、整体字形连接方式）不一致",
+      "请按原型图中Font1字体“The Kediri Art”重新制作稿件图"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3906699401",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "定制内容“Daisey-May”与稿件图文字基本一致（连字符可忽略）",
+      "稿件图所用字体与款式图中字体1风格一致，符合“字体1 The Kediri Art”要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898600406",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "设计要求字体为“字体2 / Mystified”，但稿件图中文字“Maddi ❤️”所用字体与原型图中Font2样式不一致"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3907906875",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "设计要求字体为字体7（Bigunna Script），稿件图中的文字字体与原型图中Font7样式不一致"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3905594927",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "设计稿为阿拉伯文定制内容，字体为连笔装饰风格字型，与款式图整体风格一致，无明显字体选择错误",
+      "未见与示例英文字体有冲突或不适配的情况，可按当前稿件生产"
+    ],
+    "status": "一致✅"
+  }
+]

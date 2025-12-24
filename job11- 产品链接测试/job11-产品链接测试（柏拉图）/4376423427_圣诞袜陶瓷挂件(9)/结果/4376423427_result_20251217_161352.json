@@ -1,0 +1,83 @@
+[
+  {
+    "business_order_id": "3898282341",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API响应格式错误: data: {\"choices\":[{\"delta\":{\"content\":\"\"},\"finish_reason\":null,\"index\":0}],\"created\":1765959409,\"id\""
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3895592203",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API响应格式错误: data: {\"choices\":[{\"delta\":{\"content\":\"\"},\"finish_reason\":null,\"index\":0}],\"created\":1765959411,\"id\""
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3898988743",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API响应格式错误: data: {\"choices\":[{\"delta\":{\"content\":\"\"},\"finish_reason\":null,\"index\":0}],\"created\":1765959422,\"id\""
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3874256851",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API响应格式错误: data: {\"choices\":[{\"delta\":{\"content\":\"\"},\"finish_reason\":null,\"index\":0}],\"created\":1765959429,\"id\""
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3889407129",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API响应格式错误: data: {\"choices\":[{\"delta\":{\"content\":\"\"},\"finish_reason\":null,\"index\":0}],\"created\":1765959436,\"id\""
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3902252681",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API响应格式错误: data: {\"choices\":[{\"delta\":{\"content\":\"\"},\"finish_reason\":null,\"index\":0}],\"created\":1765959439,\"id\""
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3904274749",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API响应格式错误: data: {\"choices\":[{\"delta\":{\"content\":\"\"},\"finish_reason\":null,\"index\":0}],\"created\":1765959449,\"id\""
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3899391030",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API响应格式错误: data: {\"choices\":[{\"delta\":{\"content\":\"\"},\"finish_reason\":null,\"index\":0}],\"created\":1765959452,\"id\""
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3907273767",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API响应格式错误: data: {\"choices\":[{\"delta\":{\"content\":\"\"},\"finish_reason\":null,\"index\":0}],\"created\":1765959463,\"id\""
+    ],
+    "status": "不一致❌"
+  }
+]

@@ -1,0 +1,406 @@
+[
+  {
+    "business_order_id": "3896191113",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图定制文字为“Héloïse”，与要求内容一致，大小写及é、ï等重音符号都正确呈现",
+      "稿件图所用为粗体连笔手写体，整体风格与原型图Font4（Milkshake）相符，字形连贯饱满，满足设计字体要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896201893",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件文字内容为“Mir$kii”，与设计要求一致，包含特殊符号“$”及大小写正确",
+      "稿件采用连笔手写体风格，与原型图中Font2整体风格基本一致，满足字体2要求",
+      "字形连贯、比例和结构适合项链切割工艺，排版无明显问题"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3885818956",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件文字为“Pavan”，拼写与定制内容一致，无多字漏字。",
+      "整体为连笔英文脚本风格，与原型图中的字体7（Bigunna Script）形态基本吻合，可满足设计切割要求。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893691813",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "定制文字内容为“Meliyah”并带心形图案，整体与需求“Meliyah ❤️”一致，未见漏字与错字",
+      "稿件图所用为与原型图中Font3相同的连笔字体风格，符合字体3（Hugh is Life Personal Use）的设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895897485",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "文字内容为“Evie Rose”，与定制内容一致",
+      "字形为连笔手写体并带爱心装饰，整体效果与款式图字体3大致一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892246678",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "稿件图文字为“Telen”，与要求的定制内容“Taelen”不符，缺少字母a",
+      "稿件图字体与原型图中字体2（Mystified）的字形差异较大，建议按字体2重新排版"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3871261808",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "定制文字为“Scarlet”，与设计要求内容一致",
+      "稿件图所用连笔英文字体与参考图中字体4（Mystified）整体风格基本吻合，可接受"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3889092504",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件文字内容为“Delton”，拼写与定制内容要求一致，无多字漏字。",
+      "稿件使用连笔手写英文字体，整体风格与原型图中Font7/Bigunna Script基本一致，满足设计要求。",
+      "稿件图清晰完整，笔画连续可用于切割，已补齐工厂反馈的缺失稿件问题。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893453039",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件文字内容为“Maëlys”，与定制内容一致",
+      "字母大小写及“ë”变音符号呈现正确清晰",
+      "整体笔画连写形式与原型图字体3风格基本一致，符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894246478",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图文字为“AriaRey”，与要求定制内容“Aria Rey”基本一致，字母完整无拼写错误",
+      "稿件图整体为连笔手写体风格，与原型图中Font1（The Kediri Art）字体特征相符，可视为满足字体1要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896924485",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图文字为“Rhea”，与定制内容基本一致",
+      "稿件图整体字形与示例中Font1（The Kediri Art）风格相符，满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901262377",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件文字为“AdaRose”，与定制内容“Ada Rose”仅为空格差异，属连写形式，整体内容正确可接受",
+      "字形为连笔手写体，整体风格与原型图Font7/Bigunna Script基本一致",
+      "排版连贯流畅，无明显笔画缺失或多余装饰，符合项链切割生产要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894070050",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件文字为“AlbieNancie”，与定制内容“Albie Nancie”字母顺序和拼写一致，仅空格在连笔字体中自然省略，可接受",
+      "稿件字体为连笔花体字，与原型图中Font1（The Kediri Art）的整体风格和笔画特征基本一致，符合字体1要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901211457",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "定制内容设计要求为“Best Woman”，稿件图实际呈现为“Best Wbman”，第二个字母为b而非o，存在明显拼写错误，需要修改为Woman",
+      "稿件图整体字形风格、粗细及连笔形式与原型图中Font4（Milkshake）基本一致，字体要求大致符合"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3897728559",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图文字内容为“Darcie”，与定制内容要求一致",
+      "整体为连笔英文脚本风格，形态与原型图中字体7（Bigunna Script）基本一致，适合作为项链文字切割稿使用",
+      "字形流畅无明显断笔或多余符号，满足生产要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893392180",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图文字内容为“Valérie”，拼写及重音符号位置与定制内容一致",
+      "稿件采用连笔英文花体字，整体风格与原型图Font1（The Kediri Art）基本一致，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893392180",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "稿件字体为连笔花体字，与款式图Font1整体风格基本一致，满足字体要求",
+      "定制内容为“Emilie”，与要求的“Émilie”不符，缺少首字母E上的重音符号"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3893592370",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件文字内容为“Nellie-Grace”，与定制内容一致。",
+      "整体采用连笔英文手写体，风格与原型图中Font2（Mystified）基本一致。",
+      "字母大小写及连字符呈现正常，满足项链切割设计要求。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893542410",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "稿件文字为“EmmaRae”，设计要求为“Emma-Rae”，缺少中间连字符“-”",
+      "稿件整体书写风格与原型图字体7（Bigunna Script）基本一致"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3894089946",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "设计要求定制内容为“Léonie”，稿件图实际为“Leonie”，缺少首字母后的重音符号é上的重音",
+      "稿件图整体书写体风格与原型图Font2（Mystified）基本一致，字形连接方式无明显问题"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3892264058",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件文字为“Esmé”，与设计要求定制内容一致，包含重音符号",
+      "稿件采用粗体连笔英文花体，整体效果与原型图中字体4（Milkshake）基本一致",
+      "文字造型流畅清晰，适合作为项链切割稿使用"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3890147612",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "稿件文字内容为“Bjorn”，与定制内容“Bjørn”不完全一致，缺少“ø”的斜杠变音符号",
+      "稿件字形与参考字体6（Autumn Chant）整体风格基本一致，连笔和笔画粗细均符合设计要求"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3890623317",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图文字内容为“Puri”，与定制内容一致，无明显拼写错误",
+      "整体为连笔英文手写体风格，与原型图中字体7（Bigunna Script）大致一致，符合字体要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899085713",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件文字内容为“Billie-jo”，与设计要求定制内容一致",
+      "稿件采用连笔英文签名字体，整体风格与示例Font6（Autumn Chant）基本一致，符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892182288",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件文字为“CourtneyLeigh”，与定制内容“Courtney-Leigh”仅少连字符，字母拼写及顺序正确，整体可视为符合要求的名字内容",
+      "稿件采用连笔花体英文字体，整体风格与参考图中Font1（The Kediri Art）基本一致",
+      "稿件图无多余文字或明显错字，结构清晰，适合用于项链切割"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3907572171",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "定制内容为“Brayden”，与需求文字一致",
+      "稿件图为连笔英文签名字体，字形结构和款式图中Font6（Autumn Chant）整体风格基本一致，满足字体要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900607259",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件文字为“Najat”，与定制内容基本一致",
+      "左右各有一个爱心图形，对应“♡ Najat ♡”的设计需求",
+      "整体字形为连笔粗体脚本风格，与原型图中的字体4（Milkshake）相符",
+      "未发现多字、漏字或明显排版错误"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3902062945",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图文字内容为“Raya-Hope”，与定制内容基本一致",
+      "稿件采用连笔英文脚本字体，字形风格与原型图Font7（Bigunna Script）相符，整体满足设计字体要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900450863",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件定制文字为“Brooklyn”，与需求内容一致，拼写正确无多余字符",
+      "文字为连笔英文签名字体，整体风格与原型图中的Font7（Milkshake）基本一致",
+      "稿件图为黑色线稿用于排版示意，不影响后续制作成金色45厘米成品项链"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899484380",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "定制内容为“Rosey”加爱心图案，与要求“Rosey ❤️”一致",
+      "整体字体为连笔手写体风格，与示例中字体3基本一致，符合Hugh is Life Personal Use要求",
+      "文字结构清晰，无多余或缺失字符，整体排版符合设计需求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904809457",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图文字内容为“Mali-Mai”，与定制内容要求一致，大小写及符号匹配良好",
+      "稿件图整体字形为粗体连笔英文花体，与原型图中Font4（Milkshake风格）基本一致，满足字体4的设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899160518",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图文字内容为“A2Trappy”，与定制要求一致",
+      "字体现为连笔英文花体，整体风格与款式图中Font1（The Kediri Art）基本一致",
+      "字母间连接与首尾挂环位置合理，符合项链制作需求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898970298",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图文字内容为“Seli-Anne”，含连字符，整体与定制内容一致",
+      "稿件图文字笔画粗细与连写风格与原型图Font5（Brilhant）基本一致，符合字体要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906691927",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "稿件图所用英文字体与原型图中字体2（Mystified）风格不一致",
+      "稿件文字为“Emilia”，与设计要求定制内容“Emília”存在重音符号差异，文字不完全符合要求"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3907795375",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图定制文字为“Ami-Ruby”，与要求内容一致，未见拼写错误",
+      "整体为连笔英文书写体，风格与原型图中Font1（The Kediri Art）基本一致，可视为符合字体1要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906699401",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "稿件文字为“DaiseyMay”，与设计要求的“Daisey-May”不完全一致，缺少连字符“-”",
+      "稿件整体为连笔英文花体字风格，与Font1（The Kediri Art）款式大致一致，字体风格基本符合设计要求"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3907906875",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图文字内容为“graça”，与定制内容要求一致，并正确包含ç下加符号",
+      "稿件图使用的连笔英文字体整体风格与原型图中Font7（Bigunna Script）基本一致，满足字体7要求",
+      "文字造型流畅，首尾均留有连接孔位置，符合项链切割稿设计需求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905594927",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图中的阿拉伯文整体为“جبّارة”，与设计要求定制内容一致，未见明显错字缺字。",
+      "文字为连笔粗体风格，整体轮廓与款式图项链字样风格相近，适合项链切割制作。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898600406",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图文字为“Maddi”并在末尾添加爱心图形，大致符合“定制内容:Maddi ❤️”要求",
+      "稿件图采用的连笔英文花体与原型图中Font2整体风格一致，可视为符合“字体2 / Mystified”的设计要求"
+    ],
+    "status": "一致✅"
+  }
+]

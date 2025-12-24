@@ -1,0 +1,208 @@
+{
+  "test_time": "2025-12-23 19:55:00",
+  "model_type": "Gemini",
+  "test_type": "子体ID",
+  "summary": {
+    "total_tests": 6,
+    "successful_tests": 6,
+    "failed_tests": 0
+  },
+  "results_by_test_case": {
+    "子体ID-12537": [
+      {
+        "model": "Gemini-3-Pro",
+        "test_case": "子体ID-12537",
+        "status": "success",
+        "output_file": "c:\\enzuocursor\\vime-try-产品拍照审核\\产品测试（子体ID）\\模型测试结果_子体ID\\Gemini\\子体ID-12537_Gemini_3_Pro_20251223_184402_results.json",
+        "stats": {
+          "total": 50,
+          "pass_count": 50,
+          "fail_count": 0,
+          "pass_rate": 100.0,
+          "accuracy": 100.0,
+          "consistent_count": 50,
+          "elapsed_time": 791.31,
+          "avg_time_per_case": 15.83
+        }
+      },
+      {
+        "model": "Gemini-3-Pro-High",
+        "test_case": "子体ID-12537",
+        "status": "success",
+        "output_file": "c:\\enzuocursor\\vime-try-产品拍照审核\\产品测试（子体ID）\\模型测试结果_子体ID\\Gemini\\子体ID-12537_Gemini_3_Pro_High_20251223_185719_results.json",
+        "stats": {
+          "total": 50,
+          "pass_count": 50,
+          "fail_count": 0,
+          "pass_rate": 100.0,
+          "accuracy": 100.0,
+          "consistent_count": 50,
+          "elapsed_time": 839.0,
+          "avg_time_per_case": 16.78
+        }
+      },
+      {
+        "model": "Gemini-3-Pro-Preview",
+        "test_case": "子体ID-12537",
+        "status": "success",
+        "output_file": "c:\\enzuocursor\\vime-try-产品拍照审核\\产品测试（子体ID）\\模型测试结果_子体ID\\Gemini\\子体ID-12537_Gemini_3_Pro_Preview_20251223_191123_results.json",
+        "stats": {
+          "total": 50,
+          "pass_count": 50,
+          "fail_count": 0,
+          "pass_rate": 100.0,
+          "accuracy": 100.0,
+          "consistent_count": 50,
+          "elapsed_time": 809.21,
+          "avg_time_per_case": 16.18
+        }
+      },
+      {
+        "model": "Gemini-2.5-Pro",
+        "test_case": "子体ID-12537",
+        "status": "success",
+        "output_file": "c:\\enzuocursor\\vime-try-产品拍照审核\\产品测试（子体ID）\\模型测试结果_子体ID\\Gemini\\子体ID-12537_Gemini_2.5_Pro_20251223_192457_results.json",
+        "stats": {
+          "total": 50,
+          "pass_count": 50,
+          "fail_count": 0,
+          "pass_rate": 100.0,
+          "accuracy": 100.0,
+          "consistent_count": 50,
+          "elapsed_time": 826.14,
+          "avg_time_per_case": 16.52
+        }
+      },
+      {
+        "model": "Gemini-2.5-Flash",
+        "test_case": "子体ID-12537",
+        "status": "success",
+        "output_file": "c:\\enzuocursor\\vime-try-产品拍照审核\\产品测试（子体ID）\\模型测试结果_子体ID\\Gemini\\子体ID-12537_Gemini_2.5_Flash_20251223_193848_results.json",
+        "stats": {
+          "total": 50,
+          "pass_count": 46,
+          "fail_count": 4,
+          "pass_rate": 92.0,
+          "accuracy": 92.0,
+          "consistent_count": 46,
+          "elapsed_time": 717.46,
+          "avg_time_per_case": 14.35
+        }
+      },
+      {
+        "model": "Gemini-2.5-Flash-Lite",
+        "test_case": "子体ID-12537",
+        "status": "success",
+        "output_file": "c:\\enzuocursor\\vime-try-产品拍照审核\\产品测试（子体ID）\\模型测试结果_子体ID\\Gemini\\子体ID-12537_Gemini_2.5_Flash_Lite_20251223_195051_results.json",
+        "stats": {
+          "total": 50,
+          "pass_count": 44,
+          "fail_count": 6,
+          "pass_rate": 88.0,
+          "accuracy": 88.0,
+          "consistent_count": 44,
+          "elapsed_time": 249.08,
+          "avg_time_per_case": 4.98
+        }
+      }
+    ]
+  },
+  "all_results": [
+    {
+      "model": "Gemini-3-Pro",
+      "test_case": "子体ID-12537",
+      "status": "success",
+      "output_file": "c:\\enzuocursor\\vime-try-产品拍照审核\\产品测试（子体ID）\\模型测试结果_子体ID\\Gemini\\子体ID-12537_Gemini_3_Pro_20251223_184402_results.json",
+      "stats": {
+        "total": 50,
+        "pass_count": 50,
+        "fail_count": 0,
+        "pass_rate": 100.0,
+        "accuracy": 100.0,
+        "consistent_count": 50,
+        "elapsed_time": 791.31,
+        "avg_time_per_case": 15.83
+      }
+    },
+    {
+      "model": "Gemini-3-Pro-High",
+      "test_case": "子体ID-12537",
+      "status": "success",
+      "output_file": "c:\\enzuocursor\\vime-try-产品拍照审核\\产品测试（子体ID）\\模型测试结果_子体ID\\Gemini\\子体ID-12537_Gemini_3_Pro_High_20251223_185719_results.json",
+      "stats": {
+        "total": 50,
+        "pass_count": 50,
+        "fail_count": 0,
+        "pass_rate": 100.0,
+        "accuracy": 100.0,
+        "consistent_count": 50,
+        "elapsed_time": 839.0,
+        "avg_time_per_case": 16.78
+      }
+    },
+    {
+      "model": "Gemini-3-Pro-Preview",
+      "test_case": "子体ID-12537",
+      "status": "success",
+      "output_file": "c:\\enzuocursor\\vime-try-产品拍照审核\\产品测试（子体ID）\\模型测试结果_子体ID\\Gemini\\子体ID-12537_Gemini_3_Pro_Preview_20251223_191123_results.json",
+      "stats": {
+        "total": 50,
+        "pass_count": 50,
+        "fail_count": 0,
+        "pass_rate": 100.0,
+        "accuracy": 100.0,
+        "consistent_count": 50,
+        "elapsed_time": 809.21,
+        "avg_time_per_case": 16.18
+      }
+    },
+    {
+      "model": "Gemini-2.5-Pro",
+      "test_case": "子体ID-12537",
+      "status": "success",
+      "output_file": "c:\\enzuocursor\\vime-try-产品拍照审核\\产品测试（子体ID）\\模型测试结果_子体ID\\Gemini\\子体ID-12537_Gemini_2.5_Pro_20251223_192457_results.json",
+      "stats": {
+        "total": 50,
+        "pass_count": 50,
+        "fail_count": 0,
+        "pass_rate": 100.0,
+        "accuracy": 100.0,
+        "consistent_count": 50,
+        "elapsed_time": 826.14,
+        "avg_time_per_case": 16.52
+      }
+    },
+    {
+      "model": "Gemini-2.5-Flash",
+      "test_case": "子体ID-12537",
+      "status": "success",
+      "output_file": "c:\\enzuocursor\\vime-try-产品拍照审核\\产品测试（子体ID）\\模型测试结果_子体ID\\Gemini\\子体ID-12537_Gemini_2.5_Flash_20251223_193848_results.json",
+      "stats": {
+        "total": 50,
+        "pass_count": 46,
+        "fail_count": 4,
+        "pass_rate": 92.0,
+        "accuracy": 92.0,
+        "consistent_count": 46,
+        "elapsed_time": 717.46,
+        "avg_time_per_case": 14.35
+      }
+    },
+    {
+      "model": "Gemini-2.5-Flash-Lite",
+      "test_case": "子体ID-12537",
+      "status": "success",
+      "output_file": "c:\\enzuocursor\\vime-try-产品拍照审核\\产品测试（子体ID）\\模型测试结果_子体ID\\Gemini\\子体ID-12537_Gemini_2.5_Flash_Lite_20251223_195051_results.json",
+      "stats": {
+        "total": 50,
+        "pass_count": 44,
+        "fail_count": 6,
+        "pass_rate": 88.0,
+        "accuracy": 88.0,
+        "consistent_count": 44,
+        "elapsed_time": 249.08,
+        "avg_time_per_case": 4.98
+      }
+    }
+  ]
+}

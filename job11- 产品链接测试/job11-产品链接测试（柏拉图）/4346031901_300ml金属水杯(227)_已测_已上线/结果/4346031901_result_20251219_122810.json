@@ -1,0 +1,2225 @@
+[
+  {
+    "business_order_id": "3890093488",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式选择正确（款式#1）",
+      "定制文字内容正确（Mrs. Johnson）",
+      "文字颜色为白色且位置处于图案中间，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3890210360",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#7一致",
+      "定制内容Axsa及文字颜色符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3890093488",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式、定制内容、文字颜色及位置满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3890093488",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式选择正确（款式#1）",
+      "定制文字内容正确（Mrs. Gillespie）",
+      "文字颜色为白色且位置处于图案中间，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895056301",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#7一致",
+      "定制文字内容、位置及颜色均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891002512",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#1一致",
+      "定制文字内容Megan、颜色黑色及位置均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891002512",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#7一致",
+      "定制内容'Jen'及文字颜色满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891002512",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#4一致",
+      "定制文字内容为Pam，颜色为白色，位置处于图案中间，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891002512",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式图#7一致",
+      "定制文字内容Mrs. Chaput及颜色满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897365377",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#5一致",
+      "定制内容Mrs. Logan及文字颜色满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891002512",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#6一致",
+      "定制文字内容为Cassey且颜色为黑色，符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897365377",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#6一致",
+      "定制文字内容Mrs. Pai及黑色字体颜色符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892233808",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式图#1一致",
+      "定制文字内容为Miss Allen，颜色为黑色，位置处于图案中间，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892233808",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式符合款式#4的设计",
+      "定制文字颜色为白色，位置在图案中间，内容为Mrs Hamill，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897948173",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#7一致",
+      "定制内容Ms. Gander及位置符合要求",
+      "文字颜色为黑色满足要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898993451",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式、定制文字内容、颜色及位置均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897888195",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#5一致",
+      "定制文字内容及颜色符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897898653",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式图#4一致",
+      "定制文字内容、颜色及位置均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897918169",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式符合款式#4的设计要求",
+      "定制文字内容为Mrs. Gail，颜色为白色，位置处于图案中间，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897898653",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#4一致",
+      "定制文字内容、颜色及位置符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891562438",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式符合款式#1，文字内容'Miss Snowden'、颜色黑色及位置均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891774228",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式符合#7要求，定制内容Ms. Cook及文字颜色均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898540799",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式符合款式#1",
+      "定制文字内容为Mrs Jones，颜色为黑色，位置在图案中间，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899004183",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式、文字颜色、文字位置及定制内容均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892409416",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式图#5一致",
+      "稿件图中仅包含图案且无名字，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892627484",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#1一致",
+      "定制内容Ms. Felicita及文字颜色、位置均符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892627484",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#3一致",
+      "定制文字内容为Ms. Seliana，颜色为黑色，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892409416",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#5一致",
+      "稿件图中无名字，符合只定制图案的要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892409416",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#7一致",
+      "保留了上方文本且未添加名字，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892409416",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#6一致",
+      "稿件图中仅包含图案且无名字，符合定制要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892409416",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式图#9一致",
+      "稿件图中无定制文字，符合只定制图案的要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892409416",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式图#8一致",
+      "稿件图中无文字内容，符合只定制图案的要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892409416",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#2一致",
+      "稿件图中无定制文字，符合只定制图案的要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892409416",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#1一致",
+      "稿件图中无定制名字，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892409416",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#4一致",
+      "稿件图中无名字，符合只定制图案的设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895334541",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式符合款式#7",
+      "定制内容'Teacher Flor 🌺'及颜色满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891964256",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#7一致",
+      "定制文字内容Ms. Easter及颜色位置符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898598845",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#3一致",
+      "定制文字内容Mrs. Margarit及黑色字体颜色符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898598845",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式、定制文字内容及颜色均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891964256",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式选择正确（款式#1），定制文字内容、颜色及位置均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891964256",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#5一致",
+      "定制内容文字及颜色满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891950686",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#3一致",
+      "定制内容Ms. Davies及文字颜色满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891964256",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式符合款式#4",
+      "定制内容Ms. Jordan、文字颜色为白色且位置在图案中间，满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892820404",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#7一致",
+      "定制内容Mrs Adams及文字颜色满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891571400",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#1一致",
+      "定制文字内容Mrs. Mason及颜色黑色符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891571400",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#7一致",
+      "定制文字内容为Mrs. Jones，颜色为黑色，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898888281",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式图#7一致",
+      "定制内容'Mrs Veater'及文字颜色满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894337971",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式图#8一致",
+      "定制文字内容及颜色符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892671494",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#1一致",
+      "定制文字内容Ms.Clayton正确",
+      "文字颜色为黑色且位置处于图案中间，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897962673",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#1一致",
+      "定制文字内容、颜色及位置满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897962673",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#7一致",
+      "定制文字内容Miss Terri及颜色符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899542887",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式、定制内容、文字颜色及位置均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898856131",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式、定制内容、文字颜色及位置均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893179938",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式图#8一致",
+      "定制文字内容、颜色及位置符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893179938",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式、定制内容、文字颜色及位置均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893179938",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式、定制内容、文字颜色及位置均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893516504",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式图#6一致",
+      "定制文字内容及颜色符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893516504",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式符合#4要求",
+      "定制文字内容、颜色及位置均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899891647",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式#3、定制内容Ms.Batten及文字颜色满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893389848",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#7一致",
+      "定制内容Mrs. Kuehl及文字颜色满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893389848",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#5一致",
+      "定制文字内容及颜色符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900448443",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#7一致",
+      "定制内容Mrs. Thompson及文字颜色满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900448443",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式、定制文字内容、颜色及位置均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901193653",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式符合款式#1",
+      "定制文字内容、颜色及位置均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3890414644",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式为#7，顶部文字已改为白色，底部定制内容Ms. Katt及颜色均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892951718",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#1一致",
+      "定制文字内容Miss Cooper正确",
+      "文字颜色为黑色且位置处于图案中间，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892199710",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式符合#7样式，顶部文本已改为白色，底部名字Ms. Ponce及颜色均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899810065",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#5一致",
+      "定制内容文字及颜色满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892986792",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式、定制内容、文字颜色及位置均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899810065",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#6一致",
+      "定制文字内容Frau Noffz及颜色满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899810065",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#1一致",
+      "定制文字内容Frau Schreibi正确",
+      "文字颜色为黑色且位置在图案中间，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899886373",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#7一致",
+      "定制内容Mrs. Amundson及文字颜色满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893896718",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#7一致",
+      "定制内容Miss Whyte及文字颜色满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900053873",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#1一致",
+      "定制文字内容、颜色及位置符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900053873",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式图#8一致",
+      "定制文字内容Ms. Natalie正确",
+      "文字颜色为黑色且位置处于图案中间，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900053873",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#2一致",
+      "定制内容Ms. Jackie及文字颜色、位置均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893125966",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#7一致",
+      "定制内容Alise及位置符合要求",
+      "文字颜色为黑色，满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900053873",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#3一致",
+      "定制内容Ms. Lacey及文字颜色符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893125966",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#7一致",
+      "定制内容Avery及文字颜色满足要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893747152",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#3一致",
+      "定制文字内容Berenice及黑色字体颜色符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900053873",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#7一致",
+      "定制内容Mrs. Christine及文字颜色满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893747152",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式、文字颜色、文字位置及定制内容均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894147868",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式、文字颜色、文字位置及定制内容均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893204918",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#1一致",
+      "定制文字内容、颜色及位置符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900826597",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式选择正确（款式#1）",
+      "定制文字内容正确（Mrs. Morgan）",
+      "文字颜色为黑色且位置符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894147868",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "设计要求文字在图案中间，而稿件图中文字位于图案下方"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3893451402",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#7一致",
+      "定制内容Mrs. Paterson及文字颜色满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893917548",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式、定制内容、文字颜色及位置均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893451402",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式、定制内容、文字颜色及位置满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901854493",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式、文字内容、文字颜色及位置均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900597583",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式、定制内容、文字颜色及位置均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901284675",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式、文字颜色、定制内容及位置均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901321445",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式、定制文字内容、文字颜色及位置均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901321445",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用了款式#7，定制文字内容为Mrs Warner，文字颜色为黑色，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901735337",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "设计要求定制数量为7，但稿件图仅提供了5张",
+      "缺少定制内容为 Miss Danielle 和 Miss Rosemary 的稿件图"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3901649297",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式图#5一致",
+      "定制内容文字、颜色满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901079257",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式图#1一致",
+      "定制文字内容、颜色及位置符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893903618",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#7一致",
+      "定制内容Ms. Maryellen及文字颜色符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894544850",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#3一致",
+      "定制内容文字Ms Koch及黑色字体颜色符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894544850",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式图#1一致",
+      "定制文字内容Ms Faletti及黑色颜色符合设计要求",
+      "文字位置处于图案中间符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894544850",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "设计要求定制文字为白色，稿件图中文字为黑色",
+      "稿件图样式与款式#6不符（如红弧线内的爱心颜色及黄色弧线样式）"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3901841259",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式、文字颜色、文字位置及定制内容均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895019810",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式图#6一致",
+      "定制内容文字Ms. Ashlyn及黑色字体颜色满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894147868",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#3一致",
+      "定制文字内容Miss Dianna及颜色黑色均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895019810",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式为#1，定制内容Ms. Kiley，文字颜色为黑色，位置在图案中间，满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895019810",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#4一致",
+      "定制文字内容、颜色及位置均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901539029",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式、定制内容、文字颜色及位置均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901539029",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#1一致",
+      "定制文字内容、颜色及位置符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901539029",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#6一致",
+      "定制文字内容及颜色符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901539029",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#3一致",
+      "定制文字内容Mrs. Haddock及黑色字体颜色符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901539029",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#5一致",
+      "定制文字内容及颜色符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895163558",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#1一致",
+      "定制文字内容、颜色及位置符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895856916",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#7一致",
+      "定制内容Beth及位置满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895163558",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#4一致",
+      "定制文字内容、颜色及位置符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901539029",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#7一致",
+      "定制文字内容Mrs. Delese及颜色满足要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894679744",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式图#6一致",
+      "定制内容文字及颜色符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894679744",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与设计要求款式#5一致",
+      "定制内容文字及颜色符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3902188487",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#7一致",
+      "定制内容Mrs. Dominy及文字颜色满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894679744",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#9一致",
+      "定制文字内容及颜色符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3902188487",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#7一致",
+      "定制内容Mrs. Maskell及文字颜色满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894679744",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#1一致",
+      "定制内容Mrs Brady、文字颜色及位置均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3902188487",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#7一致",
+      "定制内容Mrs. Palmer及文字颜色满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3902026109",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式图#1一致",
+      "定制文字内容Mrs Booth、颜色黑色及位置均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895644840",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#5一致",
+      "定制文字内容及颜色符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901993087",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#7一致",
+      "定制内容Ella及文字颜色满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895644840",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#1一致",
+      "定制文字内容Ms. Bandurski及颜色位置均符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895644840",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式符合款式#4，定制内容Mrs. Seech及文字颜色、位置均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895644840",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式、定制文字内容、颜色及位置均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896252676",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式符合款式#2要求",
+      "定制文字内容、颜色及位置均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895083958",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#7一致",
+      "定制内容Mrs. Musci及颜色位置均符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895513814",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#6一致",
+      "定制内容文字及颜色满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3902215277",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式、文字颜色、定制内容均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3902104247",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#1一致",
+      "定制文字内容、颜色及位置均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3903207279",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#5一致",
+      "定制文字内容及颜色符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896164794",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式符合#8设计要求",
+      "定制文字内容Mrs. Crowell、颜色及位置均满足要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895675452",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#7一致",
+      "定制内容Mrs. Stewart及文字颜色满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3903325315",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式选择正确（款式#1）",
+      "定制文字内容'Miss Davies'正确",
+      "文字颜色为黑色且位置处于图案中间，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904051361",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式选择正确（款式#7）",
+      "定制内容文字正确（Laurie）",
+      "文字颜色及位置符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896059796",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#3一致",
+      "定制文字内容Miss Veal及黑色字体颜色符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896059796",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式图#7一致",
+      "定制内容Miss Zank及文字颜色满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3903400587",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#7一致",
+      "定制内容Ms. Smith及文字颜色满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896342656",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式、定制文字内容及颜色满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896342656",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#7一致",
+      "定制内容Ms. Rizvi及文字颜色满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895908394",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式、定制内容及文字颜色满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904302171",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#7一致",
+      "定制文字内容Mrs McCusker及颜色位置均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904506719",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式选择正确（款式#4），定制文字内容、颜色及位置均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895908394",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#7一致",
+      "定制内容Ms. Peterson及文字颜色满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904655497",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式、定制内容及文字颜色均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896861906",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式图#1一致",
+      "定制文字内容、颜色及位置均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897436534",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式、定制内容及文字颜色满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897608198",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#1一致",
+      "定制文字内容、颜色及位置符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897608198",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式、文字颜色、文字位置及定制内容均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896737920",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#1一致",
+      "定制文字内容、颜色及位置均符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897262692",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式、定制内容、文字颜色及位置均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904529455",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#8一致",
+      "定制文字内容Ms. Gentile及黑色颜色符合要求",
+      "文字位置处于图案中间，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896747856",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#1一致",
+      "定制文字内容Ms Adan、颜色黑色及位置均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905250699",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式、定制内容、文字颜色及位置均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896996824",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#1一致",
+      "定制文字内容、颜色及位置符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904337209",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#7一致",
+      "定制内容Miss Henderson正确",
+      "文字颜色为黑色，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896996824",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#1一致",
+      "定制文字颜色为黑色，位置在图案中间，内容符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906505225",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式符合款式#1",
+      "定制内容Miss Allan及文字颜色位置均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906555839",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#4一致",
+      "定制文字内容、颜色及位置均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906555839",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式符合#4要求",
+      "定制文字内容Makik、颜色白色及位置均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906555839",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式、文字颜色、文字位置及定制内容均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906555839",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式、文字颜色、文字位置及定制内容均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904554501",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#1一致",
+      "定制文字内容、颜色及位置均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896959384",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式、定制内容、文字颜色及位置均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896959384",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#3一致",
+      "定制内容文字及颜色符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896959384",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式符合款式#1的设计，文字颜色为白色，位置在图案中间，定制内容Miss Boyce正确"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895845564",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式符合#7设计要求",
+      "定制内容Mrs. Dent及文字颜色满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895845564",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#3一致",
+      "定制文字内容Mrs. Adams及颜色黑色均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895918044",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#7一致，定制内容Mrs Buchan及文字颜色满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891975464",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式为#4，满足设计要求",
+      "定制文字颜色为白色，位置在图案中间，内容与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897886102",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#7一致",
+      "定制内容Ms. Brandy及文字颜色满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891781172",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#7一致",
+      "定制内容Ms. Mikea及文字颜色满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891781172",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#6一致",
+      "定制文字内容Ms. Teri及颜色黑色符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891781172",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与设计要求款式#6一致",
+      "定制内容文字及颜色满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898788619",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式图#1一致",
+      "定制文字内容、颜色及位置符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898788619",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#1一致",
+      "定制内容文字、颜色及位置符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898788619",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式、定制内容、文字颜色及位置均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898788619",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#7一致",
+      "定制文字内容Ms. Jerricka及黑色字体颜色满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892406960",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式图#8一致",
+      "定制内容Mrs. Sala、文字颜色及位置均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892406960",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#7一致",
+      "定制文字内容Mrs. Martin及黑色字体颜色符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906350265",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式符合款式#1要求",
+      "定制文字内容、颜色及位置均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898520912",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式图#7一致",
+      "定制内容Mrs. Pineau及文字颜色满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898520912",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式图#1一致",
+      "定制内容'Nay'、文字颜色及位置符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898520912",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式图#9一致",
+      "定制文字内容Mrs. Sette及白色字体颜色符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905523475",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用了款式#7的图案设计，定制文字内容Profe Ellie、颜色及位置均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898520912",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式、定制内容、文字颜色及位置满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905883715",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式、文字颜色、文字位置及定制内容均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894135926",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式、文字内容、文字颜色及位置均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906928587",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#6一致",
+      "定制文字内容及颜色符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3907192179",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式、文字内容、文字颜色及位置均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906638587",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#7一致",
+      "定制文字内容Miss Lawrie及颜色黑色符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899331636",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式、文字颜色及定制内容均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906178833",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "稿件图款式与设计要求中的款式#6不符，稿件图中彩虹图案包含铅笔元素且爱心为蓝色，而款式图#6中间层为纯色且爱心为白色"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3899865174",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式符合款式#4，文字颜色为白色，位置在图案中间，定制内容Miss Brabin准确"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906730851",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#1一致",
+      "定制文字内容、颜色及位置均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906904053",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#7一致",
+      "定制内容Mrs. Miller及文字颜色满足要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906898267",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式、定制内容、文字颜色及位置均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906898267",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#7一致",
+      "定制文字内容Ms. Mex及颜色位置均符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3908444363",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式选择正确（款式#1），定制文字内容、颜色及位置均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3908444363",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#5一致",
+      "定制文字内容及颜色符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899380582",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式符合款式#3的要求",
+      "定制内容文字及颜色满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899380582",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#1一致",
+      "定制内容Mrs. Mileidys及文字颜色满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899380582",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#4一致",
+      "定制文字内容、颜色及位置均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899380582",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#2一致",
+      "定制内容Mrs. Sahyly、文字颜色及位置均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900819744",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#7一致",
+      "定制文字内容Ms. Caitlin及颜色满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900819744",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式图#7一致",
+      "定制文字内容Ms. Kath及颜色位置均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900819744",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#7一致",
+      "定制内容Ms. Cheryl及文字颜色满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899523190",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式图#7一致",
+      "定制内容Ms Perry及文字颜色满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3908005315",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#7一致",
+      "定制内容Miss. Hopple及颜色满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3907836323",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式、文字颜色、文字位置及定制内容均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3907836323",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式图#9一致",
+      "定制文字内容Ms. Jodi及颜色满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900781912",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式，定制内容满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900297154",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#8一致",
+      "定制文字内容、颜色及位置均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3907836323",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#7一致",
+      "定制内容Ms. Tasha及文字颜色满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900297154",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式符合款式#1，定制文字内容、颜色及位置均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3907836323",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#3一致",
+      "定制内容Ms. Anne及文字颜色满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3907836323",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式、定制文字内容、颜色及位置均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3907836323",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式、定制文字内容、颜色及位置均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900297154",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与设计要求款式#9一致",
+      "定制文字内容与颜色满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900297154",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式图#2一致",
+      "定制内容文字、颜色及位置符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900297154",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式图#7一致",
+      "定制文字内容Ms. Byrn及颜色满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3907836323",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#2一致",
+      "定制内容Ms. Vanessa、文字颜色及位置均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900297154",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#3一致",
+      "定制内容文字及颜色符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3908322017",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式#3一致",
+      "定制文字内容Mrs. Nolen及黑色字体颜色符合设计要求"
+    ],
+    "status": "一致✅"
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "API_URL": "https://code.newcli.com/codex/v1/chat/completions",
+  "API_KEY": "sk-ant-oat01-n1fjJuczwMr2wbf1dmgl_9oRnoPzkDtmBUukcGvJcSWlo2nxOuIQdG41FTclep7NkrFwCn4BdvhEZjUDXC1-iID9QounKAA",
+  "MODEL": "gpt-5.2",
+  "REASONING_EFFORT": "high",
+  "MAX_WORKERS": 2,
+  "REQUEST_TIMEOUT": 180,
+  "MAX_TOKENS": 4000
+}

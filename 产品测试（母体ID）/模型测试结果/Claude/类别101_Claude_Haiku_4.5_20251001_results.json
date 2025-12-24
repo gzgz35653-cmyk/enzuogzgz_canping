@@ -1,0 +1,352 @@
+[
+  {
+    "id": "2807170",
+    "pass": false,
+    "reason": [
+      "API错误 HTTP404 - {\"error\":{\"message\":\"模型 claude-haiku-4-5-20251001 未开放调用当前调用方式\",\"type\":\"not_found\"},\"type\":\"error\"}\n"
+    ]
+  },
+  {
+    "id": "2806549",
+    "pass": false,
+    "reason": [
+      "API错误 HTTP404 - {\"error\":{\"message\":\"模型 claude-haiku-4-5-20251001 未开放调用当前调用方式\",\"type\":\"not_found\"},\"type\":\"error\"}\n"
+    ]
+  },
+  {
+    "id": "2806910",
+    "pass": false,
+    "reason": [
+      "API错误 HTTP404 - {\"error\":{\"message\":\"模型 claude-haiku-4-5-20251001 未开放调用当前调用方式\",\"type\":\"not_found\"},\"type\":\"error\"}\n"
+    ]
+  },
+  {
+    "id": "2807010",
+    "pass": false,
+    "reason": [
+      "API错误 HTTP404 - {\"error\":{\"message\":\"模型 claude-haiku-4-5-20251001 未开放调用当前调用方式\",\"type\":\"not_found\"},\"type\":\"error\"}\n"
+    ]
+  },
+  {
+    "id": "2806490",
+    "pass": false,
+    "reason": [
+      "API错误 HTTP404 - {\"error\":{\"message\":\"模型 claude-haiku-4-5-20251001 未开放调用当前调用方式\",\"type\":\"not_found\"},\"type\":\"error\"}\n"
+    ]
+  },
+  {
+    "id": "2806491",
+    "pass": false,
+    "reason": [
+      "API错误 HTTP404 - {\"error\":{\"message\":\"模型 claude-haiku-4-5-20251001 未开放调用当前调用方式\",\"type\":\"not_found\"},\"type\":\"error\"}\n"
+    ]
+  },
+  {
+    "id": "2807322",
+    "pass": false,
+    "reason": [
+      "API错误 HTTP404 - {\"error\":{\"message\":\"模型 claude-haiku-4-5-20251001 未开放调用当前调用方式\",\"type\":\"not_found\"},\"type\":\"error\"}\n"
+    ]
+  },
+  {
+    "id": "2807796",
+    "pass": false,
+    "reason": [
+      "API错误 HTTP404 - {\"error\":{\"message\":\"模型 claude-haiku-4-5-20251001 未开放调用当前调用方式\",\"type\":\"not_found\"},\"type\":\"error\"}\n"
+    ]
+  },
+  {
+    "id": "2807788",
+    "pass": false,
+    "reason": [
+      "API错误 HTTP404 - {\"error\":{\"message\":\"模型 claude-haiku-4-5-20251001 未开放调用当前调用方式\",\"type\":\"not_found\"},\"type\":\"error\"}\n"
+    ]
+  },
+  {
+    "id": "2807991",
+    "pass": false,
+    "reason": [
+      "API错误 HTTP404 - {\"error\":{\"message\":\"模型 claude-haiku-4-5-20251001 未开放调用当前调用方式\",\"type\":\"not_found\"},\"type\":\"error\"}\n"
+    ]
+  },
+  {
+    "id": "2807992",
+    "pass": false,
+    "reason": [
+      "API错误 HTTP404 - {\"error\":{\"message\":\"模型 claude-haiku-4-5-20251001 未开放调用当前调用方式\",\"type\":\"not_found\"},\"type\":\"error\"}\n"
+    ]
+  },
+  {
+    "id": "2808189",
+    "pass": false,
+    "reason": [
+      "API错误 HTTP404 - {\"error\":{\"message\":\"模型 claude-haiku-4-5-20251001 未开放调用当前调用方式\",\"type\":\"not_found\"},\"type\":\"error\"}\n"
+    ]
+  },
+  {
+    "id": "2808636",
+    "pass": false,
+    "reason": [
+      "API错误 HTTP404 - {\"error\":{\"message\":\"模型 claude-haiku-4-5-20251001 未开放调用当前调用方式\",\"type\":\"not_found\"},\"type\":\"error\"}\n"
+    ]
+  },
+  {
+    "id": "2808842",
+    "pass": false,
+    "reason": [
+      "API错误 HTTP404 - {\"error\":{\"message\":\"模型 claude-haiku-4-5-20251001 未开放调用当前调用方式\",\"type\":\"not_found\"},\"type\":\"error\"}\n"
+    ]
+  },
+  {
+    "id": "2808656",
+    "pass": false,
+    "reason": [
+      "API错误 HTTP404 - {\"error\":{\"message\":\"模型 claude-haiku-4-5-20251001 未开放调用当前调用方式\",\"type\":\"not_found\"},\"type\":\"error\"}\n"
+    ]
+  },
+  {
+    "id": "2808654",
+    "pass": false,
+    "reason": [
+      "API错误 HTTP404 - {\"error\":{\"message\":\"模型 claude-haiku-4-5-20251001 未开放调用当前调用方式\",\"type\":\"not_found\"},\"type\":\"error\"}\n"
+    ]
+  },
+  {
+    "id": "2808763",
+    "pass": false,
+    "reason": [
+      "API错误 HTTP404 - {\"error\":{\"message\":\"模型 claude-haiku-4-5-20251001 未开放调用当前调用方式\",\"type\":\"not_found\"},\"type\":\"error\"}\n"
+    ]
+  },
+  {
+    "id": "2808499",
+    "pass": false,
+    "reason": [
+      "API错误 HTTP404 - {\"error\":{\"message\":\"模型 claude-haiku-4-5-20251001 未开放调用当前调用方式\",\"type\":\"not_found\"},\"type\":\"error\"}\n"
+    ]
+  },
+  {
+    "id": "2808730",
+    "pass": false,
+    "reason": [
+      "API错误 HTTP404 - {\"error\":{\"message\":\"模型 claude-haiku-4-5-20251001 未开放调用当前调用方式\",\"type\":\"not_found\"},\"type\":\"error\"}\n"
+    ]
+  },
+  {
+    "id": "2808870",
+    "pass": false,
+    "reason": [
+      "API错误 HTTP404 - {\"error\":{\"message\":\"模型 claude-haiku-4-5-20251001 未开放调用当前调用方式\",\"type\":\"not_found\"},\"type\":\"error\"}\n"
+    ]
+  },
+  {
+    "id": "2809058",
+    "pass": false,
+    "reason": [
+      "API错误 HTTP404 - {\"error\":{\"message\":\"模型 claude-haiku-4-5-20251001 未开放调用当前调用方式\",\"type\":\"not_found\"},\"type\":\"error\"}\n"
+    ]
+  },
+  {
+    "id": "2808510",
+    "pass": false,
+    "reason": [
+      "API错误 HTTP404 - {\"error\":{\"message\":\"模型 claude-haiku-4-5-20251001 未开放调用当前调用方式\",\"type\":\"not_found\"},\"type\":\"error\"}\n"
+    ]
+  },
+  {
+    "id": "2808450",
+    "pass": false,
+    "reason": [
+      "API错误 HTTP404 - {\"error\":{\"message\":\"模型 claude-haiku-4-5-20251001 未开放调用当前调用方式\",\"type\":\"not_found\"},\"type\":\"error\"}\n"
+    ]
+  },
+  {
+    "id": "2808828",
+    "pass": false,
+    "reason": [
+      "API错误 HTTP404 - {\"error\":{\"message\":\"模型 claude-haiku-4-5-20251001 未开放调用当前调用方式\",\"type\":\"not_found\"},\"type\":\"error\"}\n"
+    ]
+  },
+  {
+    "id": "2808614",
+    "pass": false,
+    "reason": [
+      "API错误 HTTP404 - {\"error\":{\"message\":\"模型 claude-haiku-4-5-20251001 未开放调用当前调用方式\",\"type\":\"not_found\"},\"type\":\"error\"}\n"
+    ]
+  },
+  {
+    "id": "2809093",
+    "pass": false,
+    "reason": [
+      "API错误 HTTP404 - {\"error\":{\"message\":\"模型 claude-haiku-4-5-20251001 未开放调用当前调用方式\",\"type\":\"not_found\"},\"type\":\"error\"}\n"
+    ]
+  },
+  {
+    "id": "2809523",
+    "pass": false,
+    "reason": [
+      "API错误 HTTP404 - {\"error\":{\"message\":\"模型 claude-haiku-4-5-20251001 未开放调用当前调用方式\",\"type\":\"not_found\"},\"type\":\"error\"}\n"
+    ]
+  },
+  {
+    "id": "2809522",
+    "pass": false,
+    "reason": [
+      "API错误 HTTP404 - {\"error\":{\"message\":\"模型 claude-haiku-4-5-20251001 未开放调用当前调用方式\",\"type\":\"not_found\"},\"type\":\"error\"}\n"
+    ]
+  },
+  {
+    "id": "2809910",
+    "pass": false,
+    "reason": [
+      "API错误 HTTP404 - {\"error\":{\"message\":\"模型 claude-haiku-4-5-20251001 未开放调用当前调用方式\",\"type\":\"not_found\"},\"type\":\"error\"}\n"
+    ]
+  },
+  {
+    "id": "2809912",
+    "pass": false,
+    "reason": [
+      "API错误 HTTP404 - {\"error\":{\"message\":\"模型 claude-haiku-4-5-20251001 未开放调用当前调用方式\",\"type\":\"not_found\"},\"type\":\"error\"}\n"
+    ]
+  },
+  {
+    "id": "2809860",
+    "pass": false,
+    "reason": [
+      "API错误 HTTP404 - {\"error\":{\"message\":\"模型 claude-haiku-4-5-20251001 未开放调用当前调用方式\",\"type\":\"not_found\"},\"type\":\"error\"}\n"
+    ]
+  },
+  {
+    "id": "2809680",
+    "pass": false,
+    "reason": [
+      "API错误 HTTP404 - {\"error\":{\"message\":\"模型 claude-haiku-4-5-20251001 未开放调用当前调用方式\",\"type\":\"not_found\"},\"type\":\"error\"}\n"
+    ]
+  },
+  {
+    "id": "2810027",
+    "pass": false,
+    "reason": [
+      "API错误 HTTP404 - {\"error\":{\"message\":\"模型 claude-haiku-4-5-20251001 未开放调用当前调用方式\",\"type\":\"not_found\"},\"type\":\"error\"}\n"
+    ]
+  },
+  {
+    "id": "2810028",
+    "pass": false,
+    "reason": [
+      "API错误 HTTP404 - {\"error\":{\"message\":\"模型 claude-haiku-4-5-20251001 未开放调用当前调用方式\",\"type\":\"not_found\"},\"type\":\"error\"}\n"
+    ]
+  },
+  {
+    "id": "2810026",
+    "pass": false,
+    "reason": [
+      "API错误 HTTP404 - {\"error\":{\"message\":\"模型 claude-haiku-4-5-20251001 未开放调用当前调用方式\",\"type\":\"not_found\"},\"type\":\"error\"}\n"
+    ]
+  },
+  {
+    "id": "2810043",
+    "pass": false,
+    "reason": [
+      "API错误 HTTP404 - {\"error\":{\"message\":\"模型 claude-haiku-4-5-20251001 未开放调用当前调用方式\",\"type\":\"not_found\"},\"type\":\"error\"}\n"
+    ]
+  },
+  {
+    "id": "2809006",
+    "pass": false,
+    "reason": [
+      "API错误 HTTP404 - {\"error\":{\"message\":\"模型 claude-haiku-4-5-20251001 未开放调用当前调用方式\",\"type\":\"not_found\"},\"type\":\"error\"}\n"
+    ]
+  },
+  {
+    "id": "2809005",
+    "pass": false,
+    "reason": [
+      "API错误 HTTP404 - {\"error\":{\"message\":\"模型 claude-haiku-4-5-20251001 未开放调用当前调用方式\",\"type\":\"not_found\"},\"type\":\"error\"}\n"
+    ]
+  },
+  {
+    "id": "2810849",
+    "pass": false,
+    "reason": [
+      "API错误 HTTP404 - {\"error\":{\"message\":\"模型 claude-haiku-4-5-20251001 未开放调用当前调用方式\",\"type\":\"not_found\"},\"type\":\"error\"}\n"
+    ]
+  },
+  {
+    "id": "2810850",
+    "pass": false,
+    "reason": [
+      "API错误 HTTP404 - {\"error\":{\"message\":\"模型 claude-haiku-4-5-20251001 未开放调用当前调用方式\",\"type\":\"not_found\"},\"type\":\"error\"}\n"
+    ]
+  },
+  {
+    "id": "2810851",
+    "pass": false,
+    "reason": [
+      "API错误 HTTP404 - {\"error\":{\"message\":\"模型 claude-haiku-4-5-20251001 未开放调用当前调用方式\",\"type\":\"not_found\"},\"type\":\"error\"}\n"
+    ]
+  },
+  {
+    "id": "2810848",
+    "pass": false,
+    "reason": [
+      "API错误 HTTP404 - {\"error\":{\"message\":\"模型 claude-haiku-4-5-20251001 未开放调用当前调用方式\",\"type\":\"not_found\"},\"type\":\"error\"}\n"
+    ]
+  },
+  {
+    "id": "2810776",
+    "pass": false,
+    "reason": [
+      "API错误 HTTP404 - {\"error\":{\"message\":\"模型 claude-haiku-4-5-20251001 未开放调用当前调用方式\",\"type\":\"not_found\"},\"type\":\"error\"}\n"
+    ]
+  },
+  {
+    "id": "2810775",
+    "pass": false,
+    "reason": [
+      "API错误 HTTP404 - {\"error\":{\"message\":\"模型 claude-haiku-4-5-20251001 未开放调用当前调用方式\",\"type\":\"not_found\"},\"type\":\"error\"}\n"
+    ]
+  },
+  {
+    "id": "2811392",
+    "pass": false,
+    "reason": [
+      "API错误 HTTP404 - {\"error\":{\"message\":\"模型 claude-haiku-4-5-20251001 未开放调用当前调用方式\",\"type\":\"not_found\"},\"type\":\"error\"}\n"
+    ]
+  },
+  {
+    "id": "2810778",
+    "pass": false,
+    "reason": [
+      "API错误 HTTP404 - {\"error\":{\"message\":\"模型 claude-haiku-4-5-20251001 未开放调用当前调用方式\",\"type\":\"not_found\"},\"type\":\"error\"}\n"
+    ]
+  },
+  {
+    "id": "2810779",
+    "pass": false,
+    "reason": [
+      "API错误 HTTP404 - {\"error\":{\"message\":\"模型 claude-haiku-4-5-20251001 未开放调用当前调用方式\",\"type\":\"not_found\"},\"type\":\"error\"}\n"
+    ]
+  },
+  {
+    "id": "2810862",
+    "pass": false,
+    "reason": [
+      "API错误 HTTP404 - {\"error\":{\"message\":\"模型 claude-haiku-4-5-20251001 未开放调用当前调用方式\",\"type\":\"not_found\"},\"type\":\"error\"}\n"
+    ]
+  },
+  {
+    "id": "2810729",
+    "pass": false,
+    "reason": [
+      "API错误 HTTP404 - {\"error\":{\"message\":\"模型 claude-haiku-4-5-20251001 未开放调用当前调用方式\",\"type\":\"not_found\"},\"type\":\"error\"}\n"
+    ]
+  },
+  {
+    "id": "2810740",
+    "pass": false,
+    "reason": [
+      "API错误 HTTP404 - {\"error\":{\"message\":\"模型 claude-haiku-4-5-20251001 未开放调用当前调用方式\",\"type\":\"not_found\"},\"type\":\"error\"}\n"
+    ]
+  }
+]

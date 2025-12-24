@@ -1,0 +1,2793 @@
+[
+  {
+    "business_order_id": "3890099294",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3889959568",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3889909374",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3890089032",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "底部定制英文应为“The Cavanaghs”，稿件图显示为“The Cavanaghs Family”，文本内容不一致"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3895830557",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895701497",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3890973852",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3890883766",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897338757",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3889572640",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891511086",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891516346",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891125682",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897665315",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893883553",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891409462",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898351463",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: {'error': {'message': 'Timeout while downloading https://partner-esa.vimidiy.com/partner.SopService/ShowImage?id=33379dd9ecf800ad7ae3235644aaf8fc46c845b7.', 'type': 'invalid_request_error', 'param': 'url', 'code': 'invalid_value'}}"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3898823725",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899276217",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891208876",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: {'error': {'message': 'Timeout while downloading https://partner-esa.vimidiy.com/partner.SopService/ShowImage?id=f984a7cc1c743647db88709f1a903982f7814b91.', 'type': 'invalid_request_error', 'param': 'url', 'code': 'invalid_value'}}"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3891225214",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891230800",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897982769",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891212156",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891230800",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891212996",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891418718",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897720347",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891218356",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891680980",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891433088",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898341599",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897634553",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897685167",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897951329",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897766899",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891459952",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897841123",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891374484",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897857415",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898227317",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891510378",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898227317",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898820005",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898542533",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891647484",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898235819",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891597196",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891597196",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899035481",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897731887",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894522469",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898443511",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891150660",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898635141",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898209267",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892683640",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892002414",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892106768",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898507655",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891542800",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "稿件图未体现定制“名字”（仅有Listening/Speaking等技能词与底部Skills Builder）"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3899266251",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898256211",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891975548",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899439597",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895882451",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898799529",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892203138",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891763764",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896064535",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892751326",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892683640",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898247411",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899289775",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3889932832",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "稿件图未体现透明亚克力圆形挂件的产品形式（未见圆形挂件外轮廓/透明底）",
+      "稿件图未体现金色挂绳与带盒子要求",
+      "画面存在大面积青绿色实底背景，不符合透明挂件应为透明底的表现"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3891665694",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898853607",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "定制名字不一致：需求为“Addilyn”，稿件图中显示为“Addiliyn”（拼写错误）"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3898853607",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898853607",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892748504",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892371942",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892748504",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891843276",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "底部定制英文不一致：要求“The De’Abreu Family”，稿件图为“The De'Abreu Family”（引号/撇号字符不同）"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3892874258",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3889060328",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894151994",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901310907",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900094899",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901057627",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900356855",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894012278",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899927723",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893032034",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900013393",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901104759",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899954243",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900033905",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892920546",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892920546",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893572896",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893484828",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894066234",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893094230",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900009103",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894105652",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: {'error': {'message': 'Timeout while downloading https://partner-esa.vimidiy.com/partner.SopService/ShowImage?id=2a41b15f3c6e4a52ce3c9cd21c153b57e4e6308c.', 'type': 'invalid_request_error', 'param': 'url', 'code': 'invalid_value'}}"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3900449353",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898821193",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: {'error': {'message': 'Timeout while downloading https://partner-esa.vimidiy.com/partner.SopService/ShowImage?id=33379dd9ecf800ad7ae3235644aaf8fc46c845b7.', 'type': 'invalid_request_error', 'param': 'url', 'code': 'invalid_value'}}"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3898860985",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899804601",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892917306",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894235786",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901345661",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900520883",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899791249",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898258541",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3889524109",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3885815175",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893200250",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892925712",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900151971",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891800132",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900151971",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893404404",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899827145",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893285274",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900186163",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893770992",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893409604",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899842225",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893044638",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900242539",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900018259",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894588185",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901560623",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896252387",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "定制姓名细节不符：要求为“Gian B.”，稿件图显示为“Gian B”（缺少句点）",
+      "定制姓名细节不符：要求为“Gian P.”，稿件图显示为“Gian P”（缺少句点）"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3901053429",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894076832",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893342300",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894076832",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894076832",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894076832",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893748162",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901252059",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894326864",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894326864",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894326864",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893481122",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901254407",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900671685",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893646052",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901112433",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894700788",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893231172",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893708634",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893708634",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900208489",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900859703",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893772784",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893260966",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901011995",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "稿件图包含年份“2025”，设计要求为不要年份"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3894271230",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893368420",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3875738390",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900290707",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898316475",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3885088074",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895010920",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895362394",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901835439",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894773722",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "符合要求：款式2（树下有礼物），无年份；名字为Paul、Sarah、Ella、Hannah、Monty；底部文字为“Millington Family”且为红色"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901840543",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3902014289",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3903210809",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895170354",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894928220",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901903395",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3902078169",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3902225587",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3902026353",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3903014353",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3903392851",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3903323305",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901997531",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3903408211",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "稿件图未体现“水晶玻璃圆形挂件”的圆形成品外轮廓/玻璃挂件效果",
+      "稿件图未体现“配白色丝带、带礼盒”的要求（无白色丝带与礼盒元素）"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3902823429",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3902271923",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894806066",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893990474",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894996096",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895048760",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3903058455",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895249454",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895620536",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895779298",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895551640",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3902890661",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894867200",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: {'error': {'message': 'Timeout while downloading https://s3.cn-north-1.amazonaws.com.cn/s3.diyway.com/design/bc25943e48cca159e80ddfc4201313a9.png.', 'type': 'invalid_request_error', 'param': 'url', 'code': 'invalid_value'}}"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3902733813",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: {'error': {'message': 'Timeout while downloading https://s3.cn-north-1.amazonaws.com.cn/s3.diyway.com/design/9e687e58689db6eff23ed39206d4ada6.png.', 'type': 'invalid_request_error', 'param': 'url', 'code': 'invalid_value'}}"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3903231339",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895873108",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895357008",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3903082273",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895359666",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3902058071",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895489300",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904093883",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3878957689",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3902401425",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3903554791",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894989238",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3903584087",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895126000",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3903462461",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3903820919",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896363412",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896230442",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3902952365",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895800876",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895873976",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3885566896",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "定制要求明确“不要年份”，但稿件图中出现了年份“2025”"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3904828409",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3903864293",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896429312",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905530827",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897903364",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896772278",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904432811",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904434165",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896701628",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904983337",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "定制内容要求包含“Buddy(爪印图案)”，稿件图中Buddy对应位置未体现爪印图案"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3884827846",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905438955",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897356842",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904345247",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904357221",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3885423352",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "要求不要年份，但稿件图底部出现“2025”年份"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3896366472",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3886107806",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3886107806",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904375597",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896823032",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905648135",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: {'error': {'message': 'Timeout while downloading https://s3.cn-north-1.amazonaws.com.cn/s3.diyway.com/design/d9ab4fc2cd336ab8daaf37601797402f.png.', 'type': 'invalid_request_error', 'param': 'url', 'code': 'invalid_value'}}"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3905649213",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: {'error': {'message': 'Timeout while downloading https://partner-esa.vimidiy.com/partner.SopService/ShowImage?id=c4eafefdd54c0fc7dd6bd6fa50e4514606e64683.', 'type': 'invalid_request_error', 'param': 'url', 'code': 'invalid_value'}}"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3896832154",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897116964",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: {'error': {'message': 'Timeout while downloading https://partner-esa.vimidiy.com/partner.SopService/ShowImage?id=33379dd9ecf800ad7ae3235644aaf8fc46c845b7.', 'type': 'invalid_request_error', 'param': 'url', 'code': 'invalid_value'}}"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3905717851",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905313259",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898044868",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904285347",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904689531",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "年份不符合定制要求：要求为“2023”，稿件图显示为“2025”"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3903729675",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3903729675",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905583647",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905042085",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904424445",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904202917",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896853874",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904476275",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: {'error': {'message': 'Timeout while downloading https://s3.cn-north-1.amazonaws.com.cn/s3.diyway.com/design/1b329fad769983303fb8e4939c970fa3.png.', 'type': 'invalid_request_error', 'param': 'url', 'code': 'invalid_value'}}"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3897055896",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: {'error': {'message': 'Timeout while downloading https://s3.cn-north-1.amazonaws.com.cn/s3.diyway.com/design/8d71c1b1e6583b4fb0fe3d78c2b7be1d.png.', 'type': 'invalid_request_error', 'param': 'url', 'code': 'invalid_value'}}"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3898318438",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: {'error': {'message': 'Timeout while downloading https://partner-esa.vimidiy.com/partner.SopService/ShowImage?id=33379dd9ecf800ad7ae3235644aaf8fc46c845b7.', 'type': 'invalid_request_error', 'param': 'url', 'code': 'invalid_value'}}"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3904241225",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904009213",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906091349",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904241225",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906091349",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906091349",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896915828",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904514033",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904527555",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: {'error': {'message': 'Timeout while downloading https://partner-esa.vimidiy.com/partner.SopService/ShowImage?id=33379dd9ecf800ad7ae3235644aaf8fc46c845b7.', 'type': 'invalid_request_error', 'param': 'url', 'code': 'invalid_value'}}"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3897192938",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897055896",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905298103",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897324024",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904677691",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904521787",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905315989",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904530041",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906294455",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "定制内容要求“Mickey (爪印图案)”，稿件图中“Mickey”标牌未看到爪印图案"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3906294455",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905794877",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905075801",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905087017",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897702990",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905574579",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897461744",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898408458",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897494362",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897931138",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905189675",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897793980",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905389449",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905094333",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904546795",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905231801",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898512278",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896080154",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898821858",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906487041",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897754934",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897764956",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897230714",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905162719",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898323898",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905824219",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898173856",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "定制内容不符合：名字列表应为 Andy、Sam、Brooke、Wyatt、Bailey(爪印)、London(爪印)、Moose(爪印)，稿件中未出现“Moose”，且多出现一个“London”"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3905983237",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: {'error': {'message': 'Error while downloading https://s3.cn-north-1.amazonaws.com.cn/s3.diyway.com/design/aee537346bec0c9d4fbaf5b0979e10f2.png.', 'type': 'invalid_request_error', 'param': 'url', 'code': 'invalid_value'}}"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3898277096",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: {'error': {'message': 'Timeout while downloading https://s3.cn-north-1.amazonaws.com.cn/s3.diyway.com/design/1537c96c46296f0cf1be024f7b3c3e89.png.', 'type': 'invalid_request_error', 'param': 'url', 'code': 'invalid_value'}}"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3898894894",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "定制内容不符：Sampson要求“爪加爪印”（应有两种爪标识），稿件图中仅显示一个爪印图标"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3905574097",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905589497",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "稿件图未体现“水晶玻璃圆形挂件”的圆形挂件外观（当前为矩形画面）",
+      "稿件图未体现“配白色丝带”的白色丝带",
+      "稿件图未体现“带礼盒”礼盒"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3903996679",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905456389",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898008574",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897742065",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896795564",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894813502",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896972224",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897780291",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3902329089",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896143668",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893001586",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906094277",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898513002",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906518363",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895485032",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898860376",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898860376",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899128484",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893281648",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893161030",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897982978",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898116653",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894903480",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895616738",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901587131",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901587131",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893842517",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893909900",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905967281",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "年份不符合：要求为“2021”，稿件图显示为“2025”"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3899992063",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905670517",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906698075",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898050606",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904262605",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895681202",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905817465",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3907459989",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3907459989",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898393062",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905404629",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899726450",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899352484",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906081015",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906531093",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898727598",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898862284",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906523485",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905875253",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906618365",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3907771479",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906922699",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899151300",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906922699",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906465985",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904451717",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899146118",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "稿件图未体现“配白色丝带”要求（顶部无白色丝带/挂绳）",
+      "稿件图未体现“带礼盒”要求（未展示礼盒元素）"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3899636646",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905188949",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898898582",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3907407375",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906608847",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3907476471",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900013136",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899530206",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: {'error': {'message': 'Timeout while downloading https://partner-esa.vimidiy.com/partner.SopService/ShowImage?id=33379dd9ecf800ad7ae3235644aaf8fc46c845b7.', 'type': 'invalid_request_error', 'param': 'url', 'code': 'invalid_value'}}"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3906751653",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: {'error': {'message': 'Timeout while downloading https://partner-esa.vimidiy.com/partner.SopService/ShowImage?id=ba826295d326e1cc3b77abb08e4ed42d7ff513e1.', 'type': 'invalid_request_error', 'param': 'url', 'code': 'invalid_value'}}"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3906751653",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906602647",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906795507",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906751653",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3907973147",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3908685115",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3908587621",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3907897325",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3908663467",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899597028",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [],
+    "status": "一致✅"
+  }
+]

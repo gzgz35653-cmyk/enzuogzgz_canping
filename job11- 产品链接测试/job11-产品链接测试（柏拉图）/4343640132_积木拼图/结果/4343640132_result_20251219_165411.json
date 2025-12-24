@@ -1,0 +1,789 @@
+[
+  {
+    "business_order_id": "3892663021",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3887058708",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891839817",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求（有手柄孔位、有印花）及颜色方案（Color 3）均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893087147",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "设计要求不需要手柄，但稿件图中字母留有手柄孔位"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3886948778",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求（手柄、印花）以及颜色方案均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3886948778",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896072445",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求及颜色方案满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3889632900",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求（手柄、印花、支架）及颜色方案均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895790409",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求（手柄、印花）、颜色方案均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3889954090",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896072445",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求、印花及颜色方案均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897012179",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求（手柄、印花、背后印字）及颜色方案均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897362751",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求（手柄、印花）、颜色方案均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891077676",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求、颜色方案满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897351873",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897351873",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3890908376",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "JSON解析失败: Extra data: line 1 column 2 (char 1)"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3893234049",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求（手柄、印花）、背后印字及颜色方案均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895464159",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3887920238",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "设计要求需要手柄，稿件线稿图中无手柄孔位设计"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3895097309",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "名字字符数超出要求范围"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3890720696",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897216281",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求（手柄、印花）及颜色方案均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891025690",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3889180432",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "稿件图中字母颜色方案与Color 5不一致，第4个字母颜色应为绿色，实际为黄色"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3896294321",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896294321",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898302283",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897763825",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求（无手柄、有印花）以及颜色方案（Color 3）均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3884197532",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "颜色方案与款式图Color 2不一致，字母颜色未按交替规律排列（末尾字母应为粉色）",
+      "工厂反馈稿件格式错误，未进行转曲处理"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3899329367",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897872357",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求（有手柄孔位及印花）以及颜色方案均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891415384",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891766462",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字ANYA、字符数、背后印字内容、手柄孔位设计、印花设计及颜色方案3均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891781248",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求（手柄、印花）以及颜色方案均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898782175",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求、印花及颜色方案均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905592483",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求（手柄、印花、背后印字）及颜色方案均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3903162259",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求及颜色方案均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894388540",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求（手柄、印花）及颜色方案均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3902803919",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求、印花及颜色方案均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896007960",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求（手柄、印花）及颜色方案均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905010431",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求（手柄、印花）、颜色方案及背后印字内容均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897520628",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求（手柄、印花）及颜色方案均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897520628",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字为JASPER，字符数符合要求",
+      "稿件图底板包含印花设计",
+      "稿件线稿图中包含手柄孔位设计，满足手柄要求",
+      "颜色方案与款式图中的Color 6一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897636982",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求（手柄与印花）、颜色方案及背后印字内容均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3903923523",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求（手柄、印花）、颜色方案均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893253784",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求（手柄、印花）以及颜色方案均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900772053",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求（手柄孔位、印花）及颜色方案均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895719026",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "设计要求需要手柄，稿件线稿图中无孔洞设计"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3902817155",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900913419",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "稿件图中的颜色方案与设计要求的Color 5不一致（Color 5序列应为粉、白、蓝、黄、浅蓝、粉、白，稿件中颜色序列为粉、浅蓝、黄、黄、浅蓝、粉、白）"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3895617830",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求（手柄、印花）、颜色方案及背后印字内容均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3903799969",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900682611",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求（手柄、印花）、颜色方案及背后印字内容均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901615697",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3903249111",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求（手柄和印花）及颜色方案均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895719026",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求（手柄、印花）及颜色方案均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3902673971",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求（手柄孔位、印花）及颜色方案均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3902817155",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "稿件图中颜色方案与Color 2不符，字母I和L均为粉色，未遵循交替配色规律"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3903799969",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求（手柄、印花）及颜色方案均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3903768233",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900033953",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求、颜色方案及背后印字内容均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900913419",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "设计要求需要手柄，稿件图中字母无手柄孔位设计"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3894361150",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、背雕内容、颜色方案（Color 2）、印花及手柄孔位设计均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3903799969",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求（手柄、印花）、颜色方案均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3902564717",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、配件要求（无手柄、有印花）及颜色方案（Color 3）均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905702715",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求（手柄、印花）及颜色方案均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905477385",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求及颜色方案均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896704906",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求（手柄、印花）、颜色方案均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897165380",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "设计要求需要印花，但稿件图中底板未显示印花设计"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3906438045",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求（无手柄、有印花）及颜色方案均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899587790",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求（无手柄、有印花）及颜色方案（Color 3）均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898562624",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "稿件图颜色方案与款式图Color 2不符，字母E和R的颜色顺序错误，未按粉白交替排列"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3906446051",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "稿件图中字母颜色排列与款式图Color 2不一致，Color 2应为粉白交替排列，稿件中字母I（粉色）和E（白色）的颜色排列错误，应分别为I（白色）和E（粉色）"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3899513074",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求、颜色方案及背后印字内容均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899733128",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896446010",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906627319",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "名字字符数超出要求范围"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3907114105",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "设计要求需要手柄，稿件中无手柄设计（字母上无孔位）"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3906836733",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、颜色方案、背后印字及配件要求（手柄、印花）均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900314110",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "定制内容CHARLOTTE为9个字母，不符合10-12个字母的要求"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3900483598",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900465614",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3908584639",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897936500",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求（手柄、印花）、颜色方案及背后印字均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904005475",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求（手柄、印花）、颜色方案及背后印字内容均满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898465294",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图名字、字符数、配件要求（手柄、印花）、颜色方案及背后印字均满足设计要求"
+    ],
+    "status": "一致✅"
+  }
+]

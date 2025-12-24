@@ -1,0 +1,175 @@
+{
+  "test_time": "2025-12-23 18:15:06",
+  "model_type": "Claude",
+  "summary": {
+    "total_tests": 5,
+    "successful_tests": 5,
+    "failed_tests": 0
+  },
+  "results_by_test_case": {
+    "类别101": [
+      {
+        "model": "Claude-Opus-4.5-20251101",
+        "test_case": "类别101",
+        "status": "success",
+        "output_file": "C:\\enzuoproject\\vime-try-产品拍照审核\\产品测试（母体ID）\\模型测试结果\\Claude\\类别101_Claude_Opus_4.5_20251101_results.json",
+        "stats": {
+          "total": 50,
+          "pass_count": 0,
+          "fail_count": 50,
+          "pass_rate": 0.0,
+          "accuracy": 0.0,
+          "consistent_count": 0,
+          "elapsed_time": 150.02,
+          "avg_time_per_case": 3.0
+        }
+      },
+      {
+        "model": "Claude-Opus-4.5",
+        "test_case": "类别101",
+        "status": "success",
+        "output_file": "C:\\enzuoproject\\vime-try-产品拍照审核\\产品测试（母体ID）\\模型测试结果\\Claude\\类别101_Claude_Opus_4.5_results.json",
+        "stats": {
+          "total": 50,
+          "pass_count": 0,
+          "fail_count": 50,
+          "pass_rate": 0.0,
+          "accuracy": 0.0,
+          "consistent_count": 0,
+          "elapsed_time": 149.42,
+          "avg_time_per_case": 2.99
+        }
+      },
+      {
+        "model": "Claude-Sonnet-4.5-20250929",
+        "test_case": "类别101",
+        "status": "success",
+        "output_file": "C:\\enzuoproject\\vime-try-产品拍照审核\\产品测试（母体ID）\\模型测试结果\\Claude\\类别101_Claude_Sonnet_4.5_20250929_results.json",
+        "stats": {
+          "total": 50,
+          "pass_count": 0,
+          "fail_count": 50,
+          "pass_rate": 0.0,
+          "accuracy": 0.0,
+          "consistent_count": 0,
+          "elapsed_time": 149.33,
+          "avg_time_per_case": 2.99
+        }
+      },
+      {
+        "model": "Claude-Sonnet-4.5",
+        "test_case": "类别101",
+        "status": "success",
+        "output_file": "C:\\enzuoproject\\vime-try-产品拍照审核\\产品测试（母体ID）\\模型测试结果\\Claude\\类别101_Claude_Sonnet_4.5_results.json",
+        "stats": {
+          "total": 50,
+          "pass_count": 0,
+          "fail_count": 50,
+          "pass_rate": 0.0,
+          "accuracy": 0.0,
+          "consistent_count": 0,
+          "elapsed_time": 153.75,
+          "avg_time_per_case": 3.08
+        }
+      },
+      {
+        "model": "Claude-Haiku-4.5-20251001",
+        "test_case": "类别101",
+        "status": "success",
+        "output_file": "C:\\enzuoproject\\vime-try-产品拍照审核\\产品测试（母体ID）\\模型测试结果\\Claude\\类别101_Claude_Haiku_4.5_20251001_results.json",
+        "stats": {
+          "total": 50,
+          "pass_count": 0,
+          "fail_count": 50,
+          "pass_rate": 0.0,
+          "accuracy": 0.0,
+          "consistent_count": 0,
+          "elapsed_time": 153.67,
+          "avg_time_per_case": 3.07
+        }
+      }
+    ]
+  },
+  "all_results": [
+    {
+      "model": "Claude-Opus-4.5-20251101",
+      "test_case": "类别101",
+      "status": "success",
+      "output_file": "C:\\enzuoproject\\vime-try-产品拍照审核\\产品测试（母体ID）\\模型测试结果\\Claude\\类别101_Claude_Opus_4.5_20251101_results.json",
+      "stats": {
+        "total": 50,
+        "pass_count": 0,
+        "fail_count": 50,
+        "pass_rate": 0.0,
+        "accuracy": 0.0,
+        "consistent_count": 0,
+        "elapsed_time": 150.02,
+        "avg_time_per_case": 3.0
+      }
+    },
+    {
+      "model": "Claude-Opus-4.5",
+      "test_case": "类别101",
+      "status": "success",
+      "output_file": "C:\\enzuoproject\\vime-try-产品拍照审核\\产品测试（母体ID）\\模型测试结果\\Claude\\类别101_Claude_Opus_4.5_results.json",
+      "stats": {
+        "total": 50,
+        "pass_count": 0,
+        "fail_count": 50,
+        "pass_rate": 0.0,
+        "accuracy": 0.0,
+        "consistent_count": 0,
+        "elapsed_time": 149.42,
+        "avg_time_per_case": 2.99
+      }
+    },
+    {
+      "model": "Claude-Sonnet-4.5-20250929",
+      "test_case": "类别101",
+      "status": "success",
+      "output_file": "C:\\enzuoproject\\vime-try-产品拍照审核\\产品测试（母体ID）\\模型测试结果\\Claude\\类别101_Claude_Sonnet_4.5_20250929_results.json",
+      "stats": {
+        "total": 50,
+        "pass_count": 0,
+        "fail_count": 50,
+        "pass_rate": 0.0,
+        "accuracy": 0.0,
+        "consistent_count": 0,
+        "elapsed_time": 149.33,
+        "avg_time_per_case": 2.99
+      }
+    },
+    {
+      "model": "Claude-Sonnet-4.5",
+      "test_case": "类别101",
+      "status": "success",
+      "output_file": "C:\\enzuoproject\\vime-try-产品拍照审核\\产品测试（母体ID）\\模型测试结果\\Claude\\类别101_Claude_Sonnet_4.5_results.json",
+      "stats": {
+        "total": 50,
+        "pass_count": 0,
+        "fail_count": 50,
+        "pass_rate": 0.0,
+        "accuracy": 0.0,
+        "consistent_count": 0,
+        "elapsed_time": 153.75,
+        "avg_time_per_case": 3.08
+      }
+    },
+    {
+      "model": "Claude-Haiku-4.5-20251001",
+      "test_case": "类别101",
+      "status": "success",
+      "output_file": "C:\\enzuoproject\\vime-try-产品拍照审核\\产品测试（母体ID）\\模型测试结果\\Claude\\类别101_Claude_Haiku_4.5_20251001_results.json",
+      "stats": {
+        "total": 50,
+        "pass_count": 0,
+        "fail_count": 50,
+        "pass_rate": 0.0,
+        "accuracy": 0.0,
+        "consistent_count": 0,
+        "elapsed_time": 153.67,
+        "avg_time_per_case": 3.07
+      }
+    }
+  ]
+}

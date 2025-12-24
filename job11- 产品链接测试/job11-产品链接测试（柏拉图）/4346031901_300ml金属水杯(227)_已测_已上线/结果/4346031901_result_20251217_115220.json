@@ -1,0 +1,2412 @@
+[
+  {
+    "business_order_id": "3890093488",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式为#1，与设计要求一致",
+      "定制文字颜色为白色，符合设计要求",
+      "定制文字位于图案中间位置，符合设计要求",
+      "定制文字内容为“Mrs. Johnson”，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3890210360",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式#7，仅底部名字作修改",
+      "底部定制名字为Axsa且为黑色，位置正确，文字无缺漏或错误"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3890093488",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式#1铅笔图案，符合款式要求",
+      "定制文字为白色，位置在图案中间，符合要求",
+      "定制文字内容为\"Mrs. Drape\"，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3890093488",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式#1铅笔图案",
+      "定制文字为白色，位置在图案中间",
+      "定制文字内容为Mrs. Gillespie，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895056301",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用的图案为打开的书本和花朵，与款式图中#7款式一致",
+      "顶部文字为“Inspire Motivate Empower”，底部文字为“Ms Hazel”，位置分别在图案上方和下方且文字内容无缺失或错误",
+      "稿件图中文字颜色为黑色，符合设计要求“字：黑色”"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891002512",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图图案为打开的书本加花束，与款式图中#7款式一致",
+      "底部仅添加黑色定制文字“Jen”，位置在底部居中，满足“只修改底部名字”的要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891002512",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式#4苹果文具图案，名字位于图案中间，文字为白色，定制内容“Pam”拼写准确，均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891002512",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用款式图中#7款式设计，与设计要求一致",
+      "底部定制文字位置在图案下方，颜色为黑色，内容为Mrs. Chaput，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891002512",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用的图案与款式图中#6款一致（彩虹铅笔+爱心+苹果组合）",
+      "定制文字内容为“Cassey”，拼写完整无错字",
+      "定制文字为黑色且位于图案下方，位置与款式示意及设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891002512",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式为#1，与设计要求一致",
+      "定制文字内容为\"Megan\"，无漏字错字",
+      "定制文字颜色为黑色，位置在图案中间，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897365377",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用的图案与款式图中#5款式一致",
+      "定制文字为黑色，位置在图案下方，符合要求",
+      "定制文字内容为“Mrs. Logan”，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892233808",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式为款式#1，名字位于图案中间",
+      "定制文字颜色为黑色或近似黑色，符合要求",
+      "定制文字内容为“Miss Allen”，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892233808",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式#4，定制文字Mrs Hamill为白色且位于图案中间，整体设计与要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898993451",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为款式#1样式，定制文字为黑色“Mrs. Fontenot”，位置在图案中间且文字内容完整无误，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897948173",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式#7图案",
+      "定制文字为黑色且位于底部位置",
+      "定制文字内容为\"Ms. Gander\"，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897888195",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式#5设计，与设计要求一致",
+      "定制文字为黑色且位于图案下方，位置合理",
+      "定制文字内容为\"Mrs. McAllister\"，无漏字、错字或多余文字"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897918169",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用款式#4图案（苹果+文具），符合款式设计要求",
+      "定制文字为白色，位置在图案中间，符合设计说明",
+      "定制文字内容为Mrs. Gail，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897898653",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: {'error': {'message': 'Timeout while downloading https://partner-esa.vimidiy.com/partner.SopService/ShowImage?id=0ef6e1e9fdd65eba87aecd264ba49208d37948d6.', 'type': 'invalid_request_error', 'param': 'url', 'code': 'invalid_value'}}"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3897898653",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式为#4，符合设计要求",
+      "定制文字颜色为白色且位于图案中间位置",
+      "定制文字内容为“Ms. Desrochers”，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897365377",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图中图案与款式图中#6款式一致",
+      "定制文字内容为“Mrs. Pai”，无少字或多字，拼写正确",
+      "定制文字颜色为黑色，符合设计要求",
+      "定制文字位于图案下方居中位置，符合款式设计位置要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891562438",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式#1的铅笔图案布局，符合款式要求",
+      "定制文字内容为“Miss Snowden”，无缺字、错字或多字",
+      "定制文字颜色为黑色且位于图案中间位置，符合设计说明"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898540799",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式#1铅笔图案，整体款式符合要求",
+      "定制文字内容为“Mrs Jones”，与设计要求一致",
+      "定制文字位于图案中间横幅位置，满足位置要求",
+      "定制文字颜色为深色接近黑色，可视为黑色，符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891774228",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为款式图中第7款式，图案一致，仅底部名字做定制化修改",
+      "底部定制文字内容为“Ms. Cook”，位置在底部居中，文字为黑色，拼写完整无误，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899004183",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式#1图案设计",
+      "定制文字颜色为黑色，符合设计要求",
+      "定制文字内容为“Miss Costa”，且位于图案中间位置，符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892409416",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图所用图案与款式图中#5款式一致",
+      "稿件图中仅有图案无名字文字，符合“只定制图案，无名字”的要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892627484",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用款式图中#1的铅笔图案布局，与设计要求一致",
+      "定制文字“Ms. Felicita”拼写完整无误，无多字少字",
+      "文字颜色为黑色且位于图案中间位置，符合“名字在图案中间”的要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892627484",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "定制文字内容拼写错误，设计要求为“Ms. Seliana”，稿件图为“Ms. Seliama”"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3892409416",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图所用图案与款式图中款式#5一致",
+      "稿件图中无任何文字内容，符合只定制图案、无名字的设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892409416",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图图案与款式图#7一致，整体风格和元素匹配",
+      "保留了款式图上方英文短句，仅为模板固定文字",
+      "未添加任何人名等额外定制文字，符合“只定制图案，无名字”的要求",
+      "文字为黑色弧形排布在图案上方，位置与款式示意一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892409416",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图所用图案与款式图中#6款式一致",
+      "稿件图中仅有图案无额外定制文字，符合“只定制图案，无名字”的要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892409416",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用的图案为款式#8，与设计要求一致",
+      "稿件图中无任何名字或文字，仅为图案，符合“只定制图案，无名字”的要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892409416",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用的彩虹加书本及铅笔图案与款式图中第9款式一致",
+      "稿件图中没有添加任何文字内容，符合只定制图案、无名字的设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892409416",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用的图案与款式图中#2款一致",
+      "设计要求只定制图案无名字，稿件图中没有任何文字内容，符合定制要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892409416",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图的图案与款式图中款式#1一致",
+      "设计要求为只定制图案无名字，稿件图中未添加任何文字内容"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892409416",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图图案为款式图中#4苹果文具款式，符合设计要求",
+      "设计要求只定制图案无名字，稿件图中无任何定制文字"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895334541",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用的图案为款式#7，与设计要求一致，仅底部名字进行了修改",
+      "底部定制文字内容为Teacher Flor 🌺，文字颜色为黑色，位置在图案底部，均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891964256",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式图#7的图案",
+      "定制文字颜色为黑色，符合设计要求",
+      "定制文字位置在底部，符合只修改底部名字的要求",
+      "定制文字内容为Ms. Easter，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898598845",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用的心形教师元素设计与款式图中#3款式一致",
+      "定制文字为黑色，位于主图案下方居中，位置符合要求",
+      "定制文字内容为“Mrs. Margarit”，与设计要求完全一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891964256",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式#1图案，符合设计要求",
+      "定制文字“Ms. Bullock”内容正确、位于图案中间且文字颜色为黑色，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898598845",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式图#3的心形教师图案",
+      "定制文字为黑色，位置在图案下方居中",
+      "定制文字内容“Mrs. Armenuhi”与设计要求一致，无缺字或错字"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891964256",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式#4的苹果+文具图案",
+      "定制文字“Ms. Jordan”内容正确且无缺字错字",
+      "定制文字为白色并位于图案中间位置，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891964256",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图所用图案样式与款式图中#5一致",
+      "定制文字颜色为黑色，符合设计要求",
+      "定制文字内容为“Mrs. Harris”，无缺字错字，位置在图案下方，符合款式布局"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892820404",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用款式#7，与设计要求一致",
+      "定制文字为黑色，位于底部位置，符合要求“只修改底部名字”",
+      "定制文字内容为“Mrs Adams”，与设计要求完全一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891950686",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用的心形文具图案与款式图中#3款式一致",
+      "定制文字“Ms. Davies”内容正确、为黑色且位于图案下方位置合理，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891571400",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图为款式#1铅笔图案，符合款式要求",
+      "定制文字“Mrs. Mason”拼写完整无误，与设计要求一致",
+      "定制文字位于图案中间横幅内，位置正确",
+      "定制文字颜色为深色接近黑色，符合黑色文字要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898888281",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: {'error': {'message': 'Timeout while downloading https://partner-esa.vimidiy.com/partner.SopService/ShowImage?id=e76c1e80c1813873bf81ec751d5221a2ed46c2dd.', 'type': 'invalid_request_error', 'param': 'url', 'code': 'invalid_value'}}"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3891571400",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图图案为打开的书本与花束，与款式#7设计一致",
+      "底部仅定制名字为“Mrs. Jones”，文字为黑色且位置在底部中央，符合定制要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892671494",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "API错误 (HTTP 400)",
+      "详情: {'error': {'message': 'Timeout while downloading https://partner-esa.vimidiy.com/partner.SopService/ShowImage?id=1c34cd39f1d0caa7abd2a8b6ca3f23cda7a4e920.', 'type': 'invalid_request_error', 'param': 'url', 'code': 'invalid_value'}}"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3897962673",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用铅笔图案款式，符合款式#1设计，名字在图案中间位置",
+      "定制文字内容为“Miss Emiley”，与设计要求一致，无缺字或多字",
+      "定制文字为深色字体，整体效果符合黑色文字要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894337971",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用的图案款式为#8，与设计要求一致",
+      "定制文字“Maîtresse Émilie ❤️”内容完整无误，位置在图案下方且为黑色，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899542887",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "设计要求定制文字颜色为黑色，稿件图中文字为蓝色",
+      "设计要求定制内容为“Mrs. Follman”，稿件图为“Mrs. Jollman”且拼写不一致"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3897962673",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图图案与款式图#7一致，仅底部名字为可变项",
+      "定制文字颜色为黑色，位置在图案底部",
+      "底部定制文字内容为“Miss Terri”，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898856131",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式#1图案，符合设计要求",
+      "定制文字颜色为黑色，与设计要求一致",
+      "定制文字位于图案中间位置，符合“名字在图案中间”的要求",
+      "定制文字内容为“Mrs.Mitchell”，与设计要求完全一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893179938",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式#8图案，文字为黑色且位于图案中间，定制内容“Ms. Casey”无缺字错字"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893179938",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用的为款式#2图案（铅笔+蝴蝶结+苹果+纸张组合），与款式图一致",
+      "定制文字内容为“Mrs. Heather”，无缺字、多字或拼写错误",
+      "定制文字为黑色，位置在图案右侧纸张上且大小、位置参考附件图基本一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893516504",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式为#6，与设计要求一致",
+      "定制文字内容为“Mrs. Babich”，与设计要求一致",
+      "定制文字颜色为黑色，文字位于图案下方，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893179938",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用的图案为款式#2，整体构图与附件图一致",
+      "定制文字为黑色“Mrs. Whitney”，字符完整无误",
+      "文字位于图案右下方的纸张区域，位置和大小与附件参考基本一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893516504",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用款式#4，整体图案与款式图一致且名字位于图案中间位置",
+      "定制文字颜色为白色，符合设计要求中的文字颜色说明",
+      "定制文字内容为“Ms. Urich”，字符完整无增减和拼写错误"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899891647",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图主图案与款式图中款式#3一致",
+      "定制文字“Ms.Batten”内容正确，颜色为黑色且位置与款式#3示意一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893389848",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用款式#7，整体图案与款式图一致",
+      "定制文字位于底部名字位置，符合“只修改底部名字”的要求",
+      "定制文字内容为“Mrs. Kuehl”，文字为黑色且无少字、错字或多字"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900448443",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用款式#1铅笔图案，符合设计要求",
+      "定制文字内容为“Ms. Lipowski”，无缺字或错误",
+      "定制文字位于图案中间位置，符合要求",
+      "定制文字整体呈深色/接近黑色，满足“字：黑色”的要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893389848",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图图案与款式图中#5款式一致，符合款式设计要求",
+      "定制文字为黑色，位于主要图案下方居中，符合文字位置与颜色要求",
+      "稿件图中文字内容为“Mrs. Fallon”，与设计要求完全一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901193653",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用铅笔排布的款式图案，符合款式#1（名字在图案中间）要求",
+      "定制文字内容为“Mrs Wilkins”，与设计要求一致且无少字错字",
+      "定制文字为黑色，位置在图案中间横条上，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900448443",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图所用图案与款式图中的款式#7一致",
+      "定制文字位于图案底部位置，文字颜色为黑色，符合设计要求“字：黑色，只修改底部名字”",
+      "底部定制文字为“Mrs. Thompson”，与设计要求中的定制内容完全一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3890414644",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用款式图中#7款式（打开书本与花束的图案）",
+      "顶部弧形英文文字为白色，符合“顶部字体改变颜色为白色”的要求",
+      "底部名字文字为白色“Ms. Katt”，位置在图案下方，内容与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892951718",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式#1图案，符合设计要求",
+      "定制文字内容为“Miss Cooper”，与设计要求一致",
+      "定制文字为黑色，位置在图案中间，符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892199710",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式#7设计，符合款式要求",
+      "顶部弧形文字为白色字体，符合“顶部文本字体改为白色”的要求",
+      "底部名字为白色“Ms. Ponce”，文字内容与定制要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892986792",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用款式#1，名字位于图案中间",
+      "定制文字内容为“Mrs. Henry”，与设计要求一致",
+      "文字颜色为深色接近黑色，符合黑色文字要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899810065",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "设计要求定制内容为“Frau Klinger”，稿件图中文字为“Fran Klinger”，文字内容与设计要求不一致"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3899810065",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "定制文字内容要求为“Frau Noffz”，稿件图为“Fran Noffz”，少了字母u，文本拼写错误"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3899810065",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "款式图案为款式#1，位置和排版正确，文字颜色为黑色，但定制文字内容错误：设计要求为“Frau Schreibi”，稿件图为“Fran Schreibi”"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3893896718",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图主体图案与款式图中#7款式一致，仅底部名字区域有修改",
+      "定制文字位于底部名字位置，颜色为黑色",
+      "定制文字内容为“Miss Whyte”，拼写完整，无多字少字"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900053873",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "定制内容要求为“Ms. Jackie”，稿件图中文字为“Ms Jackie”，缺少句点“.”，与设计要求不完全一致"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3899886373",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用款式图中的#7图案，除底部名字外其他元素与款式图一致",
+      "定制文字为黑色，位置在图案底部，内容为“Mrs. Amundson”，与设计要求相符"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900053873",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式为#8，名字位于图案中间，符合设计要求",
+      "定制文字内容为“Ms. Natalie”，无缺字、错字或多余文字",
+      "定制文字为黑色，位置居中，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900053873",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用的铅笔图案与款式图#1一致",
+      "定制文字内容为“Ms. Victoria”，无缺字或拼写错误",
+      "定制文字为黑色且位于图案中间位置，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893125966",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "款式不符合要求，应为款式#7，但稿件图为另一个图案（书本与花朵）",
+      "定制文字颜色不符合要求，设计要求为黑色，稿件图中文字整体为彩色且非纯黑",
+      "定制内容位置不符合“只修改底部名字”的要求，稿件图额外包含上方一整圈英文句子",
+      "底部定制名字内容与“Alise”不完全一致，字形疑似为其他拼写或变形，无法明确识别为Alise"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3900053873",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用款式图中#3的心形图案款式，符合设计要求",
+      "定制文字颜色为黑色，符合设计要求中的文字颜色要求",
+      "定制文字内容为“Ms. Lacey”，位于主图案下方，位置与款式设计一致，内容正确无缺失或多余字符"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893125966",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图图案与款式图#7一致",
+      "定制文字颜色为黑色，符合设计要求",
+      "定制文字位于图案底部，仅修改底部名字的位置要求一致",
+      "底部名字为“Avery”，拼写正确，与定制内容一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900053873",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用的图案款式与款式图中#7一致",
+      "定制文字颜色为黑色，符合设计要求",
+      "定制文字位于图案底部位置，符合只修改底部名字的要求",
+      "底部定制文字内容为“Mrs. Christine”，无缺字错字"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893747152",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用款式#4图案，设计元素与款式图一致",
+      "定制文字为白色，符合设计要求“字：白色”",
+      "定制文字内容为“Tara”，字母完整无误，位置在图案中间符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893747152",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用的心形教师元素图案与款式图中#3款式一致",
+      "定制文字“Berenice”为黑色，位置在图案下方居中，与款式图设计一致",
+      "定制文字内容为“Berenice”，无缺字、无遮挡、无多余文字，满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894147868",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用的图案与款式#8一致，名字位于图案中间位置",
+      "定制文字颜色为白色，符合设计要求",
+      "定制文字内容为\"Mrs. Dunbar\"，无缺字、漏字或拼写错误"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894147868",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "款式#8要求定制名字在图案中间，稿件图中文字“Miss Molly”位于图案下方位置不符合要求"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3893204918",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用的是铅笔图案的款式#1，布局与款式图一致（名字在图案中间）",
+      "定制文字颜色为深色接近黑色，符合“字：黑色”的要求",
+      "定制文字内容为“Ms Edwards”，无漏字、错字或多余文字，位置居中符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893451402",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式采用#7，整体图案位置合理，仅底部名字作定制化修改",
+      "底部定制文字内容为“Mrs. Paterson”，与设计要求一致",
+      "定制文字为黑色，位置在底部名字区域，符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900826597",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式图中#1铅笔图案，款式正确",
+      "定制文字颜色为黑色，符合设计要求",
+      "定制文字位于图案中间位置，符合“名字在图案中间”的要求",
+      "定制文字内容为“Mrs. Morgan”，无缺字、错字或多余文字"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893917548",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用了款式#1铅笔图案，名字在图案中间横条位置，黑色文字“Mrs. Keen”与设计要求一致，文字内容无缺少或多余。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893451402",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式图中#1铅笔图案，布局一致，名字位于图案中间",
+      "定制文字内容为“Mrs. Kidd”，无少字或错字",
+      "定制文字为深色接近黑色，满足“字：黑色”的设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901854493",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式图#1的铅笔图案，名字位于图案中间位置，符合款式设计要求",
+      "稿件图中文字为黑色，满足“字：黑色”的要求",
+      "稿件图中的定制文字内容为“Mrs Jeffrey”，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900597583",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式为#8且名字在图案中间",
+      "定制文字为黑色Mrs. Grant，内容与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901284675",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用了款式#1铅笔图案设计",
+      "定制文字颜色为黑色，符合设计要求",
+      "定制文字位置在图案中间，符合要求说明",
+      "定制文字内容为“Ms. Sydney”，与要求完全一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901321445",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式为#1，符合设计要求",
+      "定制文字为黑色且位于图案中间，位置符合要求",
+      "定制文字内容为“Miss Chan”，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901735337",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "设计要求共7个名字，稿件图仅提供5个",
+      "缺少杯子6与杯子7的稿件图：Miss Danielle、Miss Rosemary"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3901321445",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图图案与款式图#7一致，仅底部名字为可编辑区域",
+      "定制文字颜色为黑色，位于图案底部居中位置",
+      "定制文字内容为“Mrs Warner”，无缺字、错字或多字"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901649297",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用的图案为款式#5，与设计要求一致",
+      "定制文字颜色为黑色，与设计要求一致",
+      "定制文字内容为\"Mrs. Hess\"，拼写完整无多字少字，位置在图案下方，符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901079257",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式为#1且图案与款式图一致",
+      "定制文字颜色为黑色，符合设计要求",
+      "定制文字位置在图案中间，符合设计要求",
+      "定制文字内容为“Mrs. Culp”，与设计要求完全一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3893903618",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式#7设计，仅底部名字修改",
+      "定制文字为黑色“Ms. Maryellen”，位置在底部，内容正确"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894544850",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用的图案款式为#3，符合设计要求",
+      "定制文字内容为“Ms Koch”，拼写正确，颜色为黑色且位于图案下方位置正确"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894544850",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "设计要求中文字颜色为白色，稿件图中文字为黑色"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3894544850",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式为铅笔图案横向排列，符合款式#1要求",
+      "定制文字为黑色“Ms Faletti”，位于图案中间位置，内容完整无缺字错字"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901841259",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式为#4，图案与款式图一致",
+      "定制文字为白色，位置在图案中间",
+      "定制文字内容为“Ms. Alma”，无多字少字和明显拼写错误"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894147868",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用的图案款式为#3，与设计要求一致",
+      "定制文字“Miss Dianna”内容正确，颜色为黑色且位于图案下方，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895019810",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图图案与款式#1一致",
+      "定制文字内容为“Ms. Kiley”，与设计要求一致",
+      "定制文字位于图案中间位置，符合款式#1说明",
+      "文字颜色为深色接近黑色，满足黑色字体要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895019810",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用款式#4，图案与款式图一致",
+      "定制文字内容为Ms. Michele，拼写完整无误",
+      "定制文字为白色且位于图案中间，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895019810",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用的为款式图中#6款式设计",
+      "定制文字“Ms. Ashlyn”内容正确、颜色为黑色且位于图案下方，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901539029",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用铅笔图案款式，与款式图#1一致，名字位于图案中间位置",
+      "稿件图中文字为黑色，与设计要求一致",
+      "稿件图文字内容为“Mrs. Yuan”，无多字少字或拼写错误"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901539029",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用铅笔图案并将名字置于图案中间，符合款式#1要求",
+      "文字颜色为黑色，定制内容为“Mrs. Carnegie”，拼写完整且无多字少字"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901539029",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图的图案款式与款式图中#5一致",
+      "定制文字内容为“Mrs. Carson”，无缺字、无多字、拼写正确",
+      "定制文字为黑色且位于图案下方，位置与款式示意一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901539029",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式图#6一致",
+      "定制文字内容为“Mrs. Mapalo”，无缺字、多字或拼写错误",
+      "定制文字为黑色且位于图案下方位置正确，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895163558",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式为#1铅笔图案，符合设计要求",
+      "定制文字“Ms. Adams”内容正确、无增减或拼写错误",
+      "定制文字为黑色且位于图案中间位置，符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901539029",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图主图案与款式图中#3款式一致，为由教学元素组成的爱心图案",
+      "稿件图中定制文字为“Mrs. Haddock”，与设计要求完全一致，无缺字多字或拼写错误",
+      "定制文字为黑色，且位于主图案下方位置，符合设计要求的文字颜色与位置要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895163558",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式为#4苹果文具图案，与设计要求一致",
+      "定制文字内容为“Ms. Moore”，与设计要求一致",
+      "定制文字为白色且位于图案中间，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895856916",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式#7，仅底部名字做定制修改",
+      "底部文字内容为“Beth”，颜色为黑色，位置在底部，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3901539029",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用款式#7，与设计要求一致",
+      "定制文字位于底部，位置符合“只修改底部名字”的要求",
+      "定制文字颜色为黑色，内容为Mrs. Delese，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894679744",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图所用图案与款式图中#6款式一致",
+      "定制文字颜色为黑色，位置在主图案下方，符合款式布局",
+      "定制文字内容为“Miss Badea”，与设计要求完全一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3902188487",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式#7设计，整体图案与款式图一致",
+      "底部仅定制名字，文字内容为“Mrs. Dominy”，无多字少字和拼写错误",
+      "定制文字为黑色且位于底部位置，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894679744",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式设计使用为#5，与设计要求一致",
+      "稿件图中文字内容为“Mrs MP”，与定制内容一致",
+      "定制文字颜色为黑色，符合设计要求",
+      "定制文字位于图案下方居中位置，与款式图示意一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3902188487",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用款式#7整体图案，仅底部名字为可变内容，款式符合设计要求",
+      "稿件底部文字为“Mrs. Palmer”，拼写正确、位置在底部居中，文字为黑色，符合定制内容与文字颜色要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894679744",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用的图案与款式图中#9款式一致（彩虹+书本和文具）",
+      "定制文字内容为“Mrs Newbury”，无缺字、无多字，拼写正确",
+      "定制文字为黑色，位于图案下方居中位置，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3902188487",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式#7，符合设计要求",
+      "定制文字为黑色，位于底部名字位置",
+      "定制文字内容为Mrs. Maskell，未少字、未多字、无拼写错误"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894679744",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式图中#1铅笔图案，符合款式#1要求",
+      "定制文字内容为“Mrs Brady”，无缺字或错字，符合定制内容要求",
+      "定制文字为深色接近黑色，位于图案中间横条上，满足文字颜色与位置要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3902026109",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用铅笔图案款式，与款式图#1一致",
+      "定制文字为黑色且位于图案中间位置",
+      "定制文字内容为Mrs Booth，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895644840",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "稿件图款式与款式图中#5一致，定制文字颜色为黑色且位置在图案下方均符合要求，但定制内容要求为“Mrs. Benacquista”，稿件图为“Mrs. Benaquista”，少了字母“c”，与设计要求不一致"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3901993087",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式图#7设计，符合款式要求",
+      "底部定制名字Ella，位置在底部居中，文字为黑色且内容正确"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895644840",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用款式图中#1款式，名字位于图案中间位置",
+      "稿件中文字内容为“Ms. Bandurski”，无缺字、漏字或拼写错误",
+      "定制文字为黑色，位置和内容均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895644840",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式#4图案，定制文字Mrs. Seech为白色且位于图案中间，整体符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895644840",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用的图案款式为#4，符合设计要求",
+      "定制文字内容为Mrs. Fisher，字数与拼写正确",
+      "定制文字为白色且位于图案中间位置，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896252676",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用的图案样式与款式图中#2款一致",
+      "定制文字颜色为黑色，符合“字：黑色”的要求",
+      "稿件图中文字内容为“Ms. Szorosy”，与定制内容一致，未缺字错字",
+      "定制文字位于图案右侧下方的纸张区域，位置与附件图片参考基本一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895083958",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "设计要求定制文字为“Mrs. Musci”，稿件图底部文字为“Mrs. Musci”但中间字母疑似为“Musci”而非“Musci”，存在拼写不清晰风险，需要确保与设计要求完全一致且无拼写错误"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3895513814",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用的图案与款式图中#6款式一致",
+      "稿件图中文字为黑色，符合“字：黑色”的要求",
+      "稿件图中文字内容为“Mrs. Brandsma”，无少字错字或多字，位置在图案下方，排版合理"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3903207279",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式#5设计，图案符合要求",
+      "定制文字为黑色，位置在图案下方居中",
+      "定制文字内容为“Ms. Stancov”，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3902215277",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "杯子1底部名字拼写错误，设计要求为“Ms. Tatyana”，稿件图为“Ms. Tatyama”"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3902104247",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用款式#1，名字位于图案中间位置，符合要求",
+      "定制文字颜色为黑色，符合设计要求",
+      "定制文字内容为“LieblingsHütti”，无缺字、多字或错字"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896164794",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式#8设计，与要求一致（名字在图案中间）",
+      "定制文字颜色为黑色，符合设计要求",
+      "定制文字位置在图案中间，符合设计要求",
+      "定制文字内容为“Mrs. Crowell”，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895675452",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式图中#7款式图案",
+      "底部仅定制文字为“Mrs. Stewart”，位置在底部姓名处",
+      "定制文字为黑色且无缺字、错字、多字"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3903325315",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用铅笔图案款式，与款式图中#1一致",
+      "定制文字颜色为深色接近黑色，满足黑色字体要求",
+      "定制文字“Miss Davies”位于图案中间位置，内容完整且拼写正确"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904051361",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用的图案与款式图中的#7一致，仅底部名字为可定制部分",
+      "稿件图底部定制文字为“Laurie”，拼写正确且无多字少字",
+      "定制文字为黑色并位于图案底部位置，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896059796",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用的图案款式为#3，与设计要求一致",
+      "定制文字内容为“Miss Veal”，无少字错字，多字",
+      "定制文字颜色为黑色，位置在图案下方，符合款式图要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896059796",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用款式图中的#7款式设计",
+      "定制文字为黑色，位于底部名字位置",
+      "定制文字内容为Miss Zank，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3903400587",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式#7设计，仅定制底部名字，整体款式符合要求",
+      "底部定制文字为黑色“Ms. Smith”，位置正确，内容完整无缺字或拼写错误"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896342656",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图主体图案为心形教师元素组合，与款式图中的款式#3一致",
+      "定制文字内容为Ms. Sankovsky，位于图案下方居中，文字颜色为黑色，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896342656",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用的图案与款式图中#7款式一致",
+      "底部仅添加名字定制，文字为黑色“Ms. Rizvi”，位置在底部且内容拼写正确"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895908394",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式图中#1铅笔图案，款式选择正确",
+      "定制文字为深色接近黑色，位置在图案中间，符合“名字在图案中间”要求",
+      "稿件中文本为“Mrs. Olivier”，与设计要求一致，无缺字或错字"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904302171",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用的图案款式为#7",
+      "定制文字为黑色，位置在底部，与款式要求一致",
+      "底部名字文字内容为“Mrs McCusker”，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895908394",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用款式#7设计，整体图案与款式图一致，仅底部名字为定制内容",
+      "定制文字为黑色，符合“字：黑色”的设计要求",
+      "底部名字文字内容为“Ms. Peterson”，位置在图案底部居中，无少字、多字或拼写错误"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897436534",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式图中#1一致，名字位于画面中间横条内",
+      "定制文字为“Ms. Julie”，字数及拼写正确，颜色为黑色，位置居中，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904506719",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式#4图案，与款式图一致",
+      "定制文字“Mrs. Vontz”拼写完整无误，颜色为白色",
+      "定制文字位于图案中间区域，符合位置要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896861906",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与#1一致，名字位于图案中间位置",
+      "定制文字颜色为黑色，符合设计要求",
+      "定制内容为“Mihaja”，字数和拼写正确且无多余文字"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904655497",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式#1，名字位置在图案中间，文字内容为Mrs. Mercurio且为黑色，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896737920",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式图#1一致，名字位于图案中间",
+      "定制文字颜色为黑色，符合设计要求",
+      "定制文字内容为Miss Sherriff，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897608198",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用的图案为铅笔排布样式，与款式#1一致",
+      "定制文字“Ms. Anderson”内容完整无误，无少字多字或拼写错误",
+      "定制文字位于图案中间位置，符合“名字在图案中间”的要求",
+      "定制文字为深色字，符合黑色文字的设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897608198",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式#1，图案与款式图一致",
+      "定制文字“Mrs. Phifer”拼写正确，内容符合设计要求",
+      "文字为黑色且位于图案中间位置，符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904529455",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式图中第8款心形铅笔图案，款式正确",
+      "定制文字内容为Ms. Gentile，无缺字错字",
+      "定制文字为黑色且位于图案中间位置，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897262692",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式#2，定制文字为黑色“Miss Greally”，位置在图案右侧下方纸张处，与附件示意位置和字体大小基本一致，内容无漏字、错字或多字，整体符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896747856",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式图中#1铅笔图案，符合要求",
+      "定制文字内容为\"Ms Adan\"，与设计要求一致且无缺字或多字",
+      "定制文字位于图案中间位置，符合设计要求",
+      "定制文字颜色为黑色，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905250699",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用款式#1排版，与款式图一致",
+      "定制文字内容为Miss Robertson，无缺漏或错误",
+      "定制文字为黑色且位于图案中间位置，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896996824",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用铅笔图案款式，为款式#1，与设计要求一致",
+      "定制文字颜色为黑色，与设计要求一致",
+      "定制文字位于图案中间横条区域，与设计要求一致",
+      "定制文字内容为“Ráichéal”，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3904337209",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式#7的开本花束图案，图案与款式图一致，仅底部名字为可变项",
+      "底部定制文字颜色为黑色，符合“字：黑色”的要求",
+      "底部定制文字位置在画面最下方，符合“只修改底部名字”的要求",
+      "底部定制文字内容为“Miss Henderson”，拼写完整且无多字少字"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896996824",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "定制文字内容不符合设计要求，设计要求为“Cirstí”，稿件图为“Cirsti”，少了重音符号“́”。"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3906505225",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用款式#1，名字位于图案中间符合要求",
+      "定制文字为“Miss Allan”，颜色为黑色，内容和颜色均符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906555839",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用款式图中#4苹果文具图案，符合款式设计要求",
+      "定制文字Saagulik为白色，位置在图案中间，文字内容无缺漏或多字"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906555839",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用款式#4，名字为白色且位于图案中间，文字内容为Makik，整体符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906555839",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "稿件图整体为款式#4风格，名字位置居中基本符合要求，但定制文字内容与设计要求“Kayuqtuq”不完全一致",
+      "稿件图中的英文名字字母拼写与“Kayuqtuq”存在差异，字母数量或顺序不符"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3904554501",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式为#1，图案与款式图一致，名字在图案中间位置",
+      "定制文字内容为Mrs. Zenz，与设计要求一致，无缺字或多字",
+      "定制文字颜色为黑色，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906555839",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式#4图案，名字位于图案中间，定制文字“Manguyak”拼写正确且为白色，整体符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896959384",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用的心形文具图案与款式图#3一致",
+      "定制文字颜色为黑色，位置在图案下方居中，符合款式设计",
+      "定制文字内容为“Miss Rutherford”，无多字少字或拼写错误"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896959384",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用款式图中#1铅笔图案样式，符合款式要求",
+      "定制文字内容为“Miss Boyce”，拼写完整无多字少字",
+      "定制文字为白色且位于图案正中间，符合“名字在图案中间”的设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3896959384",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式图中款式#2，定制文字颜色为黑色，文字内容为Miss Smith，位置在图案右下方的纸张区域上，与附件示例位置和大小基本一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895845564",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用款式图中#3款式，符合设计要求",
+      "定制文字为黑色Mrs. Adams，位置在图案下方且内容正确"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895845564",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式图#7一致，仅底部名字为可定制部分",
+      "定制文字颜色为黑色，位置在底部，内容为Mrs. Dent，与设计要求相符"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3897886102",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式#7，除底部名字外整体款式未做其他修改，符合“只修改底部名字”的要求",
+      "定制文字为黑色，位置在图案底部，内容为“Ms. Brandy”，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3895918044",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图主体图案与款式图中#7款式一致，仅底部名字做了修改，符合款式设计要求",
+      "底部定制文字为黑色“Mrs Buchan”，位置在图案下方，符合“只修改底部名字”的要求",
+      "定制内容“Mrs Buchan”拼写完整且无多字少字，文字颜色均为黑色，满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891975464",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "所有稿件图均使用款式图中苹果+文具的图案，与款式#4一致",
+      "稿件中文字均为白色，并位于苹果图案中间，位置与颜色符合要求",
+      "稿件图中姓名“M. Johnson”“R. Pasley”“R. Murphy”“J. Montgomery”“E. Jackson”与设计要求名单完全一致，无缺字漏字或拼写错误"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891781172",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用的图案为款式#7对应的书本与花束设计",
+      "定制文字颜色为黑色，符合设计要求",
+      "定制名字位于底部位置，排版符合“只修改底部名字”的要求",
+      "底部定制名字为Ms. Mikea，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891781172",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用的图案与款式图中#6款式一致",
+      "定制文字颜色为黑色，位置在图案下方居中，符合要求",
+      "定制文字内容为“Ms. Kam”，无缺失、多字或拼写错误"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3891781172",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用款式#6的彩虹铅笔+苹果图案设计",
+      "定制文字为黑色，位置在图案下方居中",
+      "定制文字内容为“Ms. Teri”，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898788619",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图图案样式与款式图#1一致，名字位于图案中间位置",
+      "定制文字颜色为黑色，位置在中间横条上，符合设计要求",
+      "定制文字内容为“Mrs. Riggins”，字数与拼写均与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898788619",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式#1，名字位于图案中间",
+      "定制文字颜色为黑色，与设计要求一致",
+      "定制内容为Ms. Melissa，无缺字、错字或多字"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898788619",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式与款式图中#8一致，名字位于图案中间",
+      "定制文字颜色为黑色",
+      "定制文字内容为\"Ms. Karon\"，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898788619",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式#7，仅底部名字作修改",
+      "底部定制文字为黑色且位于下方位置正确",
+      "定制文字内容为“Ms. Jerricka”，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892406960",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图图案符合款式#7，仅底部名字变更",
+      "定制文字为黑色，位于图案底部，内容为“Mrs. Martin”，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3892406960",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用的图案与款式#8一致，名字位于图案中间",
+      "定制文字颜色为黑色，符合设计要求",
+      "定制文字内容为\"Mrs. Sala\"，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906350265",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式图中#1铅笔图案，名字位置在图案中间，符合设计要求",
+      "稿件图文字内容为“Miss Bethanie”，字数和单词无缺失或错误，文字为深色接近黑色，满足定制文字要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898520912",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用铅笔图案款式，与款式#1一致",
+      "定制文字为“Nay”，内容准确无缺字或多字",
+      "定制文字为黑色，且位于图案中间位置，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898520912",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "款式错误，稿件图案与款式图中#7不一致",
+      "底部定制名字与要求Mrs. Pineau不一致，稿件为Mrs. Pinean"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3898520912",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用款式#8，图案与款式图一致",
+      "定制文字内容为\"Mrs. Atkinson\"，无缺字、漏字或拼写错误",
+      "定制文字为黑色，且位于图案中间位置，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905523475",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式#7设计，仅底部名字作定制",
+      "定制文字为黑色，位于底部位置正确",
+      "底部定制内容为“Profe Ellie”，与设计要求一致，无缺字错字"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3898520912",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图所用图案与款式图中#9款式一致",
+      "定制文字内容为“Mrs. Sette”，无少字、错字或多字",
+      "定制文字为白色且位于图案下方位置，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3894135926",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式为#1铅笔图案，符合设计要求",
+      "定制文字颜色为黑色，符合设计要求",
+      "定制文字位于图案中间位置，符合“名字在图案中间”的要求",
+      "定制文字内容为“Miss Bambrick”，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3905883715",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用的图案为款式#4苹果文具图案，符合款式要求",
+      "定制文字内容为“Miss. Custer”，与设计要求一致，未缺字或多字",
+      "定制文字为白色，且位于图案中间区域，符合位置与颜色要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3907192179",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式#1，与设计要求一致",
+      "定制文字内容为“Mrs. Alyssa”，无缺字或错字",
+      "定制文字为黑色，位于图案中间位置，符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906928587",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图所用图案与款式图中款式#6一致",
+      "定制文字内容为“Miss Mccluskey”，无缺字或错字",
+      "定制文字为黑色，位置在图案下方，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899331636",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用的心形教师主题图案与款式图中#3款式一致",
+      "三张稿件图定制文字分别为“Mrs Hodder”“Mrs Davies”“Mrs Reyes”，与设计要求完全一致，无少字、错字或多字",
+      "定制文字均为黑色，位置在主图案下方居中，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906178833",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用款式#6设计，文字内容为“Miss Pam”，颜色为黑色，位置与款式图一致，整体满足设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906638587",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图图案样式与款式图中#7款一致，仅底部名字可变部分被修改",
+      "底部定制文字为黑色“Miss Lawrie”，位置在底部中央，文字内容完整无误，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899865174",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用苹果文具图案，与款式#4一致",
+      "定制文字颜色为白色且位于图案中间位置",
+      "定制文字内容为“Miss Brabin”，与设计要求完全一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906730851",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式#1，布局符合主图要求",
+      "定制文字颜色为黑色，位于图案中间",
+      "定制文字内容为Ms. Davis，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906904053",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用款式#7设计，与款式图一致",
+      "定制内容仅底部名字，文字为黑色“Mrs. Miller”，位置正确且无缺字错字"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906898267",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式图中#1铅笔样式，符合设计要求",
+      "定制文字内容为“Ms. Ashawnte”，拼写完整无增减",
+      "定制文字颜色为黑色，位置在图案中间，符合要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3908444363",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式图中#1款式设计，名字位于图案中间位置",
+      "稿件图中文字颜色为黑色，符合“字：黑色”的要求",
+      "稿件图中文字内容为“Mrs. Rosas”，与定制内容完全一致，无缺字、多字或拼写错误"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3906898267",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用款式#7设计，仅底部名字作修改，底部文字为黑色“Ms. Mex”，位置在画面底部，整体符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3908444363",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图图案与款式图中#5款式一致",
+      "定制文字为白色，位于图案下方居中位置",
+      "定制文字内容为Mrs. Parra，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899380582",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图款式为#1且与款式图一致",
+      "定制文字颜色为黑色，位置在图案中间",
+      "定制文字内容\"Mrs. Mileidys\"与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899380582",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "定制内容文字不完全一致，设计要求为“Mrs. Harris”，稿件图为“Mrs Harris”少了句点“.”"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3899380582",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用款式图中#4苹果文具图案，整体布局一致",
+      "定制文字为白色“Mrs. Blanco”，位于图案中间且拼写完整正确"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899380582",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式设计为款式#2，与设计要求一致",
+      "定制文字颜色为黑色，符合设计要求",
+      "定制文字位置在图案右侧下方纸张/蝴蝶结上，参考附件图一致",
+      "定制内容为“Mrs. Sahyly”，字数和拼写无缺漏或多余"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900819744",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式图与要求一致为款式#7",
+      "定制文字颜色为黑色，符合要求",
+      "定制文字位置在底部，符合只修改底部名字的要求",
+      "定制文字内容为“Ms. Kath”，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900819744",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式图中的#7款开本花朵图案",
+      "定制文字颜色为黑色，位置在图案底部",
+      "底部定制文字为“Ms. Caitlin”，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900819744",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用的是款式#7图案，符合设计要求“款式#7（只修改底部名字）”",
+      "稿件图中所有文字为黑色，符合“字：黑色”的要求",
+      "定制内容“Ms. Cheryl”仅出现在底部名字位置，位置正确且无漏字、错字或多字"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3899523190",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用打开书本花朵图案，款式为#7，符合设计要求",
+      "底部定制名字位置正确，为“Ms Perry”，无缺字错字",
+      "定制文字颜色为黑色，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900781912",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用款式#1，名字位于图案中间，文字内容为“Ms. Cassie”，颜色为接近黑色，整体符合设计要求。"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3908005315",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "定制姓名文字不完全符合，设计要求为“Miss. Hopple”，稿件中为“Miss Hopple”，缺少句点“.”"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3907836323",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式#8，名字位于图案中间，文字内容为“Nurse Heidi”且拼写完整，文字颜色为黑色，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3907836323",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用的图案款式为#9，与设计要求一致",
+      "定制文字内容为“Ms. Jodi”，无少字错字，位置在图案下方居中，文字颜色为黑色，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900297154",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式#8，名字位于图案中间，文字为黑色，内容为\"Ms. Tiffany\"，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3907836323",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用款式#3设计，整体图案与款式图一致",
+      "定制文字为黑色，位置在图案下方居中符合要求",
+      "定制内容为Ms. Anne，文字无缺漏或多余字符"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3907836323",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "设计要求为款式#7仅修改底部名字，稿件图中整体图案（打开的书本与花朵图案及英文句子）与款式#7不符",
+      "设计要求仅底部名字定制为“Ms. Tasha”，稿件图中虽然底部文字为“Ms. Tasha”，但上方额外增加了“Teach them. love them. watch them grow.”等定制文字内容，超出仅改名字的范围"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3900297154",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用的图案款式与款式图#1一致",
+      "定制文字内容为Ms. Heather，未缺字、未多字",
+      "定制文字颜色为黑色，位置在图案中间，符合设计要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3907836323",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式为#1铅笔图案，名字在图案中间，符合要求",
+      "定制文字颜色为黑色，符合“字：黑色”的要求",
+      "定制文字内容为“Ms. Lu”，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3907836323",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式#1且名字位于图案中间",
+      "定制文字颜色为黑色",
+      "定制文字内容为“Ms. Lu”，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900297154",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式#2图案",
+      "定制文字颜色为黑色，位置在图案右侧下方，与附件参考位置基本一致",
+      "定制内容文字为“Ms. Sarah”，与设计要求一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900297154",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用的图案与款式图中#9款式一致",
+      "定制文字“Ms. Linden”拼写正确，无多字少字",
+      "定制文字为黑色，位置在图案下方，符合款式要求"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3900297154",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图采用款式图中对应的#7款式设计，仅底部名字作为可变内容",
+      "定制文字为黑色，位置在图案底部，内容为“Ms. Byrn”，与设计要求完全一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3907836323",
+    "manual_pass": true,
+    "ai_pass": false,
+    "reason": [
+      "款式设计不符合，设计要求为款式#2蝴蝶结样式，稿件图中的图案与款式图/#2示意和附件图造型明显不同",
+      "定制文字内容不完全一致，设计要求为“Ms. Vanessa”，稿件文字为“Ms Vanessa”，缺少句点“.”"
+    ],
+    "status": "不一致❌"
+  },
+  {
+    "business_order_id": "3900297154",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "款式图中#3为心形教师主题图案，稿件图采用该款式",
+      "定制文字“Ms. Allie”与设计要求一致，无少字或错字",
+      "定制文字为黑色，符合“字：黑色”的要求",
+      "定制文字位于图案下方，与款式#3位置一致"
+    ],
+    "status": "一致✅"
+  },
+  {
+    "business_order_id": "3908322017",
+    "manual_pass": true,
+    "ai_pass": true,
+    "reason": [
+      "稿件图使用款式图中#3款式，定制文字为黑色“Mrs. Nolen”，位置在图案下方且内容、字数均正确，整体符合设计要求"
+    ],
+    "status": "一致✅"
+  }
+]
